@@ -1,0 +1,1347 @@
+{
+  "title": "教师工作台 · 空白模板",
+  "frontend": "<本机解压目录>/frontend.html",
+  "entry_html": "frontend.html",
+  "quality_ack": "继承已发布模板前端，浏览器实测无报错",
+  "entities": [
+    {
+      "key": "t01",
+      "title": "重点事项",
+      "properties": [
+        {
+          "name": "标题",
+          "config": {
+            "text": {}
+          }
+        },
+        {
+          "name": "说明",
+          "config": {
+            "text": {}
+          }
+        },
+        {
+          "name": "时限",
+          "config": {
+            "text": {}
+          }
+        },
+        {
+          "name": "标签",
+          "config": {
+            "text": {}
+          }
+        },
+        {
+          "name": "色",
+          "config": {
+            "text": {}
+          }
+        }
+      ]
+    },
+    {
+      "key": "t02",
+      "title": "班级任课教师配置",
+      "properties": [
+        {
+          "name": "班级",
+          "config": {
+            "text": {}
+          }
+        },
+        {
+          "name": "科目",
+          "config": {
+            "text": {}
+          }
+        },
+        {
+          "name": "任课教师",
+          "config": {
+            "text": {}
+          }
+        }
+      ]
+    },
+    {
+      "key": "t03",
+      "title": "成绩科目配置",
+      "properties": [
+        {
+          "name": "科目",
+          "config": {
+            "text": {}
+          }
+        },
+        {
+          "name": "任课教师",
+          "config": {
+            "text": {}
+          }
+        },
+        {
+          "name": "满分",
+          "config": {
+            "number": {
+              "decimalPlaces": 0,
+              "useSeparate": false
+            }
+          }
+        },
+        {
+          "name": "顺序",
+          "config": {
+            "number": {
+              "decimalPlaces": 0,
+              "useSeparate": false
+            }
+          }
+        },
+        {
+          "name": "启用",
+          "config": {
+            "checkbox": {}
+          }
+        },
+        {
+          "name": "显示名",
+          "config": {
+            "text": {}
+          }
+        }
+      ]
+    },
+    {
+      "key": "t04",
+      "title": "课程安排",
+      "properties": [
+        {
+          "name": "时间",
+          "config": {
+            "text": {}
+          }
+        },
+        {
+          "name": "课程",
+          "config": {
+            "text": {}
+          }
+        },
+        {
+          "name": "班级",
+          "config": {
+            "text": {}
+          }
+        },
+        {
+          "name": "地点",
+          "config": {
+            "text": {}
+          }
+        }
+      ]
+    },
+    {
+      "key": "t05",
+      "title": "班级管理",
+      "properties": [
+        {
+          "name": "班级名称",
+          "config": {
+            "text": {}
+          }
+        },
+        {
+          "name": "学生人数",
+          "config": {
+            "number": {
+              "decimalPlaces": 0,
+              "useSeparate": false
+            }
+          }
+        }
+      ]
+    },
+    {
+      "key": "t06",
+      "title": "教研生成任务库",
+      "properties": [
+        {
+          "name": "任务编号",
+          "config": {
+            "text": {}
+          }
+        },
+        {
+          "name": "类型",
+          "config": {
+            "text": {}
+          }
+        },
+        {
+          "name": "标题",
+          "config": {
+            "text": {}
+          }
+        },
+        {
+          "name": "学科",
+          "config": {
+            "text": {}
+          }
+        },
+        {
+          "name": "年级",
+          "config": {
+            "text": {}
+          }
+        },
+        {
+          "name": "知识点",
+          "config": {
+            "text": {}
+          }
+        },
+        {
+          "name": "选用材料",
+          "config": {
+            "text": {}
+          }
+        },
+        {
+          "name": "材料内容",
+          "config": {
+            "text": {}
+          }
+        },
+        {
+          "name": "附加要求",
+          "config": {
+            "text": {}
+          }
+        },
+        {
+          "name": "状态",
+          "config": {
+            "text": {}
+          }
+        },
+        {
+          "name": "生成结果",
+          "config": {
+            "text": {}
+          }
+        },
+        {
+          "name": "创建时间",
+          "config": {
+            "text": {}
+          }
+        }
+      ]
+    },
+    {
+      "key": "t07",
+      "title": "学生成绩库",
+      "properties": [
+        {
+          "name": "班级",
+          "config": {
+            "text": {}
+          }
+        },
+        {
+          "name": "姓名",
+          "config": {
+            "text": {}
+          }
+        },
+        {
+          "name": "学号",
+          "config": {
+            "text": {}
+          }
+        },
+        {
+          "name": "考试",
+          "config": {
+            "text": {}
+          }
+        },
+        {
+          "name": "分数JSON",
+          "config": {
+            "text": {}
+          }
+        },
+        {
+          "name": "上次年级排位",
+          "config": {
+            "number": {
+              "decimalPlaces": 0,
+              "useSeparate": false
+            }
+          }
+        }
+      ]
+    },
+    {
+      "key": "t08",
+      "title": "教研成果库",
+      "properties": [
+        {
+          "name": "类型",
+          "config": {
+            "select": {
+              "options": [
+                {
+                  "id": "AWFLNaMbP0aa",
+                  "text": "共性问题",
+                  "style": 25
+                },
+                {
+                  "id": "2p9A0PeO9ZyY",
+                  "text": "下次教研议题",
+                  "style": 5
+                },
+                {
+                  "id": "ZpbLoQCZcpJ2",
+                  "text": "典型案例",
+                  "style": 4
+                },
+                {
+                  "id": "wWWFxs53fX8O",
+                  "text": "教研PPT",
+                  "style": 15
+                },
+                {
+                  "id": "xXCa9LMuhjn8",
+                  "text": "会议纪要",
+                  "style": 18
+                }
+              ]
+            }
+          }
+        },
+        {
+          "name": "标题",
+          "config": {
+            "text": {}
+          }
+        },
+        {
+          "name": "内容",
+          "config": {
+            "text": {}
+          }
+        },
+        {
+          "name": "日期",
+          "config": {
+            "text": {}
+          }
+        }
+      ]
+    },
+    {
+      "key": "t09",
+      "title": "学期教学进度表",
+      "properties": [
+        {
+          "name": "周次",
+          "config": {
+            "text": {}
+          }
+        },
+        {
+          "name": "教学内容",
+          "config": {
+            "text": {}
+          }
+        },
+        {
+          "name": "授课学时",
+          "config": {
+            "text": {}
+          }
+        },
+        {
+          "name": "备注",
+          "config": {
+            "text": {}
+          }
+        }
+      ]
+    },
+    {
+      "key": "t10",
+      "title": "学生档案",
+      "properties": [
+        {
+          "name": "姓名",
+          "config": {
+            "text": {}
+          }
+        },
+        {
+          "name": "班级",
+          "config": {
+            "text": {}
+          }
+        },
+        {
+          "name": "学号",
+          "config": {
+            "text": {}
+          }
+        },
+        {
+          "name": "性别",
+          "config": {
+            "text": {}
+          }
+        },
+        {
+          "name": "联系电话",
+          "config": {
+            "text": {}
+          }
+        },
+        {
+          "name": "语文",
+          "config": {
+            "number": {
+              "decimalPlaces": 0,
+              "useSeparate": false
+            }
+          }
+        },
+        {
+          "name": "数学",
+          "config": {
+            "number": {
+              "decimalPlaces": 0,
+              "useSeparate": false
+            }
+          }
+        },
+        {
+          "name": "英语",
+          "config": {
+            "number": {
+              "decimalPlaces": 0,
+              "useSeparate": false
+            }
+          }
+        },
+        {
+          "name": "总分",
+          "config": {
+            "number": {
+              "decimalPlaces": 0,
+              "useSeparate": false
+            }
+          }
+        },
+        {
+          "name": "班级排名",
+          "config": {
+            "number": {
+              "decimalPlaces": 0,
+              "useSeparate": false
+            }
+          }
+        },
+        {
+          "name": "作业情况",
+          "config": {
+            "text": {}
+          }
+        },
+        {
+          "name": "出勤",
+          "config": {
+            "text": {}
+          }
+        },
+        {
+          "name": "课堂表现",
+          "config": {
+            "text": {}
+          }
+        },
+        {
+          "name": "关注标签",
+          "config": {
+            "text": {}
+          }
+        },
+        {
+          "name": "备注",
+          "config": {
+            "text": {}
+          }
+        }
+      ]
+    },
+    {
+      "key": "t11",
+      "title": "学生预警",
+      "properties": [
+        {
+          "name": "类别",
+          "config": {
+            "text": {}
+          }
+        },
+        {
+          "name": "人数",
+          "config": {
+            "number": {
+              "decimalPlaces": 0,
+              "useSeparate": false
+            }
+          }
+        },
+        {
+          "name": "说明",
+          "config": {
+            "text": {}
+          }
+        },
+        {
+          "name": "图标",
+          "config": {
+            "text": {}
+          }
+        },
+        {
+          "name": "色",
+          "config": {
+            "text": {}
+          }
+        }
+      ]
+    },
+    {
+      "key": "t12",
+      "title": "成绩分段",
+      "properties": [
+        {
+          "name": "分段",
+          "config": {
+            "text": {}
+          }
+        },
+        {
+          "name": "占比",
+          "config": {
+            "number": {
+              "decimalPlaces": 0,
+              "useSeparate": false
+            }
+          }
+        },
+        {
+          "name": "分数说明",
+          "config": {
+            "text": {}
+          }
+        },
+        {
+          "name": "颜色",
+          "config": {
+            "text": {}
+          }
+        }
+      ]
+    },
+    {
+      "key": "t13",
+      "title": "作业批改库",
+      "properties": [
+        {
+          "name": "班级",
+          "config": {
+            "text": {}
+          }
+        },
+        {
+          "name": "学生",
+          "config": {
+            "text": {}
+          }
+        },
+        {
+          "name": "作业名称",
+          "config": {
+            "text": {}
+          }
+        },
+        {
+          "name": "科目",
+          "config": {
+            "text": {}
+          }
+        },
+        {
+          "name": "日期",
+          "config": {
+            "text": {}
+          }
+        },
+        {
+          "name": "附件",
+          "config": {
+            "attachment": {}
+          }
+        },
+        {
+          "name": "批改项",
+          "config": {
+            "text": {}
+          }
+        },
+        {
+          "name": "得分",
+          "config": {
+            "number": {
+              "decimalPlaces": 1,
+              "useSeparate": false
+            }
+          }
+        },
+        {
+          "name": "评语",
+          "config": {
+            "text": {}
+          }
+        },
+        {
+          "name": "状态",
+          "config": {
+            "text": {}
+          }
+        }
+      ]
+    },
+    {
+      "key": "t14",
+      "title": "成长事件库",
+      "properties": [
+        {
+          "name": "学生",
+          "config": {
+            "text": {}
+          }
+        },
+        {
+          "name": "日期",
+          "config": {
+            "text": {}
+          }
+        },
+        {
+          "name": "维度",
+          "config": {
+            "select": {
+              "options": [
+                {
+                  "id": "KkJiKtKIQGju",
+                  "text": "学习",
+                  "style": 3
+                },
+                {
+                  "id": "gRRoDl7EbSao",
+                  "text": "合作",
+                  "style": 18
+                },
+                {
+                  "id": "pyNt5LQgtL3V",
+                  "text": "责任",
+                  "style": 12
+                },
+                {
+                  "id": "fn4b36cgWdYF",
+                  "text": "表达",
+                  "style": 20
+                },
+                {
+                  "id": "lqEAnzv6MjOv",
+                  "text": "坚持",
+                  "style": 21
+                }
+              ]
+            }
+          }
+        },
+        {
+          "name": "事件",
+          "config": {
+            "text": {}
+          }
+        },
+        {
+          "name": "来源",
+          "config": {
+            "text": {}
+          }
+        },
+        {
+          "name": "证据",
+          "config": {
+            "text": {}
+          }
+        }
+      ]
+    },
+    {
+      "key": "t15",
+      "title": "学生档案库",
+      "properties": [
+        {
+          "name": "班级",
+          "config": {
+            "text": {}
+          }
+        },
+        {
+          "name": "姓名",
+          "config": {
+            "text": {}
+          }
+        },
+        {
+          "name": "学号",
+          "config": {
+            "text": {}
+          }
+        },
+        {
+          "name": "数据JSON",
+          "config": {
+            "text": {}
+          }
+        }
+      ]
+    },
+    {
+      "key": "t16",
+      "title": "家校沟通记录",
+      "properties": [
+        {
+          "name": "对象",
+          "config": {
+            "text": {}
+          }
+        },
+        {
+          "name": "日期",
+          "config": {
+            "text": {}
+          }
+        },
+        {
+          "name": "内容",
+          "config": {
+            "text": {}
+          }
+        },
+        {
+          "name": "状态",
+          "config": {
+            "text": {}
+          }
+        }
+      ]
+    },
+    {
+      "key": "t17",
+      "title": "文件资料",
+      "properties": [
+        {
+          "name": "文件名",
+          "config": {
+            "text": {}
+          }
+        },
+        {
+          "name": "日期",
+          "config": {
+            "text": {}
+          }
+        },
+        {
+          "name": "附件",
+          "config": {
+            "attachment": {}
+          }
+        },
+        {
+          "name": "分类",
+          "config": {
+            "text": {}
+          }
+        },
+        {
+          "name": "文件夹",
+          "config": {
+            "text": {}
+          }
+        }
+      ]
+    },
+    {
+      "key": "t18",
+      "title": "家校沟通库",
+      "properties": [
+        {
+          "name": "学生",
+          "config": {
+            "text": {}
+          }
+        },
+        {
+          "name": "家长",
+          "config": {
+            "text": {}
+          }
+        },
+        {
+          "name": "日期",
+          "config": {
+            "text": {}
+          }
+        },
+        {
+          "name": "方式",
+          "config": {
+            "select": {
+              "options": [
+                {
+                  "id": "agCxCCPo8lhJ",
+                  "text": "微信",
+                  "style": 17
+                },
+                {
+                  "id": "86eHSqByxmIi",
+                  "text": "电话",
+                  "style": 6
+                },
+                {
+                  "id": "IBatRuUYkB9Y",
+                  "text": "面谈",
+                  "style": 11
+                },
+                {
+                  "id": "q21VjEZ3PtTR",
+                  "text": "家访",
+                  "style": 21
+                }
+              ]
+            }
+          }
+        },
+        {
+          "name": "议题",
+          "config": {
+            "text": {}
+          }
+        },
+        {
+          "name": "内容",
+          "config": {
+            "text": {}
+          }
+        },
+        {
+          "name": "状态",
+          "config": {
+            "select": {
+              "options": [
+                {
+                  "id": "9v2aWnArO2co",
+                  "text": "待跟进",
+                  "style": 13
+                },
+                {
+                  "id": "hUl3fJLXJiJ2",
+                  "text": "已跟进",
+                  "style": 7
+                }
+              ]
+            }
+          }
+        },
+        {
+          "name": "下次提醒",
+          "config": {
+            "text": {}
+          }
+        },
+        {
+          "name": "类型",
+          "config": {
+            "text": {}
+          }
+        },
+        {
+          "name": "家长联系电话",
+          "config": {
+            "text": {}
+          }
+        },
+        {
+          "name": "附件",
+          "config": {
+            "attachment": {}
+          }
+        }
+      ]
+    },
+    {
+      "key": "t19",
+      "title": "课表图片库",
+      "properties": [
+        {
+          "name": "班级",
+          "config": {
+            "text": {}
+          }
+        },
+        {
+          "name": "图片名",
+          "config": {
+            "text": {}
+          }
+        },
+        {
+          "name": "图片链接",
+          "config": {
+            "text": {}
+          }
+        },
+        {
+          "name": "识别状态",
+          "config": {
+            "text": {}
+          }
+        },
+        {
+          "name": "识别结果",
+          "config": {
+            "text": {}
+          }
+        },
+        {
+          "name": "上传时间",
+          "config": {
+            "text": {}
+          }
+        }
+      ]
+    },
+    {
+      "key": "t20",
+      "title": "课堂观察库",
+      "properties": [
+        {
+          "name": "学生",
+          "config": {
+            "text": {}
+          }
+        },
+        {
+          "name": "日期",
+          "config": {
+            "text": {}
+          }
+        },
+        {
+          "name": "标签",
+          "config": {
+            "text": {}
+          }
+        },
+        {
+          "name": "备注",
+          "config": {
+            "text": {}
+          }
+        }
+      ]
+    },
+    {
+      "key": "t21",
+      "title": "行动建议",
+      "properties": [
+        {
+          "name": "主题",
+          "config": {
+            "text": {}
+          }
+        },
+        {
+          "name": "内容",
+          "config": {
+            "text": {}
+          }
+        },
+        {
+          "name": "图标",
+          "config": {
+            "text": {}
+          }
+        },
+        {
+          "name": "背景",
+          "config": {
+            "text": {}
+          }
+        },
+        {
+          "name": "图标色",
+          "config": {
+            "text": {}
+          }
+        }
+      ]
+    },
+    {
+      "key": "t22",
+      "title": "学生档案列配置",
+      "properties": [
+        {
+          "name": "列名",
+          "config": {
+            "text": {}
+          }
+        },
+        {
+          "name": "顺序",
+          "config": {
+            "number": {
+              "decimalPlaces": 0,
+              "useSeparate": false
+            }
+          }
+        },
+        {
+          "name": "是否显示",
+          "config": {
+            "checkbox": {}
+          }
+        }
+      ]
+    },
+    {
+      "key": "t23",
+      "title": "提问记录库",
+      "properties": [
+        {
+          "name": "班级",
+          "config": {
+            "text": {}
+          }
+        },
+        {
+          "name": "学生",
+          "config": {
+            "text": {}
+          }
+        },
+        {
+          "name": "日期",
+          "config": {
+            "text": {}
+          }
+        },
+        {
+          "name": "问题",
+          "config": {
+            "text": {}
+          }
+        }
+      ]
+    },
+    {
+      "key": "t24",
+      "title": "教研材料库",
+      "properties": [
+        {
+          "name": "类型",
+          "config": {
+            "select": {
+              "options": [
+                {
+                  "id": "FxUzDte2IWtZ",
+                  "text": "教学反思",
+                  "style": 25
+                },
+                {
+                  "id": "0huAPkN3xwqm",
+                  "text": "听课记录",
+                  "style": 2
+                },
+                {
+                  "id": "1pvPaHxGFJs1",
+                  "text": "学生反馈",
+                  "style": 17
+                },
+                {
+                  "id": "JkPegVwzyKeo",
+                  "text": "教案",
+                  "style": 22
+                },
+                {
+                  "id": "t6J7jVjip7u3",
+                  "text": "课件与资源",
+                  "style": 23
+                }
+              ]
+            }
+          }
+        },
+        {
+          "name": "标题",
+          "config": {
+            "text": {}
+          }
+        },
+        {
+          "name": "内容",
+          "config": {
+            "text": {}
+          }
+        },
+        {
+          "name": "日期",
+          "config": {
+            "text": {}
+          }
+        },
+        {
+          "name": "来源",
+          "config": {
+            "text": {}
+          }
+        }
+      ]
+    },
+    {
+      "key": "t25",
+      "title": "本周重点工作",
+      "properties": [
+        {
+          "name": "事项",
+          "config": {
+            "text": {}
+          }
+        },
+        {
+          "name": "完成",
+          "config": {
+            "checkbox": {}
+          }
+        }
+      ]
+    },
+    {
+      "key": "t26",
+      "title": "个性化设置",
+      "properties": [
+        {
+          "name": "项",
+          "config": {
+            "text": {}
+          }
+        },
+        {
+          "name": "值",
+          "config": {
+            "text": {}
+          }
+        }
+      ]
+    },
+    {
+      "key": "t27",
+      "title": "教学进度",
+      "properties": [
+        {
+          "name": "课程",
+          "config": {
+            "text": {}
+          }
+        },
+        {
+          "name": "当前周",
+          "config": {
+            "number": {
+              "decimalPlaces": 0,
+              "useSeparate": false
+            }
+          }
+        },
+        {
+          "name": "总周数",
+          "config": {
+            "number": {
+              "decimalPlaces": 0,
+              "useSeparate": false
+            }
+          }
+        }
+      ]
+    },
+    {
+      "key": "t28",
+      "title": "家访记录库",
+      "properties": [
+        {
+          "name": "学生",
+          "config": {
+            "text": {}
+          }
+        },
+        {
+          "name": "日期",
+          "config": {
+            "text": {}
+          }
+        },
+        {
+          "name": "家长关注",
+          "config": {
+            "text": {}
+          }
+        },
+        {
+          "name": "学生情况",
+          "config": {
+            "text": {}
+          }
+        },
+        {
+          "name": "沟通要点",
+          "config": {
+            "text": {}
+          }
+        },
+        {
+          "name": "达成共识",
+          "config": {
+            "text": {}
+          }
+        },
+        {
+          "name": "跟进状态",
+          "config": {
+            "text": {}
+          }
+        },
+        {
+          "name": "沟通要点附件",
+          "config": {
+            "attachment": {}
+          }
+        },
+        {
+          "name": "达成共识附件",
+          "config": {
+            "attachment": {}
+          }
+        }
+      ]
+    },
+    {
+      "key": "t29",
+      "title": "个人备忘",
+      "properties": [
+        {
+          "name": "事项",
+          "config": {
+            "text": {}
+          }
+        },
+        {
+          "name": "颜色",
+          "config": {
+            "select": {
+              "options": [
+                {
+                  "id": "c1",
+                  "text": "黄",
+                  "style": 5
+                },
+                {
+                  "id": "c2",
+                  "text": "绿",
+                  "style": 23
+                },
+                {
+                  "id": "c3",
+                  "text": "蓝",
+                  "style": 12
+                },
+                {
+                  "id": "c4",
+                  "text": "粉",
+                  "style": 14
+                },
+                {
+                  "id": "c5",
+                  "text": "白",
+                  "style": 26
+                }
+              ]
+            }
+          }
+        },
+        {
+          "name": "置顶",
+          "config": {
+            "checkbox": {}
+          }
+        },
+        {
+          "name": "完成",
+          "config": {
+            "checkbox": {}
+          }
+        },
+        {
+          "name": "更新时间",
+          "config": {
+            "text": {}
+          }
+        }
+      ]
+    },
+    {
+      "key": "t30",
+      "title": "今日待办",
+      "properties": [
+        {
+          "name": "任务内容",
+          "config": {
+            "text": {}
+          }
+        },
+        {
+          "name": "计划时间",
+          "config": {
+            "text": {}
+          }
+        },
+        {
+          "name": "状态",
+          "config": {
+            "text": {}
+          }
+        }
+      ]
+    }
+  ]
+}
