@@ -902,6 +902,43 @@ body[data-view="filedoc"] #fileUpload{margin-top:auto;flex:none}
 .tw-colitem:hover{background:#eef6f2}
 .tw-colitem input{accent-color:#1f5c46;flex:none}
 @media(max-width:700px){.tw-colgrid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+
+/* ===== v29：首页 AI 成果生成 ===== */
+#homeRoot .tw-ai{padding-bottom:12px}
+#homeRoot .tw-ai-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+#homeRoot .tw-ai-panel{border:1px solid #e6edf8;border-radius:12px;padding:12px 13px;background:linear-gradient(180deg,#fbfdff,#fff);min-width:0}
+#homeRoot .tw-ai-head{display:flex;align-items:center;gap:10px;margin-bottom:9px}
+#homeRoot .tw-ai-ico{width:36px;height:36px;border-radius:10px;display:inline-flex;align-items:center;justify-content:center;flex:none}
+#homeRoot .tw-ai-ico svg{width:19px;height:19px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+#homeRoot .tw-ai-ico.g{background:#ecfdf5;color:#059669}
+#homeRoot .tw-ai-ico.b{background:#eff6ff;color:#2563eb}
+#homeRoot .tw-ai-head b{display:block;font-size:14.5px;color:#0f172a}
+#homeRoot .tw-ai-head span{font-size:11.5px;color:#94a3b8}
+#homeRoot .tw-ai-form{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px 10px}
+#homeRoot .tw-ai-form label{display:flex;flex-direction:column;gap:3px;font-size:11.5px;color:#64748b;font-weight:600;min-width:0}
+#homeRoot .tw-ai-form label.full{grid-column:1/-1}
+#homeRoot .tw-ai-form input,#homeRoot .tw-ai-form select,#homeRoot .tw-ai-form textarea{width:100%;border:1px solid #dfe7f3;border-radius:8px;padding:7px 9px;font-family:inherit;font-size:13px;color:#0f172a;background:#fff;box-sizing:border-box}
+#homeRoot .tw-ai-form textarea{resize:vertical;line-height:1.55}
+#homeRoot .tw-ai-form input:focus,#homeRoot .tw-ai-form select:focus,#homeRoot .tw-ai-form textarea:focus{outline:none;border-color:#93c5fd;box-shadow:0 0 0 3px rgba(147,197,253,.25)}
+#homeRoot .tw-ai-fileinfo{font-weight:400;font-size:11.5px;color:#94a3b8;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+#homeRoot .tw-ai-actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}
+#homeRoot .tw-ai-stats{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin-top:9px;font-size:11.5px}
+.tw-chip{display:inline-flex;align-items:center;padding:2px 8px;border-radius:999px;background:#f1f5f9;color:#475569;font-weight:600;font-size:11.5px}
+.tw-chip.warn{background:#fff7ed;color:#c2410c}
+.tw-chip.ok{background:#ecfdf5;color:#047857}
+.tw-chip.info{background:#eff6ff;color:#1d4ed8}
+.tw-pwatch{margin:10px 0 0;padding:10px 12px;border-radius:10px;background:#f8fafc;border:1px solid #e2e8f0;font-size:12.5px;line-height:1.75;color:#334155}
+.tw-pw-hd{display:flex;gap:6px;flex-wrap:wrap;align-items:center}
+.tw-pw-msg{margin-top:7px;color:#475569}
+.tw-pw-msg.ok{color:#065f46}
+.tw-pw-msg.warn{color:#c2410c}
+#homeRoot .tw-ai-go{margin-left:2px;color:#2563eb;font-weight:650;cursor:pointer;white-space:nowrap}
+#homeRoot .tw-ai-go:hover{text-decoration:underline}
+#homeRoot .tw-ai-flow{margin-top:9px;font-size:11.5px;line-height:1.7;color:#94a3b8;background:#f8fafc;border:1px dashed #e2e8f0;border-radius:8px;padding:7px 9px}
+#homeRoot .tw-ai-flow b{color:#64748b}
+#homeRoot .tw-ai-flow code{font-family:Consolas,monospace;font-size:11px;color:#475569;background:#eef2f7;border-radius:4px;padding:0 4px}
+@media(max-width:900px){#homeRoot .tw-ai-grid{grid-template-columns:1fr}}
+@media(max-width:520px){#homeRoot .tw-ai-form{grid-template-columns:1fr}}
 </style>
 </head>
 <body data-page-node-id="jLEUAKBVdFyEFMWNPuP2RO">
@@ -940,34 +977,34 @@ body[data-view="filedoc"] #fileUpload{margin-top:auto;flex:none}
 <aside data-page-node-id="UN6BWbC8ASigFSbarjHhZZ" class="sidebar">
   <div data-page-node-id="5DULRT6zpckVi7XGWEPDeF" class="logo"><div data-page-node-id="faJwsj7VIwZbTizcjINTkA" class="logo-mark"><svg data-page-node-id="IEcrKa7tbCaLaDmNzn42Qi" class="svg-ico"><use data-page-node-id="k0lZhp58i5wXQefaM48NB2" href="#i-book"/></svg></div><div data-page-node-id="Jzn5klcHTHVNuyK3fVDd50" class="logo-txt"><b data-page-node-id="GqfbkYKNRJfY7wB2tDwku7"><!--pnid:69HiXwCrzpyYCDfeNmpkdS-->教学管理</b><span data-page-node-id="zCwiYEW4AEeiPqnxjD92An"><!--pnid:kT78ZKtY9aofwMXP0B1rw8-->育人 · 同行</span></div></div>
   <nav data-page-node-id="Wn6CCHNHkQV63x4gNtC2N5" class="nav">
-    <div data-page-node-id="sNiZTf3nivRxrOZG2Aottb" class="nav-item active"><svg data-page-node-id="OcJGi3pO5Yu7OCCqF5aPV7" class="svg-ico"><use data-page-node-id="TLru2r7daZTmmqijyoKEI8" href="#i-home"/></svg><span data-page-node-id="pG0WfBM7hWRkT4ylmSIRuz"><!--pnid:TjrbdAFvN73XulKm3x2nIU-->工作总览</span></div>
-    <div data-page-node-id="oHajxrqeyAP8W7EHY9DT3V" class="nav-item parent" data-sub="sub1"><svg data-page-node-id="m79JxLm43HTed9KFMlHrzo" class="svg-ico"><use data-page-node-id="djQhTQsG2Kqh3JkmInFzAj" href="#i-layer"/></svg><span data-page-node-id="pUy3mVCSd8F4PnOxHknkbH"><!--pnid:MJetqa0H1VBel9DDOVpDbH-->教学管理</span><svg data-page-node-id="3kcfqPbZzTd6pyUzi3ndga" class="svg-ico sm arrow"><use data-page-node-id="xUGym0zl3tUGyF6l9oz3xr" href="#i-chev"/></svg></div>
-    <div data-page-node-id="24sgrUSNAXFvSs7ZrdvgOa" class="nav-sub" id="sub1">
-    <div data-page-node-id="i8aMvVLCrlhjZytAtnKaio" class="nav-item"><svg data-page-node-id="R8G7vBx5r8E7yJUDr3jWEy" class="svg-ico"><use data-page-node-id="4TgHfvvu74FVvJXsYLlSDP" href="#i-calendar"/></svg><span data-page-node-id="LBSjSkxmLHNtQRFtLBH1Fx"><!--pnid:8E1trlSrU9DCAPodzXvFU8-->课程安排</span></div>
-    <div data-page-node-id="R4uEgVb8cF9lTq4VjXSzNe" class="nav-item"><svg data-page-node-id="O1r7HqbVmOemWBsZ1nISlP" class="svg-ico"><use data-page-node-id="WSyAIsgMVZeGOttThdIuw6" href="#i-chart"/></svg><span data-page-node-id="fU8up2tpyWEgd9e9QRQADO"><!--pnid:bGF8ZknQgbKqIXESVcIOPk-->教学进度</span></div>
-    <div data-page-node-id="EeeaXBYT3M03FNA5PJNad1" class="nav-item"><svg data-page-node-id="vofPIyJ9nVaUPTce7ck1gH" class="svg-ico"><use data-page-node-id="SqhgRYOnjZC0OJ6pGaWLBd" href="#i-edit"/></svg><span data-page-node-id="6AYClL3tFKAVZnUHFDwFv0"><!--pnid:8fkMQtNNzrj08mhl67BMAP-->作业批改</span></div>
-    <div data-page-node-id="0pedyn2hFdRuZUiHKtNjW4" class="nav-item"><svg data-page-node-id="cZBP9GfPkZtpqHVk3I9xFu" class="svg-ico"><use data-page-node-id="zV0iPUMeoCWJIFG96SyhjI" href="#i-pie"/></svg><span data-page-node-id="m7GKZMHz8umayOfBOVZ6v9"><!--pnid:Cl0jEujC4cjjdWjcAJzr8W-->成绩分析</span></div>
-    <div data-page-node-id="LjwuvDl0qxxqSrEGuVn2rS" class="nav-item" data-subview="research"><svg data-page-node-id="heJ4mIhkxBqT3VW3NhDe0q" class="svg-ico"><use data-page-node-id="pNZasRVtfCHZVNq6TpI6rx" href="#i-book"/></svg><span data-page-node-id="smGUACA34ua3rLklkM29Bs"><!--pnid:aCbHCOxWPNBp5P0jRRuq7x-->教研教材</span></div>
-    <div data-page-node-id="p4Ky9AclSyaW5g3uSCrH9l" class="nav-item" data-subview="ask"><svg data-page-node-id="VrIQ4VAnoIfNtsOU7YUPFu" class="svg-ico"><use data-page-node-id="5nltY8a9snSrIP1MlNxrKa" href="#i-shield"/></svg><span data-page-node-id="zXIbM7ArLhTmdqshw0zAt9"><!--pnid:LerOWXq60j0mKxWCjuxF2I-->随机提问</span></div>
-    <div data-page-node-id="JK578zhgZGUXcr0gA5fqG9" class="nav-item" data-subview="observe"><svg data-page-node-id="aicYPfcqYudncATBp5PCEI" class="svg-ico"><use data-page-node-id="wGxIGUQYtn3KpqdTLvSkas" href="#i-edit"/></svg><span data-page-node-id="3pWmETzekGaRZriFPhTEfE"><!--pnid:mF5H84OG8bq26ndCyM0gOg-->课堂观察</span></div>
+    <div data-page-node-id="sNiZTf3nivRxrOZG2Aottb" class="nav-item active"><svg data-page-node-id="nGiJvq3MlPePQI7IgC1POG" class="svg-ico"><use data-page-node-id="MpPkQzmr2NLVkKWbt1OxkS" href="#i-home"/></svg><span data-page-node-id="kAvrXbGx4EkNDbAhbaD1Sj"><!--pnid:OmaTwvPlgaWfn8WjuYWBKi-->工作总览</span></div>
+    <div data-page-node-id="BOBz1qMF8ZZAJDL9BbsqGt" class="nav-item parent" data-sub="sub1"><svg data-page-node-id="HnzjSJZXdrYSavAFlTwjPj" class="svg-ico"><use data-page-node-id="m9ARxwRoxHcuCvIQ0s5oXt" href="#i-layer"/></svg><span data-page-node-id="WTvZIpOuDWBXOBvCtNhcEG"><!--pnid:wfsqlEkTmJ8o3w9HioUeFI-->教学管理</span><svg data-page-node-id="rNfeqW2ky1I47SPeumAZrZ" class="svg-ico sm arrow"><use data-page-node-id="yEWfr3nUf0Rt0sTmuKjKxT" href="#i-chev"/></svg></div>
+    <div data-page-node-id="DXEJPFHoejeGaXfsTXiicY" class="nav-sub" id="sub1">
+    <div data-page-node-id="vfLhsOLBhjCLPvSnNHIrCY" class="nav-item"><svg data-page-node-id="Ah7sQTBxkvXUwtSusUUX0b" class="svg-ico"><use data-page-node-id="0QwGZ0P5BWNqR034DbxYlu" href="#i-calendar"/></svg><span data-page-node-id="yOeVTxLk1xWFQzEp0QWDsq"><!--pnid:pZa3hvizd6JIm9kDppyguf-->课程安排</span></div>
+    <div data-page-node-id="7a1aLUeyHvdQQC9F1UFu82" class="nav-item"><svg data-page-node-id="NsREoAf3aQ6E6NofQBoQ8Z" class="svg-ico"><use data-page-node-id="UBPQWd94j1mVxNJBUubocs" href="#i-chart"/></svg><span data-page-node-id="BM5rbRgWr7SDeIQekXJBsx"><!--pnid:eUJieHJSBBSiZy6GrzOSJK-->教学进度</span></div>
+    <div data-page-node-id="wnz1xUq0UgGEgjoa4CqY5F" class="nav-item"><svg data-page-node-id="Xyvxovxh9SXsgfcFBY3kMY" class="svg-ico"><use data-page-node-id="tRzM1Ch1wdzfUv2ldvqrCZ" href="#i-edit"/></svg><span data-page-node-id="7dUG9C9GeKU0FZoyNggt9d"><!--pnid:DIVmzmkvjF2ZKtJxiMdxRn-->作业批改</span></div>
+    <div data-page-node-id="3KvInLmfQpomQXncQ1l9rM" class="nav-item"><svg data-page-node-id="aGlvCVDTytta9cm0OYUcef" class="svg-ico"><use data-page-node-id="d2G6YkOViOFNVVqe9tl7zJ" href="#i-pie"/></svg><span data-page-node-id="QfSuPDPzE7V9k54RCqCKKC"><!--pnid:dolac7jVMo2urT2GTpPWXm-->成绩分析</span></div>
+    <div data-page-node-id="4gRukFK2fF5lSEmhfoIiqD" class="nav-item" data-subview="research"><svg data-page-node-id="lOiGcFVn0KXelD2MBuL8QA" class="svg-ico"><use data-page-node-id="GjT6JytV9eqmuXnYQSnNQx" href="#i-book"/></svg><span data-page-node-id="42WfqPR1HfXQI9zM7bb7if"><!--pnid:ko798CL0FcOUuv6mME0qTN-->教研教材</span></div>
+    <div data-page-node-id="UjV8CcvTKuuzLf1ZNJVb7q" class="nav-item" data-subview="ask"><svg data-page-node-id="PMzpvZhIDSGxqN8obloVMd" class="svg-ico"><use data-page-node-id="1V0phxOMwV1WZHQy5d9qfX" href="#i-shield"/></svg><span data-page-node-id="gggajVG6KeCdAFeQpmh1TI"><!--pnid:xsHUWNNk40BrtSaAtn8F2I-->随机提问</span></div>
+    <div data-page-node-id="TbVwOgU8uNYELkTcf12uxU" class="nav-item" data-subview="observe"><svg data-page-node-id="R5Ky4vA49z1T4OKTRdznIP" class="svg-ico"><use data-page-node-id="fPrpkhpm17XOD8Ls7VQVd0" href="#i-edit"/></svg><span data-page-node-id="3t0duwAKO3vcyivKpB6tWk"><!--pnid:KgMWTRMp4LJ4jej1m3G8RT-->课堂观察</span></div>
     </div>
-    <div data-page-node-id="1zyfuaDG5n9cYiSWDFi9wX" class="nav-item parent" data-sub="sub2"><svg data-page-node-id="JTOvp7phHUTIErKAlw8Wfr" class="svg-ico"><use data-page-node-id="j14JBh5UpUPYOdeE1ixQaa" href="#i-users"/></svg><span data-page-node-id="2nnZpnHcZ4bd6r7NMV478x"><!--pnid:DGK8LcCwsqCl6RIoHVT50e-->学生与班级</span><svg data-page-node-id="hgjBYU8oiE9xnGIawGMHU6" class="svg-ico sm arrow"><use data-page-node-id="Bg2b4cqB4A6t67fbh6zUHO" href="#i-chev"/></svg></div>
-    <div data-page-node-id="O2KxOqnsMla4hxnaK5NMMo" class="nav-sub" id="sub2">
-    <div data-page-node-id="GlUJE1Fufmd3sBIDdZkgYE" class="nav-item" data-v2="roster"><svg data-page-node-id="YrXcoNElh3hV9MrbU5kvPZ" class="svg-ico"><use data-page-node-id="UrDe7z3GQE0uhaaKnXfg9K" href="#i-users"/></svg><span data-page-node-id="ZwN8wxuaiBDmYiSbp1TIOo"><!--pnid:8TLLP3joth1wK1AEd314qd-->学生名单</span></div>
-    <div data-page-node-id="lUdMSnkeNWMbuVkm8m6ZtU" class="nav-item" data-v2="seats"><svg data-page-node-id="Og3oCg4e16cUAhVtsf0D5J" class="svg-ico"><use data-page-node-id="MBGwcRZcYC1qnQnlPru8mK" href="#i-grid"/></svg><span data-page-node-id="rNVtCrewKJ4RfxRsiJjkWO"><!--pnid:3J5jVOFJLTpZXs2mHS7VrY-->座位表</span></div>
-    <div data-page-node-id="xmwdsJaX04CvXTxJKmMVAg" class="nav-item"><svg data-page-node-id="s4cDd3cGVeeXRowaf3kxGY" class="svg-ico"><use data-page-node-id="oWrzGgSlSXF74aFR7MQJle" href="#i-alert"/></svg><span data-page-node-id="3bIDMCrblfdzIJSQ7GdUEU"><!--pnid:CY0XUfUujkQPM4UMbUbSzW-->学生预警</span></div>
-    <div data-page-node-id="Bk3YUqsOD7D5MEZT0S6j2J" class="nav-item" data-subview="exam"><svg data-page-node-id="edhkrm3fNXDOO7uxWDLS8s" class="svg-ico"><use data-page-node-id="lfo8iXmiQqPlkJpWOcGxGB" href="#i-chart"/></svg><span data-page-node-id="uqeuV7KsQwDR4hTk45YDEc"><!--pnid:ZSCPnILgbKQkOwQathQsQk-->学生成绩</span></div>
-    <div data-page-node-id="D5PS6dpOXVYL7PhcOy5RX7" class="nav-item" data-subview="growth"><svg data-page-node-id="OgntNTn2rTg0BuH8xmgojh" class="svg-ico"><use data-page-node-id="wYsHNoUXnGrj3RuE7k3EBt" href="#i-heart"/></svg><span data-page-node-id="JDOwF8ncs9xZyqOF5F57UI"><!--pnid:GANsNhKM7DYP0RgFfI3J17-->学生成长档案</span></div>
+    <div data-page-node-id="nXiC2Nw2LiFtovY4seY4Fi" class="nav-item parent" data-sub="sub2"><svg data-page-node-id="XpwQinLMtLi94qul4qIMk9" class="svg-ico"><use data-page-node-id="htjxDw6cP59vJsbDDgG7Dc" href="#i-users"/></svg><span data-page-node-id="QSPlEtBwhXojDJgt9SdBrS"><!--pnid:M5PTli0RyRC5xZ1BZUMb0t-->学生与班级</span><svg data-page-node-id="FTZr8z1KbFwjfTXbWgJEq6" class="svg-ico sm arrow"><use data-page-node-id="UEgQn9uttekjfUdv6Qooh7" href="#i-chev"/></svg></div>
+    <div data-page-node-id="dP20pqk6CSJqONAMZH945e" class="nav-sub" id="sub2">
+    <div data-page-node-id="M3Ds26vNwxGLdjQVcAtXXI" class="nav-item" data-v2="roster"><svg data-page-node-id="rj2pEQUZ2nhKlmEeE0UFUX" class="svg-ico"><use data-page-node-id="fHsKVdC5DCL5nKs3ZHR33y" href="#i-users"/></svg><span data-page-node-id="qMm6gAHlXsTOWrMgDWy6BS"><!--pnid:BypOlJCbbBb4RrtLaBx5gw-->学生名单</span></div>
+    <div data-page-node-id="h7rBUnaPnMQw1sakJrXeZ9" class="nav-item" data-v2="seats"><svg data-page-node-id="Krja59h8Gk4DAmqPWfVXsq" class="svg-ico"><use data-page-node-id="qM8p8Pce8vabfXoh8zVEBM" href="#i-grid"/></svg><span data-page-node-id="DeTX1k1u2sNWRaXjNff06q"><!--pnid:kZUR4QlhzzpY18SpapGNZT-->座位表</span></div>
+    <div data-page-node-id="ShQQmOfE13S4HeHgz1MCyE" class="nav-item"><svg data-page-node-id="V7OX1uHDyQ6KjMc5xQVCat" class="svg-ico"><use data-page-node-id="e1XotKzL3i4bERL2p6WZQP" href="#i-alert"/></svg><span data-page-node-id="UbSQH1tM9wQaBYbNlGdkXN"><!--pnid:TTRUC1Pko7VDEpT3ebwvfU-->学生预警</span></div>
+    <div data-page-node-id="fG9HA4ViWYOKIJc9bYiurT" class="nav-item" data-subview="exam"><svg data-page-node-id="MWDQsLGgqTWk9YQ4gkvbx1" class="svg-ico"><use data-page-node-id="STqkomLZtmGDciOOirZOWL" href="#i-chart"/></svg><span data-page-node-id="VlloayfzBRK5eob42ZsAo8"><!--pnid:ayqFyFsSY4kOQiiiEnmbG9-->学生成绩</span></div>
+    <div data-page-node-id="sSJJEdu0OIjXLzbYbOjunO" class="nav-item" data-subview="growth"><svg data-page-node-id="RskEPWeaZg8uTkKqVuzNxL" class="svg-ico"><use data-page-node-id="9iY17nzlvuU2rFFqEfO5g4" href="#i-heart"/></svg><span data-page-node-id="8We9O730yeDtLNVx3nwDeU"><!--pnid:8XmV7SeV27eGKLH7L14dZX-->学生成长档案</span></div>
     </div>
-    <div data-page-node-id="EK8lzoNuAENvDfbSLYi8y6" class="nav-item parent" data-sub="subDaily"><svg data-page-node-id="e7pazquWgGWyQ4DOyNbEZG" class="svg-ico"><use data-page-node-id="lrUkPSfcs991yKiQi7bXFK" href="#i-folder"/></svg><span data-page-node-id="DV4CnVjRCCC4Tbl3iWTuXn"><!--pnid:SWxJWazfDH69CHSIkGVU9v-->日常事务</span><svg data-page-node-id="g4GRk6ihm0MJ6oOcvPmfUJ" class="svg-ico sm arrow"><use data-page-node-id="Z6eXfCEptCWKrXW2AQbhfq" href="#i-chev"/></svg></div>
-    <div data-page-node-id="N0PRSKAZg41ggckta3UYo5" class="nav-sub" id="subDaily">
-    <div data-page-node-id="RFAdXSFjAcOymCNzCx3j8i" class="nav-item" data-v2="classmanage"><svg data-page-node-id="IkhWulEFcVn3MPrFuE4fEF" class="svg-ico"><use data-page-node-id="NngwDbDHRmN5Zp7XneELdq" href="#i-grid"/></svg><span data-page-node-id="lsFo8p8H2iG1B55naZ5F2Z"><!--pnid:MxM4d5UFOyirTyTxBNZ2xC-->班级管理</span></div>
-    <div data-page-node-id="A9T2WMmIONhqxGjZbk7CRZ" class="nav-item" data-subview="parent"><svg data-page-node-id="Z5076RZF1GOIIVmz89ZiQP" class="svg-ico"><use data-page-node-id="FlxFTtgtIlm6RdETDG4zhu" href="#i-msg"/></svg><span data-page-node-id="UdymcEX8fkcP0RlwOfm9AN"><!--pnid:WPWRhR0BVAa9raQ9A7JFvt-->家校沟通</span></div>
-    <div data-page-node-id="5u7WPyRIs5LMvXdj0S88Q3" class="nav-item" data-subview="archive"><svg data-page-node-id="Wd4vQXrrTMDiEoPNAhlTJb" class="svg-ico"><use data-page-node-id="p26kw839VC8Y2pQqYa5FLm" href="#i-users"/></svg><span data-page-node-id="SUXI3WMcwzBYTZ7YoS8ynx"><!--pnid:kZZYXj6HQyeH28WNA58jAJ-->学生档案</span></div>
-    <div data-page-node-id="2opPIVZCdDswGk1s3UeJFF" class="nav-item"><svg data-page-node-id="4liO9DA5Rg1IIEroU47c40" class="svg-ico"><use data-page-node-id="AgPRpFH7iHwGdHforE6UES" href="#i-folder"/></svg><span data-page-node-id="R1kRFNfenpOC5RGdJOF7Ft"><!--pnid:NT7LI85v3Ma48UrMXwtwaW-->文件资料</span></div>
+    <div data-page-node-id="awx8za83MUi21Dxm70i6QA" class="nav-item parent" data-sub="subDaily"><svg data-page-node-id="6puxYYJzTwztI9k7YbPFPN" class="svg-ico"><use data-page-node-id="XyJ9hWhLZWgJMnqUbpvqCQ" href="#i-folder"/></svg><span data-page-node-id="NwUuDDfVRFulCMpmKeltKj"><!--pnid:ekdGEGs3ZbOIvhVecNftu0-->日常事务</span><svg data-page-node-id="6FH3M5X0anYjJm103qfupd" class="svg-ico sm arrow"><use data-page-node-id="2yx0hhuzSN0cP4w4pJ6J9L" href="#i-chev"/></svg></div>
+    <div data-page-node-id="eyPck7MQccg6PHwwXDbWAI" class="nav-sub" id="subDaily">
+    <div data-page-node-id="XyZ550wRk3MvLyF5CKSWIC" class="nav-item" data-v2="classmanage"><svg data-page-node-id="hU5HSomib71k7vKGkgZ88h" class="svg-ico"><use data-page-node-id="84xt50tOXz9sAQqXWcdo75" href="#i-grid"/></svg><span data-page-node-id="6vk3W5NIWEwSHmqiAVl9dY"><!--pnid:jXls5F0qVNZhKr0LG4YyVF-->班级管理</span></div>
+    <div data-page-node-id="B1wwCx7TQss1BteVgUB7OZ" class="nav-item" data-subview="parent"><svg data-page-node-id="evcNqf3TUwj0IyKdBDzmHs" class="svg-ico"><use data-page-node-id="lPYVqch8fYPWFY2TIRXzXz" href="#i-msg"/></svg><span data-page-node-id="TFaaO9QPEgGBHjSgdjWvEa"><!--pnid:TIGg4FPl1009JhyAN4lVms-->家校沟通</span></div>
+    <div data-page-node-id="UxNuCsYrlzg0AL8MiVaadq" class="nav-item" data-subview="archive"><svg data-page-node-id="eIXXLc2UleYu1bNZl09D5U" class="svg-ico"><use data-page-node-id="b25t32KSWDEJVZOrITeuCn" href="#i-users"/></svg><span data-page-node-id="eF1eLrl3PuebobYMm15thw"><!--pnid:UiozeirQmeKPobg5NuXnmw-->学生档案</span></div>
+    <div data-page-node-id="FDtO3G8wWdCYIBE07hsSOL" class="nav-item"><svg data-page-node-id="E2oxI1OBmWbtZQ1IoffZRl" class="svg-ico"><use data-page-node-id="eugCOcLjsPrpiZIK12mB2L" href="#i-folder"/></svg><span data-page-node-id="L5v6lCHhe8aXe4Ne4yaQoH"><!--pnid:I2TS2mEF5wxSs4uLXlaTfT-->文件资料</span></div>
     </div>
-    <div data-page-node-id="xV1KkUx3tnrxek1DueN7fr" class="nav-item"><svg data-page-node-id="5nKSnMy5MaqAkqzplArHFO" class="svg-ico"><use data-page-node-id="njeZarX1DjqHmQBD2mzDdF" href="#i-clock"/></svg><span data-page-node-id="Hje7E3uZjDNykZhWLotTgB"><!--pnid:5qKg495clcvAOQCHYmFEZ6-->我的日程</span></div>
-    <div data-page-node-id="4tyEGO1nvSwxKGD1VhQw2D" class="nav-item"><svg data-page-node-id="XaR6K406jUJHLyKI0nLpKB" class="svg-ico"><use data-page-node-id="EDgE57pXCUnZ90trTWfitx" href="#i-edit"/></svg><span data-page-node-id="zImcTH9bn8L48y9pdMR2vk"><!--pnid:qmgqpSvszUQH8yBMbfqOhs-->便签</span></div>
+    <div data-page-node-id="9rZFXDKq1dfljkNDRffiD0" class="nav-item"><svg data-page-node-id="XSfFTgMWcrd4s7Ym18yK9W" class="svg-ico"><use data-page-node-id="F4UHrx0zp2Sa9k99tIaV7Q" href="#i-clock"/></svg><span data-page-node-id="p9Z3mAj4FopazYqBLLyciv"><!--pnid:dOSDIIZs5Wq1OQ3UwmyNqR-->我的日程</span></div>
+    <div data-page-node-id="UHnlHkjqYDF9jQkps6ke0F" class="nav-item"><svg data-page-node-id="xbDKr85ZR4uZFXWksylwDN" class="svg-ico"><use data-page-node-id="6p50OkM1sXqXBK7mhTef3q" href="#i-edit"/></svg><span data-page-node-id="t39kar5LmG7R9BO6VxfiJK"><!--pnid:863CG17qtmk3TrH30sDRcr-->便签</span></div>
     </nav>
   <div data-page-node-id="MxbdET2rbquF0XIPUCcDJ2" class="side-foot"><p data-page-node-id="OaTQuZDdzMFWKgjebWcBic"><!--pnid:ROX7OZREG7Re24JQCfaOFR-->让教学更从容<br data-page-node-id="Kaj1EB5VQP2kkORp0TICck"><!--pnid:EOsAwqQAdNijz8RJVPbpc2-->让成长<b data-page-node-id="1jU15rW1Kg8UsvnyBR2yBb"><!--pnid:bl35HTwpg4EzWeJmt4ly8q-->看得见</b></p>
     <svg data-page-node-id="W3oqh5UWBTgbw9fQlKrMJ6" class="side-city" preserveAspectRatio="none" viewBox="0 0 212 60"><defs data-page-node-id="qVikkeUMdvUbMDjA9wi923"><linearGradient data-page-node-id="zdJgv56a1uMxTSXOs4kw3J" id="cityg" x1="0" x2="0" y1="0" y2="1"><stop data-page-node-id="yU0hW4qsAtRM9olFWmsreD" offset="0" stop-color="#2ee6a8" stop-opacity=".5"/><stop data-page-node-id="TgIue5sOqaxXpXKTSlr4i7" offset="1" stop-color="#2ee6a8" stop-opacity="0"/></linearGradient></defs>
@@ -1171,7 +1208,7 @@ body[data-view="filedoc"] #fileUpload{margin-top:auto;flex:none}
       <div data-page-node-id="FeD2uyJ8YFz8C1u3hoiTMp" class="stu-toolbar">
         <select data-page-node-id="eWVNhDbUuAET7akrUNjErz" class="btn-sm ghost" id="pcStatus" style="padding:0 10px"><option data-page-node-id="NAJGAUZbHkpKZJNmYfXFM2" value><!--pnid:X8WNQYUoYC2IEZZ2Q2RdmP-->全部状态</option><option data-page-node-id="zxQPtzZqjhsjgi6X5M5Iw9"><!--pnid:MSexlc8njjnpct2dIC2Lhm-->待跟进</option><option data-page-node-id="TYDuMg67rMIeGdgIJ6Glgm"><!--pnid:e8nn69xxWx4Kj89ACuoT3U-->已跟进</option></select>
         <button data-page-node-id="CSLJooCIhSh9CXJoZ120mR" class="btn-sm" id="pcAdd"><svg data-page-node-id="EcESl2SBtbDBGgAHu05b8M" class="svg-ico sm"><use data-page-node-id="dDieQMjDfuG1xEONYLdb65" href="#i-plus"/></svg><!--pnid:MIDJSSkJTnDik8w5fPlERV-->记录沟通</button>
-        <button data-page-node-id="iHNfa4KwGpOwvt7sFd5Jn6" class="btn-sm" id="pcImport"><svg data-page-node-id="IQtU0SYke15Zb9FbciUJxT" class="svg-ico sm"><use data-page-node-id="asdLWovHjSnMzMB3IitGN9" href="#i-upload"/></svg><!--pnid:aB5IVBTS5b7o38c1qsUIGo-->一键导入 Excel</button>
+        <button data-page-node-id="6BRzmqVscTKwQuUNZGcCkb" class="btn-sm" id="pcImport"><svg data-page-node-id="GIcWMWU5YKwYs2kZ92hvLy" class="svg-ico sm"><use data-page-node-id="vrj0E7PetDRtaJTPySqlTx" href="#i-upload"/></svg><!--pnid:m7qjHT8CzIKDop9AaozU8H-->一键导入 Excel</button>
         <button data-page-node-id="9KDMflqLpqcrtU9A96ekrO" class="btn-sm ghost" id="pcExp"><!--pnid:leD5uV67ZC3VjXxvF97H0h-->导出CSV</button>
       </div>
       <div data-page-node-id="a4A58mokQfxjV8OX2NpdHP" class="big-table-wrap"><div data-page-node-id="DgT7vQ2QJWAcdznxx0tMSx" class="big-table-scroll"><table data-page-node-id="zHXOFjH9Xkdzm02I4dBWjt" class="big-table"><thead data-page-node-id="gnHS7lY1acwyd1c5mlOLa5" id="pcHead"></thead><tbody data-page-node-id="LBSTUlTUsJqsBUW2LG1E6K" id="pcBody"></tbody></table></div></div>
@@ -1179,7 +1216,7 @@ body[data-view="filedoc"] #fileUpload{margin-top:auto;flex:none}
     <div data-page-node-id="DkUUXslfDDYNapB9jmbFl9" id="visitPane" style="display:none">
       <div data-page-node-id="QecHmB33RPZ02mBE2F6s7J" class="stu-toolbar">
         <button data-page-node-id="IgRVdWT2qdJfTMKBekj3xh" class="btn-sm" id="viAdd"><svg data-page-node-id="338kCaILvVHnsxGvnHDEhs" class="svg-ico sm"><use data-page-node-id="eAQ6RcJ35oP11vqFUmaOXd" href="#i-plus"/></svg><!--pnid:2RKBibZ2u9yXppk34CzIjP-->新增家访</button>
-        <button data-page-node-id="y2XHQdz47m3llaV4oYX2UP" class="btn-sm" id="viImport"><svg data-page-node-id="Z90qmJsNlmxVaxVLlTLg6D" class="svg-ico sm"><use data-page-node-id="x1FSiFg05eONsrcpWLR9nM" href="#i-upload"/></svg><!--pnid:9SFRUrdDzd55siSKfflVbX-->一键导入 Excel</button>
+        <button data-page-node-id="jSaZQDncD9L0aqgby6Xidr" class="btn-sm" id="viImport"><svg data-page-node-id="3wqtwsQO89Est8Z25NnJSg" class="svg-ico sm"><use data-page-node-id="kWyTythX8cCY9iimk4Yg34" href="#i-upload"/></svg><!--pnid:W1KydPxem2OBqmXNfa4wZw-->一键导入 Excel</button>
         <button data-page-node-id="dKqXBpjyrZkhQcgqb43o5I" class="btn-sm ghost" id="viExp"><!--pnid:uFCM0obTLUriQjLk89Wt7X-->导出CSV</button>
       </div>
       <div data-page-node-id="fgQmaCk80iaLMrHFoq0SWp" class="big-table-wrap"><div data-page-node-id="cWZxlKndtBFH2sDsiCzw6P" class="big-table-scroll"><table data-page-node-id="VyyjP4X2EGtxxzuxoDk7IN" class="big-table"><thead data-page-node-id="aD7fJ3LmPtCLKkCgo8ThKR" id="viHead"></thead><tbody data-page-node-id="jjEHlNLc7WzAetJJoBPmxz" id="viBody"></tbody></table></div></div>
@@ -1258,7 +1295,7 @@ body[data-view="filedoc"] #fileUpload{margin-top:auto;flex:none}
     <div data-page-node-id="xRCm1mEa9tKvl3YObiDWrc" class="sub-tabs">
       <div data-page-node-id="6gRysg8a2gDvzWNL8aBZQ4" class="st" data-goview="archive"><!--pnid:Yq7QEqJkx0KelOhx43ThEg-->学生档案</div>
       <div data-page-node-id="8JuaAzkWPRQSyNGlhT6yXm" class="st on" data-goview="exam"><!--pnid:M3fpRzHf0psQKdmuRJjc7I-->学生成绩</div>
-      <div data-page-node-id="8lZJw21uXNqi5AO9FNBpdf" class="st" data-goview="report"><!--pnid:BXjmAY6jdI8IElh8PN7GGt-->学情分析报告</div>
+      <div data-page-node-id="ts74RM5Gt4I7Yp8xw9cfwR" class="st" data-goview="report"><!--pnid:BPuq2ZM9tzhyOjSk5UGJjO-->学情分析报告</div>
     </div>
     <div data-page-node-id="GppHxxqoJGuedNS27gjNlr" class="stu-toolbar">
       <select data-page-node-id="A2KqCnqODmYA0kTy1OGcNA" class="btn-sm ghost" id="exClass" style="padding:0 10px"><option data-page-node-id="a05I0YYVF8If4P6qyUAnYG" value><!--pnid:r6X72fVGkwBEch5s9cDAzl-->请选择班级</option></select>
@@ -1283,42 +1320,42 @@ body[data-view="filedoc"] #fileUpload{margin-top:auto;flex:none}
       <thead data-page-node-id="ahICmVQ4MNOJXbYVimQdw0" id="srHead"></thead><tbody data-page-node-id="CinGg6e2i4FA0crYcAN9Fx" id="srBody"></tbody>
     </table></div></div>
   
-  <div data-page-node-id="LcD4tEkFT8AEcwQzcLJSLu" id="hbReportView">
-  <div data-page-node-id="Rg69JD1T8Mvy51UuMUesfM" class="rp-bar">
-    <button data-page-node-id="JlCreKVAx2ZWihXZSSukVK" class="rp-btn" id="rpHome" type="button"><svg data-page-node-id="UMdbopQMct8oTnlyE8M46b" viewBox="0 0 24 24"><path data-page-node-id="Gk2OKKrFwzvRTmh7P0q6H2" d="m3 10 9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><path data-page-node-id="dIgrbMJ1NdMcvwVkEcuegW" d="M9 22V12h6v10"/></svg><!--pnid:pAj3oUDVU2ibadtoC6UXIT-->返回首页</button>
-    <button data-page-node-id="JGmPsijKKHtlV4aDLrQUhR" class="rp-btn" id="rpCopy" type="button"><svg data-page-node-id="kElsrzpRUF8hWkLtO57iUV" viewBox="0 0 24 24"><rect data-page-node-id="VKI9f4aO5tJt5Brg3kmiF6" height="13" rx="2" width="13" x="9" y="9"/><path data-page-node-id="rCAYY6SIge3VYyiEIjVE55" d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg><!--pnid:rxDVw5slIeUwT5KjxVDRuv-->复制全文</button>
-    <button data-page-node-id="TvOATdUpHslQrxxyNkKDoB" class="rp-btn primary" id="rpPrint" type="button"><svg data-page-node-id="JjKH7HdbrghLJBPdRoYHYl" viewBox="0 0 24 24"><path data-page-node-id="cOmLFDBbaZ703zYilq2wxb" d="M6 9V3h12v6M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2M6 14h12v7H6z"/></svg><!--pnid:Gr3sEcOAsmgaabF1WzikqE-->打印 / 存为 PDF</button>
-    <label data-page-node-id="uPrW518VshYMy3MkNsl1mo" class="rp-week"><!--pnid:11e6iKcy5774tTN2ZuluvK-->按周生成 <select data-page-node-id="CunsZDBLuO8sK7YJeljl46" aria-label="选择教学周" id="rpWeek"></select></label>
+  <div data-page-node-id="PwM7FC71ajOXPn89NgP6wv" id="hbReportView">
+  <div data-page-node-id="6FgagMa9dKKkmtmn5K61GF" class="rp-bar">
+    <button data-page-node-id="Gj6yKmY1MlA4twDJqF8WSz" class="rp-btn" id="rpHome" type="button"><svg data-page-node-id="vI2GOzZIguM1fYlmNSe6ox" viewBox="0 0 24 24"><path data-page-node-id="oeJYjHpFIahJJnMtpxJeCN" d="m3 10 9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><path data-page-node-id="Z6Wwf0I1WTQ0qgvT1MZSSt" d="M9 22V12h6v10"/></svg><!--pnid:4IqZdKuwptDm7JWfMJ6A8y-->返回首页</button>
+    <button data-page-node-id="z4ZEQRrNTA97mLvM2X6wZM" class="rp-btn" id="rpCopy" type="button"><svg data-page-node-id="3ZnVorD0fI1RBJys7d3XFZ" viewBox="0 0 24 24"><rect data-page-node-id="4wulaQZfsBRTgyULsqlku8" height="13" rx="2" width="13" x="9" y="9"/><path data-page-node-id="wk5I6X5IBPUdtnNw0qr75g" d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg><!--pnid:lVbbTxZ5qLBzY6ftmHZQgK-->复制全文</button>
+    <button data-page-node-id="L8sQDVc8gps4pSlGgDLk05" class="rp-btn primary" id="rpPrint" type="button"><svg data-page-node-id="ykFGY4Y9FMKlG8ImWnDs7O" viewBox="0 0 24 24"><path data-page-node-id="fJiAvJve1ajdbk8UxnJ6Pi" d="M6 9V3h12v6M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2M6 14h12v7H6z"/></svg><!--pnid:BoYfsdM9TljB4oAwbJXGel-->打印 / 存为 PDF</button>
+    <label data-page-node-id="OAgt09jp6cd5e6vrGuJIa2" class="rp-week"><!--pnid:etj3b2btsSm7lKlqw4dJDE-->按周生成 <select data-page-node-id="u9ZRQGF02eQmepd5Iw4t7e" aria-label="选择教学周" id="rpWeek"></select></label>
   </div>
-  <div data-page-node-id="Gf6pjq3Nwy7aKsvwJubcZJ" class="rp-sheet" id="rpSheet">
-    <div data-page-node-id="Q7PLa7f4w9j0XIl56tYwku" class="rp-top">
-      <span data-page-node-id="vleSLnj1yTpbR2qS7GUke9" class="rp-file"><svg data-page-node-id="ZLRe6iwrO5yi19t0pZYWLc" viewBox="0 0 24 24"><path data-page-node-id="gip6Q2E4vOH57xz5iYymJC" d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path data-page-node-id="LYH7u6xDx2OneId1NGtPrz" d="M14 2v6h6"/></svg><!--pnid:YpBf5YpFXO87BthwpCTcDr-->班级学情多维分析报告.html</span>
-      <div data-page-node-id="gWZZDsUzApkdMUrCRCDN5R" class="rp-code"><!--pnid:uPPQzVxTz1tZy0sB2nnxoD-->报告编号<br data-page-node-id="c1OQxIB4MeNWhZ51OpKoQu"><b data-page-node-id="vpI6Xui1kREU1mwDtH0k4W" id="rpCode"><!--pnid:aZnmlFQUYM9MYbWxQJyKcO-->XB-42-W8</b><span data-page-node-id="eVbaEBvx1BcWTRuohPIPhx" class="rp-ok"><!--pnid:VM7segLFehj5gDQzcxOU4q-->已核对</span></div>
+  <div data-page-node-id="DrQsKPsBdTLyef7BJ9Uif0" class="rp-sheet" id="rpSheet">
+    <div data-page-node-id="7zFwFHUHfdoAXz2O00F7x3" class="rp-top">
+      <span data-page-node-id="tSfzuEfFtmEvsZNElwg8pI" class="rp-file"><svg data-page-node-id="SVkjgMU1RZ4vcpvChGSg9H" viewBox="0 0 24 24"><path data-page-node-id="TjQ0wKGmGPQAdKhtnNBOHK" d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path data-page-node-id="QZnRFRMpFdAddsTKUB1GHr" d="M14 2v6h6"/></svg><!--pnid:zPoWaXOsZHOzstk9Fcig1f-->班级学情多维分析报告.html</span>
+      <div data-page-node-id="8GkHCSwD7RkyKjtjQH5QMF" class="rp-code"><!--pnid:KyoWEbVTg1Hpt1UAYz1cqk-->报告编号<br data-page-node-id="sl7AIq6GOD3mQvIfBWEd9p"><b data-page-node-id="T6Y0vZB6CbH87t5hc4v3ih" id="rpCode"><!--pnid:1E2M4ZfHB5vyonFbb6vfmy-->XB-42-W8</b><span data-page-node-id="Rl95ZNeKPFmVhT5IhmyAYC" class="rp-ok"><!--pnid:senPB8u3REwQfmzXVXw9fY-->已核对</span></div>
     </div>
-    <h2 data-page-node-id="MPeAfZFri5uj8K1O0fL7K9" class="rp-title" id="rpTitle"><!--pnid:VBE0bQ6Jthe54W4OJ7JdXq-->班级 学情多维分析报告</h2>
-    <p data-page-node-id="UvCCADJyHFb2N31Dwtg1k2" class="rp-meta" id="rpMeta"></p>
-    <div data-page-node-id="pVmna4rNDP1l3D0Pb9TmG8" class="rp-hr"></div>
-    <div data-page-node-id="4j33yaISJCQTM3026rLJ3X" class="rp-hero" id="rpHero"></div>
-    <div data-page-node-id="pVnZrY9QlMQQI9NM0P487u" class="rp-stat4" id="rpStat4"></div>
-    <div data-page-node-id="CNfg0SZs6f4IdVXBlP3SB4" class="rp-sec">
-      <h3 data-page-node-id="kPELlWpGDB6bXHHIdMqPmz" class="rp-sec-h"><svg data-page-node-id="bQmy1rDe6OAbYks2zkWaLK" viewBox="0 0 24 24"><path data-page-node-id="FFAOV3rH05BvHHyi4OOZhs" d="M3 3v18h18M7 15l4-4 3 3 5-6"/></svg><!--pnid:wYGYE3YVajs7854wQLZpaf-->一、成绩分布</h3>
-      <div data-page-node-id="itc9r3Pj4O0AhM27YuJM23" class="rp-dist" id="rpDist"></div>
-      <div data-page-node-id="YhMp98FZSkxYaoDplWpBeK" class="rp-summary" id="rpDistSummary"></div>
+    <h2 data-page-node-id="41xcURAxwmqdHk33dPCxjH" class="rp-title" id="rpTitle"><!--pnid:5Y2cUU16bSTFdq5ARjfGSv-->班级 学情多维分析报告</h2>
+    <p data-page-node-id="LwEyzjvqfONqUFlSh7TaND" class="rp-meta" id="rpMeta"></p>
+    <div data-page-node-id="TJnL8nQq8kr7yN4zI9d3BQ" class="rp-hr"></div>
+    <div data-page-node-id="hmMYgzgtxxTj3czu3UBAb5" class="rp-hero" id="rpHero"></div>
+    <div data-page-node-id="9lRavxscwZviJdfszkycb6" class="rp-stat4" id="rpStat4"></div>
+    <div data-page-node-id="MucbgXk2fVLLSmxIL96HPa" class="rp-sec">
+      <h3 data-page-node-id="pW7FslUhzoMcu4byp1rlLl" class="rp-sec-h"><svg data-page-node-id="0XE1WglTZM47UsLSzYmQSZ" viewBox="0 0 24 24"><path data-page-node-id="CE0cDdrvTF7PcsZwfRl7Ls" d="M3 3v18h18M7 15l4-4 3 3 5-6"/></svg><!--pnid:BhIeHXnGYUDSHRtV2rqef7-->一、成绩分布</h3>
+      <div data-page-node-id="WLiiupeJEh5An5SWUnTeZi" class="rp-dist" id="rpDist"></div>
+      <div data-page-node-id="bkddSn8tDZSgYf7tcSN5Yc" class="rp-summary" id="rpDistSummary"></div>
     </div>
-    <div data-page-node-id="qZNfq0TK3t7fcPERGVhvpu" class="rp-sec">
-      <h3 data-page-node-id="AuDupzTZIkk0oBYTksIKda" class="rp-sec-h"><svg data-page-node-id="Q0J9tahjX0Y0O9UI17cxFF" viewBox="0 0 24 24"><rect data-page-node-id="9Kuh7Nj9QedU23eyfuJfTS" height="17" rx="2" width="18" x="3" y="4"/><path data-page-node-id="wbC015UI4kuPQOwXTcbIJQ" d="M3 10h18M8 2v4M16 2v4"/></svg><!--pnid:GcSVZFGf5Ola88kBWSBlzR-->二、学科对比</h3>
-      <div data-page-node-id="mIstFN5fX1wzsFFIp97I2a" class="rp-chart" id="rpSubjectChart"></div>
-      <div data-page-node-id="gZxPOCQp4xfNXu7e5hn3nk" class="rp-callouts" id="rpCallouts"></div>
+    <div data-page-node-id="bbue6CHDXmsYX2IxLZpK9u" class="rp-sec">
+      <h3 data-page-node-id="ba20sbXSDbxo0azcNtEJcn" class="rp-sec-h"><svg data-page-node-id="F9mBUf0R8d5hYToFTpQh6i" viewBox="0 0 24 24"><rect data-page-node-id="x0PG2hsZUm1Bs5g9kgwKCu" height="17" rx="2" width="18" x="3" y="4"/><path data-page-node-id="Ilg6l5QzwWHN809mWp7Jue" d="M3 10h18M8 2v4M16 2v4"/></svg><!--pnid:V8uTSsKR2VRsrnqbr9B6ub-->二、学科对比</h3>
+      <div data-page-node-id="lRFx1kpmZb8FzgZma6xSaR" class="rp-chart" id="rpSubjectChart"></div>
+      <div data-page-node-id="1oxQm0FHOkcvQlhaDEY2oZ" class="rp-callouts" id="rpCallouts"></div>
     </div>
-    <div data-page-node-id="QhQHdcntDy5Y6ag61P1CKw" class="rp-sec">
-      <h3 data-page-node-id="t1ZzZTWVz9Tn1Rix6T4WtK" class="rp-sec-h"><svg data-page-node-id="G1Ik7JISfasBwyw4TZOk7G" viewBox="0 0 24 24"><path data-page-node-id="Dy9P7K5Iw1YY84IK5Wa3Lz" d="M12 2 2 7l10 5 10-5-10-5z"/><path data-page-node-id="uvoIpjGaJQtwzMLIDM9C3f" d="M2 17l10 5 10-5"/></svg><!--pnid:psQlyLGdyLn6szYBguPRGJ-->三、重点关注学生</h3>
-      <table data-page-node-id="hcQwjpBQ6lE6rrshmbNj38" class="rp-table"><thead data-page-node-id="9LGxsCuNGIttO81kXYvrbm"><tr data-page-node-id="O4emFJ1bEYYj79kR6uvfie"><th data-page-node-id="UNq0uujTgiEVXnBCwRd4Mo"><!--pnid:TGqQ9RBeGfOTkRJylG6Y6Q-->学生</th><th data-page-node-id="7aEYIuzii7t0c1fGtA64qY"><!--pnid:ZlgAUjUEUlGPU2uVA8biqB-->级别</th><th data-page-node-id="pMghJHpuFhjNnembd7bVd7"><!--pnid:1eldldceeWEWzxTs9OyOdo-->类型</th><th data-page-node-id="jjDvzlHmPfliyEpeL5wCsP"><!--pnid:JJf1XeuYAEArUoxL7OskXj-->触发原因</th><th data-page-node-id="o4ONowEJqhArBuDOjz2lF6"><!--pnid:9BDw5adJVcbHbXIgtuzdOx-->下一步</th></tr></thead><tbody data-page-node-id="sXrqOoTNhr1xCEGT4eVV1s" id="rpFocusBody"></tbody></table>
+    <div data-page-node-id="ztb5J1MYbFcPL6BmSxapGE" class="rp-sec">
+      <h3 data-page-node-id="AIKFtIuERzxjytcKSVjy82" class="rp-sec-h"><svg data-page-node-id="cicdQgalnTTMHA6BH73D8d" viewBox="0 0 24 24"><path data-page-node-id="MaWPSKxiWfmvYtlz5QVRbf" d="M12 2 2 7l10 5 10-5-10-5z"/><path data-page-node-id="psKcpGWDmurEB7iFrzEnAk" d="M2 17l10 5 10-5"/></svg><!--pnid:4tN79lGsHWdGYCQQ0IDQNs-->三、重点关注学生</h3>
+      <table data-page-node-id="Wi65pTm7Cgt27ZGbVJPxfP" class="rp-table"><thead data-page-node-id="B4clgHKAynWPqohReRSbKT"><tr data-page-node-id="Z2wviEbR0fvqBNcHOG3ffO"><th data-page-node-id="MVkRHoM4o6GOlsmfInjmg9"><!--pnid:u6zlXdTHFtvwLUnIiamdqF-->学生</th><th data-page-node-id="HopGcdHxW0gsP8u9bmCotp"><!--pnid:iFeRA9x6iFNPdaqEQziU4I-->级别</th><th data-page-node-id="0sGyirTrXPxCiqd6DLfNxs"><!--pnid:ztwsVYa2f7wPoBmq0SCdeu-->类型</th><th data-page-node-id="0Gx7uUgEbkDq0rSAvTA73E"><!--pnid:1sY0CeWy5FcxJWjk6p4n4t-->触发原因</th><th data-page-node-id="IdM9c6NmNdVSsc177ptrxX"><!--pnid:kczysvps2q95okpr2Iq6Uu-->下一步</th></tr></thead><tbody data-page-node-id="kRXdeIz4xVM2sq8KE7Zhih" id="rpFocusBody"></tbody></table>
     </div>
-    <div data-page-node-id="c3gusTUJSdO1geoOGxs4UW" class="rp-sec">
-      <h3 data-page-node-id="UChdBpY93vpUU6JZBfYpwO" class="rp-sec-h"><svg data-page-node-id="71tuuX3Y8sSBPDlW5Tnsmq" viewBox="0 0 24 24"><path data-page-node-id="cnLK8EvJqDE0dT1CbQ1KOZ" d="M9 11l3 3L22 4M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg><!--pnid:qC7Z3eelsM8JQNltEIMb1q-->四、三条行动建议</h3>
-      <ol data-page-node-id="3i8YhC8obhyM2ogkCk1nDs" class="rp-actions" id="rpActions"></ol>
+    <div data-page-node-id="jsm7XFZsuu98rtXHWBROMp" class="rp-sec">
+      <h3 data-page-node-id="piPhaTtE4Kz9TScxyEWRGy" class="rp-sec-h"><svg data-page-node-id="xZVHgRC6OSnRlbwsSflTm0" viewBox="0 0 24 24"><path data-page-node-id="uB0AEbAT8Cn9UVRY5g3APG" d="M9 11l3 3L22 4M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg><!--pnid:hnd5yPFNw18kAqd7iFEekS-->四、三条行动建议</h3>
+      <ol data-page-node-id="xMtxzI8qxfYXSuXCW0OjFE" class="rp-actions" id="rpActions"></ol>
     </div>
-    <div data-page-node-id="r9hpV7JRVii4YnoXVHlnF0" class="rp-foot"><!--pnid:gjriKfPRGRK2IwsSov9iCD-->数据口径与说明：① 本报告仅用于班级内部教学改进，不含学生成绩排名；② 学生姓名均为真实档案姓名；③ 成绩与各科平均分来自「学生成绩库」，出勤、作业提交率与五维指数在无历史记录时按班级数据生成示例口径；④ 报告由 WorkBuddy 依据班级花名册与本周教务数据汇总生成，请经教师核对后使用。</div>
+    <div data-page-node-id="myVNf0O3A80Y5SAhS6IyIQ" class="rp-foot"><!--pnid:4mFAVkEKCLyGoEDhAU6jND-->数据口径与说明：① 本报告仅用于班级内部教学改进，不含学生成绩排名；② 学生姓名均为真实档案姓名；③ 成绩与各科平均分来自「学生成绩库」，出勤、作业提交率与五维指数在无历史记录时按班级数据生成示例口径；④ 报告由 WorkBuddy 依据班级花名册与本周教务数据汇总生成，请经教师核对后使用。</div>
   </div>
 </div>
 
@@ -1378,191 +1415,191 @@ body[data-view="filedoc"] #fileUpload{margin-top:auto;flex:none}
 
   <div data-page-node-id="RvooINowccVOaIVxUYbsec" class="foot-note"><!--pnid:eAdHBtCVRuMG8raIY6Lqxz-->教师工作台 · 教学事务有序推进，学生成长一屏掌握</div>
 
-<div data-page-node-id="B80FOTdLjkALW3hVkmr8HM" id="homeRoot"><div data-page-node-id="9bkIY8pylDDFrv49YmVd8Y" class="hb-wrap">
-  <div data-page-node-id="6DWq3HXccBTNVspOSMUU5h" class="hb-head">
-    <div data-page-node-id="dOia4fskEgOqm96mTISs8u">
-      <div data-page-node-id="bPtJubhKodeAH1MGPNDKQX" class="hb-title-row"><span data-page-node-id="a4k0HMESuTTnniS2YHpGXu" class="hb-dots"><i data-page-node-id="iolNaaNlopC4UCktJmoACF"></i><i data-page-node-id="XAtx9CvgjscWfAV3N0TSsW"></i></span><h1 data-page-node-id="VU3ul918IxJLm5MLalhSjL" class="hb-title"><!--pnid:tfrm7xcEFEJNjWnkQlTlME-->教师工作台</h1><span data-page-node-id="D2YHBookUpnRl3cbQ3Aams" class="hb-badge"><!--pnid:k8bFYp9UnNJc2o9Ko1HcL6-->班主任视角</span></div>
-      <p data-page-node-id="6dyXvlIXnC4YDQoZCXdHZg" class="hb-sub"><!--pnid:wKw3ivS84ng1eyr9PhKyFj-->WorkBuddy 教师工作台 · 教学事务有序推进 · 学生成长一屏掌握</p>
+<div data-page-node-id="9tr8uXrOxkCDJT9LcNedh1" id="homeRoot"><div data-page-node-id="X3ADDmxETnXuCfyKh3BbkE" class="hb-wrap">
+  <div data-page-node-id="IxjYdzY6l7k8msFYJ3ODaf" class="hb-head">
+    <div data-page-node-id="Op6KTkVCTiu1FWWA4Zgo2q">
+      <div data-page-node-id="ccuvghD039lFHmnjKCL9b5" class="hb-title-row"><span data-page-node-id="uMG5DVfb2ZzkgByBLA5iAx" class="hb-dots"><i data-page-node-id="eaohTPEZGQbpfms46CTGdg"></i><i data-page-node-id="S5RwMLuMzIf1CyXY8UPu29"></i></span><h1 data-page-node-id="j0oFNgn4HdetgsGnfGmIYn" class="hb-title"><!--pnid:JdWtVuVEodWFG67LkceJr3-->教师工作台</h1><span data-page-node-id="97YkFOkWZxc3UDXvgavq1W" class="hb-badge"><!--pnid:AlPSsppTqzVxHmR4FMxL9S-->班主任视角</span></div>
+      <p data-page-node-id="HQ2K7uVdBM5YQsJzdXyQt1" class="hb-sub"><!--pnid:8nLxYhSji6OOpCKZ00LYPz-->WorkBuddy 教师工作台 · 教学事务有序推进 · 学生成长一屏掌握</p>
     </div>
-    <div data-page-node-id="nzgXVMNRJSe9IZULdBAf1g" class="hb-actions">
-      <button data-page-node-id="GB8eCEKzgFz4DUOqvqYljI" class="hb-btn" id="hbReportBtn" type="button"><svg data-page-node-id="mBjkZ5LnUTHd0EBL5LpsXE" viewBox="0 0 24 24"><path data-page-node-id="mMHRwW4alqlbsyhT074vWw" d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path data-page-node-id="wqKZXKakxkXVqlGOkQT8a4" d="M14 2v6h6M8 13h8M8 17h6"/></svg><!--pnid:pv0cAawZccOel84PSF215Y-->生成班级周报</button>
-      <button data-page-node-id="WXcEvv1LnsuegzP6B172rF" class="hb-btn primary" id="hbNewTaskBtn" type="button"><svg data-page-node-id="kAoUoR58cMxqrakIxucsyC" viewBox="0 0 24 24"><path data-page-node-id="peARGkJbi1yREEr9bLDwC9" d="M12 5v14M5 12h14"/></svg><!--pnid:X9oSnQaZ1wGHbexU0SJ2oB-->新建教务任务</button>
+    <div data-page-node-id="dssDZ1yxRdCCO39hbvz3kP" class="hb-actions">
+      <button data-page-node-id="EMOoI1Qf16h0tWPBEQVvpq" class="hb-btn" id="hbReportBtn" type="button"><svg data-page-node-id="l6JuMXcZU9t896CkoFtwfs" viewBox="0 0 24 24"><path data-page-node-id="9uFgk7tJLPsrwcgLk095eN" d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path data-page-node-id="u4PSyXVJO1vRMfcdeMm7Zd" d="M14 2v6h6M8 13h8M8 17h6"/></svg><!--pnid:KhxnxoHJNY5pbUiUyF8Kmm-->生成班级周报</button>
+      <button data-page-node-id="ilSYJLB9AReLwt9a3Ss1V4" class="hb-btn primary" id="hbNewTaskBtn" type="button"><svg data-page-node-id="BgPbCQHPIxTOeGhWTPaKni" viewBox="0 0 24 24"><path data-page-node-id="OW04w8axGSe5fozDEI2fVw" d="M12 5v14M5 12h14"/></svg><!--pnid:dVXYQkknEQCOmdUZLLcvcD-->新建教务任务</button>
     </div>
   </div>
 
-  <div data-page-node-id="KfpHMzZvJdYv3qb8lD3pPL" class="hb-chips">
-    <span data-page-node-id="TSnhRHkYgwPGVRsTL0A4HQ" class="hb-chip"><svg data-page-node-id="lZE1LkcN7DrA2F1bAPgGA8" viewBox="0 0 24 24"><circle data-page-node-id="eYGYTaZHdlt3QqeNBGf724" cx="9" cy="7" r="4"/><path data-page-node-id="GJ2JH0VzNEMon4Xr8N2YGW" d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/></svg><!--pnid:herhWQnmWPWd7z9uXgxhOC-->班级 <select data-page-node-id="ueGb6nxGzY6tMRmp2n4Zy1" aria-label="选择班级" id="hbClass"></select></span>
-    <span data-page-node-id="17TEuVs0bq36a2T00N6s1f" class="hb-chip" data-edit="teacher" title="点击修改班主任姓名"><svg data-page-node-id="6jcyiTBeZ8Tw8TtWGzDdg5" viewBox="0 0 24 24"><path data-page-node-id="QRckto9AWz2S65T1go6PtA" d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle data-page-node-id="CsV3xIm9lx78Nl430p2M8H" cx="12" cy="7" r="4"/></svg><!--pnid:kGQFEfLBKZlNTK8tTUKf0c-->班主任 <b data-page-node-id="QAiGlQhH3Ezzns0VCsCCSl" id="hbTeacher"><!--pnid:0mUQb1q7L6rEhoYENUeyF2-->刘老师</b></span>
-    <span data-page-node-id="XbqbtRgddlz82LyIG7XnhT" class="hb-chip" data-edit="term" title="点击修改学期"><svg data-page-node-id="Ku4Baa9mq6Inhw6tyv2dOx" viewBox="0 0 24 24"><rect data-page-node-id="JxGG9ny9eWvltUAVAOGnMO" height="17" rx="2" width="18" x="3" y="4"/><path data-page-node-id="5hELejBFvUnoEmKDWhfCex" d="M16 2v4M8 2v4M3 10h18"/></svg><!--pnid:OSHoYtZ9qTSO5g5gQuWINZ-->学期 <b data-page-node-id="5JpQw0WQVOgSphgCZnVpwj" id="hbTerm"><!--pnid:3Gvsn77ms9XSOiKuU9qYEs-->2026—2027学年 第一学期</b></span>
-    <span data-page-node-id="wm8nRJdFOKex7EvH1pTjlQ" class="hb-chip" data-edit="week" title="点击修改教学周"><svg data-page-node-id="gp2CdxPVStgzPoEJaxQ9cv" viewBox="0 0 24 24"><path data-page-node-id="StEr1HiLNoFc8xawtwUKJF" d="M3 3v18h18M7 15l4-4 3 3 5-6"/></svg><!--pnid:mEp5FsKLtxI3OmT3Rcgyak-->教学周 <b data-page-node-id="uYxjL07Y4WNV53eTqMTrvR" id="hbWeek"><!--pnid:z84GukqAWkGvizkcIS6pbO-->第 8 周</b></span>
-    <span data-page-node-id="tMMhpdnLasFcZWZHud7noj" class="hb-chip" data-edit="date" title="点击修改日期"><svg data-page-node-id="zQuJFbNDHuX7TvvvE5b9a3" viewBox="0 0 24 24"><circle data-page-node-id="P3QT1nPJzDevcuQu3ivffK" cx="12" cy="12" r="9"/><path data-page-node-id="J55yoyEs9QuByF4d6NZV5f" d="M12 7v5l3 2"/></svg><b data-page-node-id="DVx9lVldVT6pBbsF2rFBLF" id="hbDate"><!--pnid:UH8C9boxpeafVeY8ZqVwPo-->2026年12月24日 星期四</b></span>
-    <div data-page-node-id="j4uP8fM0JJjKWgIwYN4NVP" class="hb-seg" id="hbScope"><button data-page-node-id="T1XQAwIs4oD0ud9xfPoNBo" class="on" data-scope="week" type="button"><!--pnid:hnQkYvfNJVlRiOYAZYUrvG-->本周</button><button data-page-node-id="2Zbc3Z9u4AZfvL19bLLtBY" data-scope="month" type="button"><!--pnid:ipmyjdA9E7kNlLjaSl9aBO-->本月</button></div>
+  <div data-page-node-id="saKazd8Kw4kIf8jCFps7P8" class="hb-chips">
+    <span data-page-node-id="SextcED7lMECTBfWTaQI8e" class="hb-chip"><svg data-page-node-id="8eSqvwQ48VMMqYBPQRG5Wt" viewBox="0 0 24 24"><circle data-page-node-id="d2C1rNQaVnBnrKPH5VhPbL" cx="9" cy="7" r="4"/><path data-page-node-id="axXHqLS1kxHGII7DFY0bn0" d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/></svg><!--pnid:GUoYiQnd9axkp9H6ooQrm3-->班级 <select data-page-node-id="2x2B3osSnea76xuaDDQ8Gw" aria-label="选择班级" id="hbClass"></select></span>
+    <span data-page-node-id="j22A98n3pcShK5LbXgeqC1" class="hb-chip" data-edit="teacher" title="点击修改班主任姓名"><svg data-page-node-id="fHAnvKJAUHgGLfSsteY6Vw" viewBox="0 0 24 24"><path data-page-node-id="0XshQ3TAhZPxQjOYeAseQr" d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle data-page-node-id="cbKYFXyizHWHturTgJdDoA" cx="12" cy="7" r="4"/></svg><!--pnid:8c1rwMT4OzkGqRVE4Dun5P-->班主任 <b data-page-node-id="tZPjcpd5XhwvxceXZdncgc" id="hbTeacher"><!--pnid:2odE5sgFUgtza7dQQDYHOb-->刘老师</b></span>
+    <span data-page-node-id="4MRmg6vHwfsNoue85JKM5h" class="hb-chip" data-edit="term" title="点击修改学期"><svg data-page-node-id="mEjR4HILx02hobRqVWIWl5" viewBox="0 0 24 24"><rect data-page-node-id="6WOUHdWYwIaQvRYhgN3h3T" height="17" rx="2" width="18" x="3" y="4"/><path data-page-node-id="ulVrPwEXaC7QVLEPtRsHkG" d="M16 2v4M8 2v4M3 10h18"/></svg><!--pnid:0vYJ0aj3A5LL8zSrA7AKT6-->学期 <b data-page-node-id="MfJxNsp8gxAlNonNRR40FO" id="hbTerm"><!--pnid:DKkyt1AZYa6UihDXBoWjeK-->2026—2027学年 第一学期</b></span>
+    <span data-page-node-id="W5dd4vwmhL4n9fnax1dZdR" class="hb-chip" data-edit="week" title="点击修改教学周"><svg data-page-node-id="1sxS8d0pHOtKtiWX42Oc8y" viewBox="0 0 24 24"><path data-page-node-id="XeLX12Fm3svOUs8ZXZPpzd" d="M3 3v18h18M7 15l4-4 3 3 5-6"/></svg><!--pnid:DBXjnGMp0N0OOHbKsiTvJR-->教学周 <b data-page-node-id="oyFrNjlz53AccI6fGCS9rf" id="hbWeek"><!--pnid:zlyvUWfnncRMf3oLDoMjcs-->第 8 周</b></span>
+    <span data-page-node-id="gY6piO7BVzxLTpleyRmjht" class="hb-chip" data-edit="date" title="点击修改日期"><svg data-page-node-id="uXFS0UWbQUw5ck4p9qsWMg" viewBox="0 0 24 24"><circle data-page-node-id="rsh4XyvDVZP9wgotGR2u4g" cx="12" cy="12" r="9"/><path data-page-node-id="gk4Nt9j7I36zkE904a3s42" d="M12 7v5l3 2"/></svg><b data-page-node-id="aEMuLQyCg4qyUXJ49ox1P6" id="hbDate"><!--pnid:Qo3y7FMfKj07tt1zKPnmS6-->2026年12月24日 星期四</b></span>
+    <div data-page-node-id="NBRhDANejkQHtkAjIIpE4v" class="hb-seg" id="hbScope"><button data-page-node-id="rOqPq3RxAcn17GFoH9VMJ9" class="on" data-scope="week" type="button"><!--pnid:yiUblekwzOsK3F6onnEnBm-->本周</button><button data-page-node-id="HJMVArt7aB8PnJzWuqRMtH" data-scope="month" type="button"><!--pnid:y4EVHn97eQELUWV6I3c882-->本月</button></div>
   </div>
 
-  <div data-page-node-id="a9N7XVqylDUOcvYaKih9dv" class="hb-greet">
-    <span data-page-node-id="g9E491WDedgcLvf6E0g16z" class="hb-eyebrow"><svg data-page-node-id="mgYta1JoNZMH3VMUoVWkoA" viewBox="0 0 24 24"><path data-page-node-id="ML5Ez9skWQEZmAs7oGn4VV" d="M12 3l1.9 5.1L19 10l-5.1 1.9L12 17l-1.9-5.1L5 10l5.1-1.9z"/></svg><span data-page-node-id="aXDlQO4QFZpW0GHWVoKDcA" id="hbEyebrow"><!--pnid:9EB5amSugKXCtW8DIdbBzV-->今日概览 · 第 8 教学周</span></span>
-    <div data-page-node-id="DkEPOSHc0WBRJuDKncYabY" class="hb-hello" id="hbHello"><!--pnid:hzj9YSe7QmXVHEWK9iPMzT-->早上好，<em data-page-node-id="xKIhVdQ1RLN3zlWjBHdXvo"><!--pnid:tyxo9oyvjdpT0YqGuQpzId-->刘老师</em></div>
-    <div data-page-node-id="1k66mZZsM8M43r9MihEdbY" class="hb-pills" id="hbPills"></div>
+  <div data-page-node-id="ipMQUc2NJPtpqSZ4H8AD9z" class="hb-greet">
+    <span data-page-node-id="yWVafp24FfXiJDFuw2qhlO" class="hb-eyebrow"><svg data-page-node-id="yPNV0UAEveBf4v91jyIMFM" viewBox="0 0 24 24"><path data-page-node-id="LLNKJPy82oXHK7EMFFNUL8" d="M12 3l1.9 5.1L19 10l-5.1 1.9L12 17l-1.9-5.1L5 10l5.1-1.9z"/></svg><span data-page-node-id="yLqIICZIzZGFrzagYs4onn" id="hbEyebrow"><!--pnid:6mcON9jUMazHJFStYEBcUC-->今日概览 · 第 8 教学周</span></span>
+    <div data-page-node-id="B20xoJdAMVm56D8M6uu3uu" class="hb-hello" id="hbHello"><!--pnid:nHRvjTcFVArdPSWimT1OcZ-->早上好，<em data-page-node-id="xPDNNspOhmLQI1gERNZ6Ff"><!--pnid:4Fno8hIPuq5W9g2Ce0Kk31-->刘老师</em></div>
+    <div data-page-node-id="zgErUzHSjoUIZ85jBMcQK6" class="hb-pills" id="hbPills"></div>
   </div>
 
-  <div data-page-node-id="ELI4Ydo5A4XIzfMtA4wa8o" class="hb-kpis" id="hbKpis"></div>
+  <div data-page-node-id="LWWA2lmnmHT6MUWt6Oe8fW" class="hb-kpis" id="hbKpis"></div>
 
-  <div data-page-node-id="fOqqdh8WK58bGyp270wQV2" class="hb-card">
-    <div data-page-node-id="ITN6TNSwkjNQJrhYKTW5sZ" class="hb-card-hd">
-      <h2 data-page-node-id="NSRG0q0RSQOxSooifhuLce"><span data-page-node-id="VplxwhH3Im4QtH4A4HdK1g" class="hb-hd-ico"><svg data-page-node-id="hywyisGyDNaBWo2oFNXZ7G" viewBox="0 0 24 24"><rect data-page-node-id="aj3NRIqC77zZW4RWmrkHeZ" height="17" rx="2" width="18" x="3" y="4"/><path data-page-node-id="AbAm3xXMuwRJvglrwgQNsN" d="m9 12 2 2 4-4"/></svg></span><!--pnid:wKWEhdIFIx514BYSCoXw0g-->今日任务 <span data-page-node-id="3zooH6ThhHF8pxX7yP4VRL" class="hb-hd-note"><!--pnid:1CRn7onk70GBX23KEGtZUK-->可勾选完成，进度实时更新</span></h2>
-      <div data-page-node-id="YJXzZ3XPAAdFOUlDHk9Y8m" class="hb-prog-wrap"><div data-page-node-id="YeMOEfxxiRIIR50926qSxN" class="hb-prog"><i data-page-node-id="RePGHEHYKp9gPmXaXLjG13" id="hbProgBar" style="width:0%"></i></div><b data-page-node-id="0iARJQcM2tieovtbgLVijA" id="hbProgTxt"><!--pnid:X2vaJd4b3PsyCmy1gYLK0N-->0 / 0</b></div>
+  <div data-page-node-id="gbZGDdqBjTxOyH0cyN8UBz" class="hb-card">
+    <div data-page-node-id="Yy0ZLBWlbZsKEzVdsVRWnP" class="hb-card-hd">
+      <h2 data-page-node-id="gQdRvOMLIbMu6ttUCmSDKn"><span data-page-node-id="VR8eguIe3c8wac3WsQrLRn" class="hb-hd-ico"><svg data-page-node-id="lp9zRFw3ZNl7H0mojnDMaJ" viewBox="0 0 24 24"><rect data-page-node-id="lAvmhHie8YjV329NHwUmsr" height="17" rx="2" width="18" x="3" y="4"/><path data-page-node-id="9rraJBRkPnddmhFRPljEO6" d="m9 12 2 2 4-4"/></svg></span><!--pnid:jggLibdBF5mRMl6vppg2X3-->今日任务 <span data-page-node-id="KPtsX801rKhdnpjBHrEgXd" class="hb-hd-note"><!--pnid:KdpgngaqEBNF0s1qN4tNgg-->可勾选完成，进度实时更新</span></h2>
+      <div data-page-node-id="UrUYG5YlRK9g6XVBICDTDP" class="hb-prog-wrap"><div data-page-node-id="7lbCYjhRQXRSCNX0K52jGX" class="hb-prog"><i data-page-node-id="fi8k2rHSER0H1IlKmeaVPJ" id="hbProgBar" style="width:0%"></i></div><b data-page-node-id="hAhFJf9Pgf36oBQSmoXwYf" id="hbProgTxt"><!--pnid:kE7uGYqQJHo0eTPMg6bQGh-->0 / 0</b></div>
     </div>
-    <ul data-page-node-id="EYhoNRH8WhbRbl3AEIZDe5" class="hb-tasks" id="hbTasks"></ul>
-    <button data-page-node-id="j9UaBE8zM2s4c1nuulTDyJ" class="hb-add-task" id="hbAddTaskInline" type="button"><svg data-page-node-id="8ZoCVA8ZP9DEnaLGRT4Gwp" viewBox="0 0 24 24"><path data-page-node-id="1YizhO7M6rdfgYIOTVoQy8" d="M12 5v14M5 12h14"/></svg><!--pnid:l721wADW8BtNdifYaZYJOs-->添加一项教务任务</button>
+    <ul data-page-node-id="LjtOLeV03LKqrdaWCIrNFP" class="hb-tasks" id="hbTasks"></ul>
+    <button data-page-node-id="UfRxAQRF17dNTMIzPBZH4m" class="hb-add-task" id="hbAddTaskInline" type="button"><svg data-page-node-id="Oeffir2GBlrW8imzZlkLng" viewBox="0 0 24 24"><path data-page-node-id="eesABQ3RGIr7pvWLrd0MpF" d="M12 5v14M5 12h14"/></svg><!--pnid:1Ba0SMLGXRacSi3SAHUF3p-->添加一项教务任务</button>
   </div>
 
-  <div data-page-node-id="qHkmZa2EwEw0OPzJswkFIu" class="hb-banner">
-    <div data-page-node-id="6Hs5uamP1cBNNRqxk7SrtZ" class="hb-banner-ico"><svg data-page-node-id="tNO5xSzv17ROHs8yBoUEvS" viewBox="0 0 24 24"><path data-page-node-id="6B6qb6ekARYSEw6vaGvYZ9" d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path data-page-node-id="G3etxN6DtKDAIe0FmMhQut" d="M14 2v6h6M8 13h8M8 17h6"/></svg></div>
-    <div data-page-node-id="a06CQZS2Qc8yNAxQFGxbUM" class="hb-banner-tx"><b data-page-node-id="Y4bomf4FPfjiY8kECfCc4C"><!--pnid:aHvImyvxD0MBJgqAAEocYs-->本周学情多维分析报告已生成</b><span data-page-node-id="RugtdB7fciFmw39xyDRU0I" id="hbBannerSub"><!--pnid:lZ2z70UrRxmhvyYCJZ2VE8-->综合指数 86 · 含五维分析与行动建议，可打印存 PDF。</span></div>
-    <button data-page-node-id="6EzNGTng3ErJkwlAEKHFz0" class="hb-btn primary" id="hbOpenReport" type="button"><!--pnid:gPtxNLV5ug7JKhTqnFqkpJ-->打开报告</button>
+  <div data-page-node-id="2JWXQEA5IFZb4mZ0b0enik" class="hb-banner">
+    <div data-page-node-id="Iax4FYi0P94DFjcq9HqnY1" class="hb-banner-ico"><svg data-page-node-id="FtbiBUCLCHDTGS8bzOSmAr" viewBox="0 0 24 24"><path data-page-node-id="iPnhVO0KbFuePPKuTPegR9" d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path data-page-node-id="76a2LVsKR9TxCaWzYSbnOz" d="M14 2v6h6M8 13h8M8 17h6"/></svg></div>
+    <div data-page-node-id="n4SdeOrZvg6LKvlDtc2ces" class="hb-banner-tx"><b data-page-node-id="VM1dDRzZG7ID98JXLG0FeD"><!--pnid:6ExXsCvSWdFZr3UoTVqmTX-->本周学情多维分析报告已生成</b><span data-page-node-id="WckrfmQb6FdaLgxI7Y4z4K" id="hbBannerSub"><!--pnid:sbnItgg3u54vwnk2Rsvbv4-->综合指数 86 · 含五维分析与行动建议，可打印存 PDF。</span></div>
+    <button data-page-node-id="2CzOR8uGCixWvSc6nqKs9x" class="hb-btn primary" id="hbOpenReport" type="button"><!--pnid:z0QCc7W2Q3biIxiXfvi1kD-->打开报告</button>
   </div>
 
-  <div data-page-node-id="t8jVMXTMCMZPjIYxMoEbT8" class="hb-card">
-    <div data-page-node-id="OD1TiAyBqowt54o5epgwos" class="hb-card-hd">
-      <h2 data-page-node-id="4ucxAxTF0fr5Jofa1euYMO"><span data-page-node-id="qyThS5RCCx6OOGMuw4Ooyh" class="hb-hd-ico"><svg data-page-node-id="r6e3cdKCnQA4VpGNuLYT2O" viewBox="0 0 24 24"><path data-page-node-id="vGYKMNt9S6ObZCU2FtBP0A" d="M3 3v18h18M7 15l4-4 3 3 5-6"/></svg></span><!--pnid:mMVWxCglmPZKh6djHV2VVN-->班级状态趋势 <span data-page-node-id="XU6PMGh8RKg6AjxD8h2TzA" class="hb-hd-note" id="hbTrendNote"><!--pnid:8RSp6BBjCp5FYXXrQFLMMq-->近 5 周班级状态趋势</span></h2>
+  <div data-page-node-id="Z8ynJBNz6aQVsMFbX7dXbT" class="hb-card">
+    <div data-page-node-id="6zPRsmb8b3bcuSCY2uikDu" class="hb-card-hd">
+      <h2 data-page-node-id="IiTcWa9zCSfhU6shIjbdQn"><span data-page-node-id="1SMUoQLOHC3g2pqIGiC0Vo" class="hb-hd-ico"><svg data-page-node-id="3Itn28XeKg30UEZjsPChXd" viewBox="0 0 24 24"><path data-page-node-id="vS7wyvLyCrXIRFFA0FrUR7" d="M3 3v18h18M7 15l4-4 3 3 5-6"/></svg></span><!--pnid:vuZbpE1tlfo0ohcTk1FJfe-->班级状态趋势 <span data-page-node-id="kB3yiCIl9MdQu2I7vqmhXf" class="hb-hd-note" id="hbTrendNote"><!--pnid:AkEHDw8bQgdaVPBhvUpm9c-->近 5 周班级状态趋势</span></h2>
     </div>
-    <div data-page-node-id="PRLlRTMIzhL6itLHFngHgN" id="hbTrendChart"></div>
-    <div data-page-node-id="WjLv9kysIlUy9auw4QK4XU" class="hb-legend"><span data-page-node-id="EHmWqPVsYqXazKrfduj8ez"><i data-page-node-id="F7VraWx4yUUKLoff0M8bnA" style="background:#3b82f6"></i><!--pnid:CCIjDhi0S0YUD91Xndr2Rt-->出勤率 %</span><span data-page-node-id="RwswCpOpARt4vTCSS0Awle"><i data-page-node-id="UIDzqHtHhMelFnXM1NPwtC" style="background:#16a34a"></i><!--pnid:LfQrFkFUEJvKiMcdxbfNZ1-->作业提交率 %</span><span data-page-node-id="avYbA2P8HoKPSDnuxGhPxf"><i data-page-node-id="aFYfa37NgZNoctcouU1C6a" style="background:#8b5cf6"></i><!--pnid:b4Mw85b9SXcxEbP4plB02N-->班级平均分</span></div>
-    <div data-page-node-id="EQ8q1SHGUZVWpIXlxShzbh" class="hb-chart-note"><!--pnid:Y7hd8CsNDzH4TOgua4GQgF-->切换顶部「本周 / 本月」可查看不同统计口径。</div>
+    <div data-page-node-id="Q9gYeHMoX7q5A6uzGCXjfq" id="hbTrendChart"></div>
+    <div data-page-node-id="NR7z4QP9mnhOfiCJWYkt2W" class="hb-legend"><span data-page-node-id="lthGlzs1Ua0OepRjvyXyzn"><i data-page-node-id="kagrCCjchlnT7DCNdcqK40" style="background:#3b82f6"></i><!--pnid:7nRElRR3EZRA9DLn1eG2os-->出勤率 %</span><span data-page-node-id="sr6nC4z52pVlJbq8ll5xkP"><i data-page-node-id="f6kt5Qk1nvrKQjM1yU4hTL" style="background:#16a34a"></i><!--pnid:nU87x7mw4q6DuCHTLiMgDn-->作业提交率 %</span><span data-page-node-id="Jd4pLLTd5VNM2TnhFW5YzM"><i data-page-node-id="iCWcwSuCPnCjP7YkuJzY69" style="background:#8b5cf6"></i><!--pnid:QcKvNr4PYWoktxdQF5mmqC-->班级平均分</span></div>
+    <div data-page-node-id="lb87TLBYGGoHtr1mb5bGgN" class="hb-chart-note"><!--pnid:1JZrzJKdbQcdWBSwz57lAR-->切换顶部「本周 / 本月」可查看不同统计口径。</div>
   </div>
 
-  <div data-page-node-id="3iuABEz46pYnsyeCuXOPXN" class="hb-card">
-    <div data-page-node-id="CqEiQDGLbKNmuCr53YNIK0" class="hb-card-hd">
-      <h2 data-page-node-id="FjImrP1E3xjMUEJqLT2WkF"><span data-page-node-id="myZz5cFRtPvIvdSfRoDcxG" class="hb-hd-ico"><svg data-page-node-id="vV1SKjYSU3DQV6luefuXf2" viewBox="0 0 24 24"><path data-page-node-id="hl6Bk4KLzC1tGqvyoQwbJU" d="M12 2 2 7l10 5 10-5-10-5z"/><path data-page-node-id="oeO7aXDEETiwnQheTo0Czo" d="M2 17l10 5 10-5M2 12l10 5 10-5"/></svg></span><!--pnid:WID6IS17MMt2NyuKnO9ZiX-->重点关注学生 <span data-page-node-id="OAY4TLdEPFPoLW4gD2iA1r" class="hb-hd-note"><!--pnid:NiMQXucMiQkAnU8Z5dwrWf-->按关注级别排列 · 点击查看详情</span></h2>
-      <span data-page-node-id="OIsWOyT26xAkwZrZBnsJam" class="hb-hd-note" id="hbFocusSummary"></span>
+  <div data-page-node-id="HW9RWvdSSyJQtGg7yFQPDo" class="hb-card">
+    <div data-page-node-id="UvXJ0DdTviId1Slfgdz5ek" class="hb-card-hd">
+      <h2 data-page-node-id="clbSdI7pZGSyQYoRTXdr8M"><span data-page-node-id="3r0ymOpanMTAiVq7AxR3ri" class="hb-hd-ico"><svg data-page-node-id="ePTq7MkRMUR1P4Fctluh8Z" viewBox="0 0 24 24"><path data-page-node-id="IztTE2tJQA5FIKeadZRHPO" d="M12 2 2 7l10 5 10-5-10-5z"/><path data-page-node-id="IhcrDkhKGIwszXoWFQoeQb" d="M2 17l10 5 10-5M2 12l10 5 10-5"/></svg></span><!--pnid:p0hFtgQoGSXP17FqEERcs8-->重点关注学生 <span data-page-node-id="NymBFrAyRG21oonFZjloh8" class="hb-hd-note"><!--pnid:Mwc60duY2KMUQAGmz4WxFF-->按关注级别排列 · 点击查看详情</span></h2>
+      <span data-page-node-id="lpPIqxaGjioAa4AlzvyQau" class="hb-hd-note" id="hbFocusSummary"></span>
     </div>
-    <div data-page-node-id="V3IxtmZkgYJQOaX9ZO9WSX" id="hbFocusList"></div>
+    <div data-page-node-id="nddU9EbD6eP7ybHGwRtZZT" id="hbFocusList"></div>
   </div>
 
-  <div data-page-node-id="Yly7IYwwzctqjDS66WtuPz" class="hb-card">
-    <div data-page-node-id="onCOgJkYFzadswY09QTAAA" class="hb-card-hd">
-      <h2 data-page-node-id="mpcQKxUyFTXiypoonb11NC"><span data-page-node-id="2TYo3wXQPwdNJ0P1FntNJK" class="hb-hd-ico"><svg data-page-node-id="ZRGTmrenWJgT3cNYVuwTuR" viewBox="0 0 24 24"><path data-page-node-id="txkGZz5HUaUeAOwe1B9n29" d="M3 3v18h18M7 15l4-4 3 3 5-6"/></svg></span><!--pnid:eESW7rkenjhC0nWm2ZEd2w-->成绩与学情概览 <span data-page-node-id="Uzjvh2S1jWAUe3hCxmUhNC" class="hb-hd-note"><!--pnid:BVww5BfZFNV63LdU9PBG1N-->最近一次单元测 · 各科平均分对比</span></h2>
-      <button data-page-node-id="sU0zZZ7kc8EX7LrpJhhk9H" class="hb-link blue" id="hbGoExam" type="button"><!--pnid:8PABegORKeIB4WeRBpcYJn-->进入成绩分析 →</button>
+  <div data-page-node-id="Ir1qtnQKa2EkmWb9SWhjjn" class="hb-card">
+    <div data-page-node-id="fvusMPWHJMGTueMeElluEt" class="hb-card-hd">
+      <h2 data-page-node-id="3a9YMj5VKyjpBUvnlIZK78"><span data-page-node-id="8Hkno6IKHeUJztpu6zqVPB" class="hb-hd-ico"><svg data-page-node-id="IYgmQmhdXbA6XCj4UtLnSw" viewBox="0 0 24 24"><path data-page-node-id="ImPoGa8fmm2EobhTEePb4F" d="M3 3v18h18M7 15l4-4 3 3 5-6"/></svg></span><!--pnid:5LegutzgQ8han3hqzyTxni-->成绩与学情概览 <span data-page-node-id="uNWVJGVT5n2zWL3Bl184Sc" class="hb-hd-note"><!--pnid:aInPbg19yqqT1iHSm0OXEr-->最近一次单元测 · 各科平均分对比</span></h2>
+      <button data-page-node-id="vJIF1rbLzJmUcKQmCwU2Ne" class="hb-link blue" id="hbGoExam" type="button"><!--pnid:ENnytSxSuGu3D6Ox6XUlOJ-->进入成绩分析 →</button>
     </div>
-    <div data-page-node-id="54uiu7kPpCLnomIFlZPpmY" class="hb-mini-grid" id="hbMiniStats"></div>
-    <p data-page-node-id="BhcFwH4zB8c2H3DugpudPy" class="hb-bar-title"><!--pnid:vw4R5i7FmyAvYkZubVkvBj-->各科平均分与年级平均分对比（分，按百分制换算）</p>
-    <div data-page-node-id="JR2eDarxz95aTrez6fKZ98" id="hbSubjectChart"></div>
+    <div data-page-node-id="BK8NSaOpIAvMDFbMCbpida" class="hb-mini-grid" id="hbMiniStats"></div>
+    <p data-page-node-id="wVa5RAZxwC2imdwyb0f7jM" class="hb-bar-title"><!--pnid:EtP5SY3PImPoPjqlK7WxNE-->各科平均分与年级平均分对比（分，按百分制换算）</p>
+    <div data-page-node-id="IggDXNh9eDQ5Mr7wzOYvNZ" id="hbSubjectChart"></div>
   </div>
 </div></div>
 
-<div data-page-node-id="HDfC1nSZE7tzpH7kgQ986w" id="v2Root">
-  <section data-page-node-id="U4Cdj6MXVB85WERdUHpkDA" class="v2-view" id="rosterView"><div data-page-node-id="TsHRzeyANpwoGS8fYqyw4S" class="v2-pad">
-    <div data-page-node-id="Q6fcDEqhekrak7xM2YXwhj" class="v2-card">
-      <div data-page-node-id="oUOFkek1WjIuUksgqYgrxr" class="v2-head">
-        <div data-page-node-id="SfJ449EarTe0TUXZrZeScT" class="v2-title"><span data-page-node-id="9WLCmj25P4gexNQXV9kxoB" class="v2-ico"><svg data-page-node-id="dBSZqGHSqBF7D6YI9EsitT" viewBox="0 0 24 24"><path data-page-node-id="Zo5BHzTP62FmKUWRWwP2jx" d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle data-page-node-id="fvZBQPQDOG40F9jaSKUxcs" cx="9" cy="7" r="4"/><path data-page-node-id="YNPCzkHW60rmidkdb6vZtm" d="M22 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></svg></span><!--pnid:z6kqAYYP27t09GNK3eMa8P-->学生名单 <span data-page-node-id="GTMj7wtJeS1aOPKYhrFHkS" class="v2-sub" id="v2RosterCount"><!--pnid:x6N1kt8DzlTaZHGmpkXNLk-->八年级（3）班 · 共 42 人</span></div>
-        <div data-page-node-id="0RZPG9Fb9vBw3vdZg4M9OZ" class="v2-actions">
-          <button data-page-node-id="glRVjF1iDvh1u4mJZxm7CV" class="v2-btn" data-v2-act="snapshot" type="button"><svg data-page-node-id="ScxmFw7Qp8U2Vkv63f7HBy" viewBox="0 0 24 24"><path data-page-node-id="Y0KelvsGEMr5zp049vdHAH" d="M4 7h4l2-2h4l2 2h4v12H4z"/><circle data-page-node-id="hwzzBF8CLuTWBV6yhh9EfF" cx="12" cy="13" r="3"/></svg><!--pnid:YjRaG0bNcTE07zMLYPAnr7-->数据快照</button>
-          <button data-page-node-id="g5LQ9lmajNdzHHMUMrPKjZ" class="v2-btn" data-v2-act="tpl-roster" type="button"><svg data-page-node-id="kpwS7ChmeDyhBF52YvkSZ2" viewBox="0 0 24 24"><path data-page-node-id="6NACixzqQ4fFADNqB3ekQW" d="M12 3v12m0 0-4-4m4 4 4-4M4 17v3h16v-3"/></svg><!--pnid:DKaGOXbCOS1FxyAx6Xeqqs-->下载模板</button>
-          <button data-page-node-id="ak4GiM2tkHQVfTQqTaKXj8" class="v2-btn" data-v2-act="export-roster" type="button"><svg data-page-node-id="aWpfGrrjfZqlkWdqtCU8Ao" viewBox="0 0 24 24"><path data-page-node-id="N1ytmrCrK6DSn4XTxQeIWE" d="M3 12a9 9 0 1 0 3-6.7L3 8m0-5v5h5"/></svg><!--pnid:ZGQF43EnTXYWIvhHmrtFx2-->导出当前名单</button>
-          <button data-page-node-id="i20lHcPiaRfGcnzfxEAXYC" class="v2-btn" data-v2-act="new-student" type="button"><svg data-page-node-id="GTAAefGxTR8Isaxgh0p0GU" viewBox="0 0 24 24"><path data-page-node-id="FVA1keWHiwmodkbzNfVt5b" d="M12 5v14M5 12h14"/></svg><!--pnid:4VgX96jJUCb9IMgAo7jiQA-->新增学生</button>
-          <button data-page-node-id="IicgyY0VZpsBCMN65HbpwP" class="v2-btn primary" data-v2-act="import-roster" type="button"><svg data-page-node-id="1rwXZzkIYgfsJEq5D4Mejk" viewBox="0 0 24 24"><path data-page-node-id="GaR05rjRqeqoS7sbNapgs6" d="M12 16V4m0 0L7 9m5-5 5 5M4 17v3h16v-3"/></svg><!--pnid:SB7N0wYasyODMJZ7CLNhr3-->一键导入 Excel</button>
+<div data-page-node-id="wmIcaYcnNojnHnEhmbEP8H" id="v2Root">
+  <section data-page-node-id="h1fTgWFaeqmhSu4QAV93mn" class="v2-view" id="rosterView"><div data-page-node-id="ZM2IJ051axgLaXKXlDG3zS" class="v2-pad">
+    <div data-page-node-id="sGwpZjchkMf11gIsO7uGvN" class="v2-card">
+      <div data-page-node-id="I4fAIZLFeCsFpZ7CAAQdT6" class="v2-head">
+        <div data-page-node-id="fVeeSdG80b5BDmCUTkx0SA" class="v2-title"><span data-page-node-id="83gVAbvB1Yj7xsu6Y7fTYU" class="v2-ico"><svg data-page-node-id="FU73SP1pV8PW4FGtPRTAhp" viewBox="0 0 24 24"><path data-page-node-id="EbIXhmYVBA8Pj17cwL0SLd" d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle data-page-node-id="bOSWfPQCnMwZBVln2s54XF" cx="9" cy="7" r="4"/><path data-page-node-id="vxQxRGi9Tx7Ydss7c0vgzj" d="M22 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></svg></span><!--pnid:n1kOM9rIdykuBshM86Yz1q-->学生名单 <span data-page-node-id="oTwCkgLMjdYki19otne8eP" class="v2-sub" id="v2RosterCount"><!--pnid:tUrHbwzPYcIvtTg7G3iOxq-->八年级（3）班 · 共 42 人</span></div>
+        <div data-page-node-id="FVUlvO3UXFd4F8Htkgjdyl" class="v2-actions">
+          <button data-page-node-id="amBoTh7jj3Cke4JxBXsBoM" class="v2-btn" data-v2-act="snapshot" type="button"><svg data-page-node-id="6zKSlHD35gwfBYOnPLAwMt" viewBox="0 0 24 24"><path data-page-node-id="PMsHks9xThkbAq2s3nvfQ5" d="M4 7h4l2-2h4l2 2h4v12H4z"/><circle data-page-node-id="RytAT3vuGS5E3LhpcxEvNw" cx="12" cy="13" r="3"/></svg><!--pnid:GMHx41MYH3JYgmeXUs9vcG-->数据快照</button>
+          <button data-page-node-id="RL1JavvGUMqmOfCS2tLXA8" class="v2-btn" data-v2-act="tpl-roster" type="button"><svg data-page-node-id="DlKDkDh4EOFR9Me6AXyE2y" viewBox="0 0 24 24"><path data-page-node-id="GWbpBrJwR8PZqAPvB1ifhi" d="M12 3v12m0 0-4-4m4 4 4-4M4 17v3h16v-3"/></svg><!--pnid:3nNWtsenagoUri501oDY6s-->下载模板</button>
+          <button data-page-node-id="mULClGOVJb9QHXjCdKcSn1" class="v2-btn" data-v2-act="export-roster" type="button"><svg data-page-node-id="8FeIzzaiJTGOkXUz9qZo33" viewBox="0 0 24 24"><path data-page-node-id="9pUtNKUIU3Y8LjmREGylMu" d="M3 12a9 9 0 1 0 3-6.7L3 8m0-5v5h5"/></svg><!--pnid:cHHhEAW2muIrEOU2Bf6L7X-->导出当前名单</button>
+          <button data-page-node-id="oDWah4ahxZA0Kj5ZDi7JRT" class="v2-btn" data-v2-act="new-student" type="button"><svg data-page-node-id="L1lt09wN8ncb7tEyw4QQZL" viewBox="0 0 24 24"><path data-page-node-id="BikfxV4Ja7WnJbptJZ69aI" d="M12 5v14M5 12h14"/></svg><!--pnid:ANq74YeBhJGTcvQq3LNEgu-->新增学生</button>
+          <button data-page-node-id="mDoLt4w11HvMpR7LyHPljt" class="v2-btn primary" data-v2-act="import-roster" type="button"><svg data-page-node-id="RBIsmjuU5jzgZN1ApPoNGu" viewBox="0 0 24 24"><path data-page-node-id="CmFNo3vsAsb32ljvBI0RNf" d="M12 16V4m0 0L7 9m5-5 5 5M4 17v3h16v-3"/></svg><!--pnid:hBP6cJ9NmNWQFxurmg3QXM-->一键导入 Excel</button>
         </div>
       </div>
-      <div data-page-node-id="mitEWplilmQae2O6UUltUQ" class="v2-bar">
-        <select data-page-node-id="IOkmV2ZulbxZXFHztH4odf" aria-label="选择班级" class="v2-select" id="v2Class"></select>
-        <div data-page-node-id="C3tVpfQlWFDGcRe5dVVZha" class="v2-search"><svg data-page-node-id="5TWiPhengKbnmzpdjfixHx" viewBox="0 0 24 24"><circle data-page-node-id="lXKJGi7LHg6eWqRPpDZO4A" cx="11" cy="11" r="7"/><path data-page-node-id="ryxiHCMrwzN5dHk0AlXHMs" d="m20 20-3.5-3.5"/></svg><input data-page-node-id="Ew3vD75nvdWbmUquuxRiTU" id="v2RosterSearch" placeholder="搜索姓名或学号" type="search"></div>
-        <div data-page-node-id="ZFuNQOpK1UWLX2g5HU5ZrZ" class="v2-chips" id="v2RosterChips">
-          <button data-page-node-id="NRZq6gkAej60Dbf1HptD06" class="v2-chip active" data-f="全部" type="button"><!--pnid:5skg2HlMpe2CmoskJmZNBu-->全部</button>
-          <button data-page-node-id="Af0nnoltcHzFloS95zVXZW" class="v2-chip" data-f="需关注" type="button"><!--pnid:f3GCbgHqoohiJck3AUYHzb-->需关注</button>
-          <button data-page-node-id="ftaSo9vCB4bAUa5R6OUrHt" class="v2-chip" data-f="需帮扶" type="button"><!--pnid:OFc0oFjt5of6nmznefDh11-->需帮扶</button>
-          <button data-page-node-id="jOmni6dXEy8xXlBlTeC1Ug" class="v2-chip" data-f="进步" type="button"><!--pnid:3SGZDkJcLF6SLv8ybtK0M4-->进步</button>
-          <button data-page-node-id="1JUX98u0SRElWsqWxbtD46" class="v2-chip" data-f="优秀" type="button"><!--pnid:FJxyd45MUJGWEWse28Crg5-->优秀</button>
-          <button data-page-node-id="uKR6fDMOZa8KRh9F0WTwWu" class="v2-chip" data-f="正常" type="button"><!--pnid:6DVdebcEHFSu8aRQzvqyvY-->正常</button>
+      <div data-page-node-id="UUpBTAXXGksqKqdFLMePoN" class="v2-bar">
+        <select data-page-node-id="D2qAxoNB44qgwXh2Ldkg3Z" aria-label="选择班级" class="v2-select" id="v2Class"></select>
+        <div data-page-node-id="aDeB57sIB7RUmk6y9TgTkM" class="v2-search"><svg data-page-node-id="CwFLL5jPVdxeRhhDdv1yb9" viewBox="0 0 24 24"><circle data-page-node-id="XN8Hltk4W2wZBOMgPh8cnG" cx="11" cy="11" r="7"/><path data-page-node-id="U6Qk1pNukqr07WKX8oEkAg" d="m20 20-3.5-3.5"/></svg><input data-page-node-id="MdvcItqsnmrGMeN79rLKee" id="v2RosterSearch" placeholder="搜索姓名或学号" type="search"></div>
+        <div data-page-node-id="MlKczC7LJ6B9k6FEtfZUxG" class="v2-chips" id="v2RosterChips">
+          <button data-page-node-id="JpjdxGYKJAajwC5yVKM4Qu" class="v2-chip active" data-f="全部" type="button"><!--pnid:CvoFPovLuMRov2GOiPa9V9-->全部</button>
+          <button data-page-node-id="rMNAM20V43R7xT0Gi5REoR" class="v2-chip" data-f="需关注" type="button"><!--pnid:JGTrNFdLVzOJLjSj8X92S7-->需关注</button>
+          <button data-page-node-id="r9X4uVTCoE7E7t5Qpt0Kwu" class="v2-chip" data-f="需帮扶" type="button"><!--pnid:zTPVxrlAQ5z4l1rLH8rGIK-->需帮扶</button>
+          <button data-page-node-id="tCwx4CAJpIilZ07SREha4r" class="v2-chip" data-f="进步" type="button"><!--pnid:QI78Dbm2YP8eEjSQnEbA9a-->进步</button>
+          <button data-page-node-id="9yJCcr6m6orHSVeRbUqAH9" class="v2-chip" data-f="优秀" type="button"><!--pnid:R2l6yfX3c0SY6RKlapE0v4-->优秀</button>
+          <button data-page-node-id="OxHqWZMDJef3nZ6KtMlPTG" class="v2-chip" data-f="正常" type="button"><!--pnid:5tNJ2EWDwZ4ugDsXP9aQ8y-->正常</button>
         </div>
-        <div data-page-node-id="0w2th6WMoUN9HAmXzJ2K2G" class="v2-meta" id="v2RosterMeta"><!--pnid:QAkiar2qhghsKtxYkxBaaf-->当前 42 人 · 班均 82.6 分</div>
+        <div data-page-node-id="VyRFXxD7WVFoddiwzkIQ67" class="v2-meta" id="v2RosterMeta"><!--pnid:lEklF7K6X5N3glB14HduUt-->当前 42 人 · 班均 82.6 分</div>
       </div>
-      <div data-page-node-id="FW9B1uLbvIxBvb1HS2RGne" class="v2-sync-bar" id="v2SyncBar">
-        <span data-page-node-id="sHxs3jGyW1VlqKCvkANDf7" class="v2-sync-dot" id="v2SyncDot"></span>
-        <span data-page-node-id="wlQbvsKbYwBHoo2ooyprkf" id="v2SyncTxt"><!--pnid:I4IABhn8EMeDtwR0X9gAAi-->正在检查云端同步…</span>
-        <button data-page-node-id="GXyuF4iLjr2Zu5YKPC1XZf" class="v2-btn sm" id="v2SyncNow" type="button"><!--pnid:422B1pbUaU3fenjPdGyCsD-->立即同步</button>
-        <button data-page-node-id="nhUYyM1VWXUW8MzlffrHwU" class="v2-btn sm" id="v2SyncLogin" type="button" style="display:none"><!--pnid:T086Y2rTWZiYKyrTZdAFNl-->登录并同步</button>
-        <span data-page-node-id="ae6HtZnvOk0ebFvnnL2dL2" class="v2-sync-help" id="v2SyncHelp"><!--pnid:D3FNuMy2bxOX5mVDxKGpNs-->手机与电脑登录同一 WorkBuddy 账号后，状态与名单修改会自动同步</span>
+      <div data-page-node-id="57m9zNh85X0d29l6Z1pvDn" class="v2-sync-bar" id="v2SyncBar">
+        <span data-page-node-id="G02xOMM3Pi6FVD3it366QW" class="v2-sync-dot" id="v2SyncDot"></span>
+        <span data-page-node-id="Q2VpNOYjhEgOdUJhTfbFhc" id="v2SyncTxt"><!--pnid:mMAQbXBqaV6MygC5arsStP-->正在检查云端同步…</span>
+        <button data-page-node-id="yQJu9atvZ6YHQjWUzalutI" class="v2-btn sm" id="v2SyncNow" type="button"><!--pnid:taYgRfCyWBFq6fhxXBNPXs-->立即同步</button>
+        <button data-page-node-id="P15bt73YZb4HK9UB6v3E89" class="v2-btn sm" id="v2SyncLogin" type="button" style="display:none"><!--pnid:akIcw7n0eY879UqmeEEah1-->登录并同步</button>
+        <span data-page-node-id="uPRfRfmcEeb1wBRwOVa417" class="v2-sync-help" id="v2SyncHelp"><!--pnid:gwwN8ckhztDLhwmHeHJ2gO-->手机与电脑登录同一 WorkBuddy 账号后，状态与名单修改会自动同步</span>
       </div>
-      <div data-page-node-id="6WJWWUTGuH0OY1AQ6ySpyT" class="v2-table-wrap"><table data-page-node-id="ZnpLWWfZottPla6uYq3pYo" class="v2-table">
-        <thead data-page-node-id="IAGfaukhSOchqGZNVgOeBM"><tr data-page-node-id="yWgLwxyW4Tjms1LgcpgERs"><th data-page-node-id="RU3hbn02Ar7zOTS5cfZosu"><!--pnid:wtq6dPY32A5zr2RmRjwCpj-->学号</th><th data-page-node-id="DAYuFACjsB1bTDB9IfbLO7"><!--pnid:mZ68m4c5IiCzzmLcKOXXq2-->姓名</th><th data-page-node-id="Nr4BFhIY3Vd2sKoQ5E4lLU"><!--pnid:dyhFaN0uGKUKDv1EmZg0CL-->性别</th><th data-page-node-id="xlHxHrgVSCQA92VIEAux9n"><!--pnid:KN7up3dNZROIx31W1mxrLQ-->本周出勤</th><th data-page-node-id="hrlQF32XloDeX5dH374IEt"><!--pnid:1aoIsuRXC9YDv7dZ4t7OSk-->作业提交率</th><th data-page-node-id="Ng6ytNdYjUT2Q4TqBcquhj"><!--pnid:byVA6yCIbvnX2kcpg0swnL-->最近成绩</th><th data-page-node-id="MKTAFjyHEgracg7hVeYAOJ"><!--pnid:dIhDzVr8YMQtRxUKtvZNYg-->状态</th><th data-page-node-id="8qLZvY1EhFZUVNlQPy3Ncp"><!--pnid:TUBYyZmHAXtlTvRiBXYjzB-->信息</th></tr></thead>
-        <tbody data-page-node-id="2ZZQZT0BOwhE0u149sVkaR" id="v2RosterBody"></tbody>
+      <div data-page-node-id="INLB4qOn8QyP4cuo65ANwY" class="v2-table-wrap"><table data-page-node-id="4jm74cBiI99pKBhLFLlGNm" class="v2-table">
+        <thead data-page-node-id="KJOOHQCTYQWtNJvWfUbHj4"><tr data-page-node-id="IBy1jx3VPrHd97lR5lojxG"><th data-page-node-id="QHEYRYAHc0qoPIrQkpARql"><!--pnid:9MBAOtQ5X4BppwfLC2Y1px-->学号</th><th data-page-node-id="bZBIEAvPdjZzzYd87XC8R5"><!--pnid:qWfdstnrMVamA1GBYUo3Yp-->姓名</th><th data-page-node-id="POxGDP5bWc1zDNA2xNb7Bj"><!--pnid:hc7bdAdniJbLQNMtWAXejg-->性别</th><th data-page-node-id="OSoOGwqlgallxhCIRKa35l"><!--pnid:Jn8GWFhdEmUEByfOzEXXmq-->本周出勤</th><th data-page-node-id="CRnG6Orm84RhhpwHnYPfug"><!--pnid:dbW26Vv7Zz6eixAwUD3j8R-->作业提交率</th><th data-page-node-id="2jemnUsKjQQfL3xuZPCybg"><!--pnid:3iGbD8vf24M6UBhMrbmNzh-->最近成绩</th><th data-page-node-id="G2F19MwncqCHw9TJ7gKr2j"><!--pnid:H87psXLjs2S0tM3x7yaCha-->状态</th><th data-page-node-id="ylNP8cvIRswvActBb9pKWm"><!--pnid:FTlpscS9lT9cZssLbkFCSQ-->信息</th></tr></thead>
+        <tbody data-page-node-id="3LCxhZ9noKoP36eTWqhuEs" id="v2RosterBody"></tbody>
       </table></div>
     </div>
   </div></section>
 
-  <section data-page-node-id="1BfD7mHzhm2gViKqvqSzQb" class="v2-view" id="seatsView"><div data-page-node-id="JIyEqMs0YlvZlSuaJALRGa" class="v2-pad">
-    <div data-page-node-id="2NSMfkN2MhPHA9BGQFTvag" class="v2-card">
-      <div data-page-node-id="R678qS8HyYn0wBD50YQXPb" class="v2-head">
-        <div data-page-node-id="Pf3uOX81kRoGwCnX8tEqs3" class="v2-title"><span data-page-node-id="ON6WT0SvJ5a0j2tEDJ7Q9J" class="v2-ico"><svg data-page-node-id="ySqBGjCyRAU8qdMnadPJ1Y" viewBox="0 0 24 24"><rect data-page-node-id="6L7H0gQ9DEO7mIyWVTBj8r" height="7" rx="1" width="7" x="3" y="3"/><rect data-page-node-id="0lnwcoHkfXbItVUP6ihxgP" height="7" rx="1" width="7" x="14" y="3"/><rect data-page-node-id="MG2RiRowGtGruHQWj2driw" height="7" rx="1" width="7" x="3" y="14"/><rect data-page-node-id="BXUUihBpOnhpQPPJxQdpIz" height="7" rx="1" width="7" x="14" y="14"/></svg></span><!--pnid:q4bHMvPBkJ6JiQKUeJobSI-->座位表 <span data-page-node-id="6hyvZAQo7AJrdfvs3Rlkx3" class="v2-sub" id="v2SeatSub"><!--pnid:o2tU296y1FqNIGR4dVMFvw-->与学生档案同步 · 自动生成</span></div>
-        <div data-page-node-id="t2M4qf3a4nSb1MaSm9EQKv" class="v2-actions">
-          <select data-page-node-id="aIK4wtxwglAIg70ndzyoLh" aria-label="选择班级" class="v2-select" id="v2SeatClass"></select>
-          <div data-page-node-id="27osOPSBJLRm2ovvQVALAP" class="v2-seg" id="v2SeatCols"><button data-page-node-id="S7BYe5tvgATxV8Jq7VZ8Ba" data-cols="6" type="button"><!--pnid:2kO7XwDqfQnUhI6IDgiZ2y-->6 列</button><button data-page-node-id="e5RpxZN8ff1fuOCpXZYE5j" class="active" data-cols="7" type="button"><!--pnid:aTwO5HLe8YqO30JEjiFxjC-->7 列</button><button data-page-node-id="BKMx9Q60vvLtE3ttEOstlQ" data-cols="8" type="button"><!--pnid:h0mMkEv7LjCs0Y0GuYy9II-->8 列</button></div>
-          <button data-page-node-id="FxkTbISeF2uidgn5LmTD2K" class="v2-btn primary" data-v2-act="random-seat" type="button"><!--pnid:SW0beLZKX63085lPCIRRzY-->随机排座</button>
-          <button data-page-node-id="q0yYAfsRFnAFH4YKKUACh8" class="v2-btn" data-v2-act="s-seat" type="button"><!--pnid:geiolrMbTdhEO37B5ItWUy-->按成绩 S 型</button>
-          <button data-page-node-id="LD9gYl9GaN2SGJRKqunMU0" class="v2-btn" data-v2-act="print-seat" type="button"><svg data-page-node-id="StiZQafLhlIV6dhX9g5vAE" viewBox="0 0 24 24"><path data-page-node-id="YlsFEuHmpxe91gC4DU17pJ" d="M6 9V3h12v6M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2M6 14h12v7H6z"/></svg><!--pnid:3Z8uVEy3KHD92zw0owIiNH-->打印</button>
+  <section data-page-node-id="clu6bUkpPd5e2hWGDxjAxW" class="v2-view" id="seatsView"><div data-page-node-id="aABKk48FRgyr3krt1tesPd" class="v2-pad">
+    <div data-page-node-id="tDQGRvQ340EHagUMiLtIbx" class="v2-card">
+      <div data-page-node-id="AkESGAmaVgUn4fplubVRCQ" class="v2-head">
+        <div data-page-node-id="fIOgYI7rGZONKSUr3fl8UR" class="v2-title"><span data-page-node-id="TtPZsMMlEYeJ8T100qmnX6" class="v2-ico"><svg data-page-node-id="rRZTcxAphbTpMpF9Vl0QOz" viewBox="0 0 24 24"><rect data-page-node-id="XNQycmeQGwx3Lmd9HJeKpw" height="7" rx="1" width="7" x="3" y="3"/><rect data-page-node-id="9WrQQYjVLu8FTnYXw1kSbD" height="7" rx="1" width="7" x="14" y="3"/><rect data-page-node-id="5Uo7d5XuAxrOJQqFqDoIgz" height="7" rx="1" width="7" x="3" y="14"/><rect data-page-node-id="zR5BTsrkiKoTC7IdjsNwXc" height="7" rx="1" width="7" x="14" y="14"/></svg></span><!--pnid:8UUtcU6F1rUUrClS1O4Urz-->座位表 <span data-page-node-id="WU2iLeBgkZDdrNDwREoiGe" class="v2-sub" id="v2SeatSub"><!--pnid:9F7nTBVfoqALCr3k7Fw4rb-->与学生档案同步 · 自动生成</span></div>
+        <div data-page-node-id="qL87G8HUx8gnpk8EpVvKzP" class="v2-actions">
+          <select data-page-node-id="MQGLmAWfKCztBYO4NYYKiH" aria-label="选择班级" class="v2-select" id="v2SeatClass"></select>
+          <div data-page-node-id="UMrJ9CzLQGABd2A9ytveDU" class="v2-seg" id="v2SeatCols"><button data-page-node-id="vfXoNUnKWhrPgTQBDjyehu" data-cols="6" type="button"><!--pnid:r0J735B3UbBZyv08MDyQl9-->6 列</button><button data-page-node-id="oAFzjI8ZVE3iDlIBRfQKJI" class="active" data-cols="7" type="button"><!--pnid:59bpYrlJFsGjaPXp20EEtd-->7 列</button><button data-page-node-id="ne0yyDCsVpLj6m3X9QeJFz" data-cols="8" type="button"><!--pnid:oGLiVQtOYDwJjs7NqK8ULe-->8 列</button></div>
+          <button data-page-node-id="tcIsEgBy28VD6Fmzzeo3Uz" class="v2-btn primary" data-v2-act="random-seat" type="button"><!--pnid:iDAQizIo9zfMbLlMfrGiJA-->随机排座</button>
+          <button data-page-node-id="JTLXIjWWjyDNBVqZKADtfd" class="v2-btn" data-v2-act="s-seat" type="button"><!--pnid:NA5QwKXb0EB78IYDfnTfRC-->按成绩 S 型</button>
+          <button data-page-node-id="kSSNSxXM9k6EFKPMw2BG9p" class="v2-btn" data-v2-act="print-seat" type="button"><svg data-page-node-id="K5yGQOPNJ4XQIcOZnMzHji" viewBox="0 0 24 24"><path data-page-node-id="RYjdFaQ6pVXqdSA9VvZHJ8" d="M6 9V3h12v6M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2M6 14h12v7H6z"/></svg><!--pnid:EdMg96hWDfW9gpngdMw8rs-->打印</button>
         </div>
       </div>
-      <div data-page-node-id="9MolI93FYSm60vYGHsV05s" class="v2-bar"><div data-page-node-id="h9nc2DVWnjuZ7PEyGaWhWC" class="v2-meta" id="v2SeatMeta"><!--pnid:ioiNKgSVfh2H2ungTy6rhB-->座位数据来自「学生档案」，切换班级或导入学生后自动更新</div></div>
-      <div data-page-node-id="wAtrjjXtzFc1eBYjrr9w5q" class="v2-podium"><!--pnid:coEc8brw9CoQHCIQDiShJZ-->讲　台</div>
-      <div data-page-node-id="jYWCS4gS24FRNVB5DSK4FD" class="v2-seat-grid" id="v2SeatGrid"></div>
-      <div data-page-node-id="irI3fDgEAktEBcIM2ORSUy" class="v2-note" style="text-align:center"><!--pnid:kIMSqj0YHisvjDZ82rHZIo-->点击任一座位可调整学生或互换座位；名单变化后点「按成绩 S 型」或「随机排座」重新生成。</div>
+      <div data-page-node-id="b9WghjOvUgmEFoZFVUt1zS" class="v2-bar"><div data-page-node-id="eHrjgD0xr27k6hmYYzlxtA" class="v2-meta" id="v2SeatMeta"><!--pnid:eGDONP2Cd1zlraF1YQG95d-->座位数据来自「学生档案」，切换班级或导入学生后自动更新</div></div>
+      <div data-page-node-id="pcUI02yhY7VVk6ld1zXrFe" class="v2-podium"><!--pnid:rbEgUhxIspIi8IXbFsYRax-->讲　台</div>
+      <div data-page-node-id="U4xspjDOsITKQvEhHzv7fP" class="v2-seat-grid" id="v2SeatGrid"></div>
+      <div data-page-node-id="fjJ5NOB3OVhyRYiXFjxjTE" class="v2-note" style="text-align:center"><!--pnid:eAKug3drehzZNNOq1Wx73x-->点击任一座位可调整学生或互换座位；名单变化后点「按成绩 S 型」或「随机排座」重新生成。</div>
     </div>
   </div></section>
 
-  <section data-page-node-id="zJiQ1e8XaYnTBTOvxwgw9z" class="v2-view" id="classView"><div data-page-node-id="1MYUp0uVmIkZ8Pqo6AAeOX" class="v2-pad">
-    <div data-page-node-id="t8BVY8N7RxBcIsgrCyjrif" class="v2-card">
-      <div data-page-node-id="XjR1WD33FniG20OpQ1trgH" class="v2-head">
-        <div data-page-node-id="fJKk8SkchDv8GHcuwdNf6W" class="v2-title"><span data-page-node-id="giKf26inKo2JUIXCzCQY5I" class="v2-ico"><svg data-page-node-id="gLxObdPbXMtEkArw1kivPL" viewBox="0 0 24 24"><path data-page-node-id="g61RMAp1UVfdHnukQYjOrg" d="M12 2l8 4v6c0 5-3.4 8.7-8 10-4.6-1.3-8-5-8-10V6z"/><path data-page-node-id="Z69pfxqjGeEqX4XpAgRpjH" d="m9 12 2 2 4-4"/></svg></span><!--pnid:cNTxlUyBjFOR1kZkomvpR1-->班委名单 <span data-page-node-id="ZR3g2U9N3gbqhI9v7g6ULe" class="v2-sub" id="v2ManageCount"><!--pnid:RNkh1EhRyY6jxMvB4y8XTy-->本届班干部</span></div>
-        <div data-page-node-id="jwDdh5bTIwqCeEKo2gOgCC" class="v2-actions">
-          <select data-page-node-id="ThketuAmLd9Gew5pn2M98V" aria-label="选择班级" class="v2-select" id="v2ManageClass"></select>
-          <span data-page-node-id="ZUpjcHJxQbSp1FMz19N2uV" class="v2-sub"><!--pnid:UOBYs1dV81Oq4aYuoTyfHZ-->点击任一岗位可换人</span>
-          <button data-page-node-id="lVBKDcTk21IYttLpWW94gr" class="v2-btn" data-v2-act="import-cadres" type="button"><!--pnid:8ArS5wVUsb12ygjZrpev63-->+ 导入班委</button>
+  <section data-page-node-id="UFSS3WQr4ku2skpw6359y6" class="v2-view" id="classView"><div data-page-node-id="8fA4zuXknmDrUXp5qu7C0U" class="v2-pad">
+    <div data-page-node-id="NBsOxUVLdGaiJk1sNAfN2E" class="v2-card">
+      <div data-page-node-id="c2kruq6WkFu60YazMeoMwl" class="v2-head">
+        <div data-page-node-id="4Nsan08tUt0ufOWzK9XXXs" class="v2-title"><span data-page-node-id="Wsxv4m57JJEzxydjydTkiT" class="v2-ico"><svg data-page-node-id="PcLm1FyyJQI1d5wA7LDU59" viewBox="0 0 24 24"><path data-page-node-id="wFDxFo4FS5MHS8rSUq7VQc" d="M12 2l8 4v6c0 5-3.4 8.7-8 10-4.6-1.3-8-5-8-10V6z"/><path data-page-node-id="qsmXL7OYudDgVcrixBVR69" d="m9 12 2 2 4-4"/></svg></span><!--pnid:junPojnibYcju9l0X08Q2Y-->班委名单 <span data-page-node-id="VgqHvFWPbJ2WuUr2tnJbgc" class="v2-sub" id="v2ManageCount"><!--pnid:pLNf1QCh7AxwY4v7SbcmIm-->本届班干部</span></div>
+        <div data-page-node-id="3t283gcYVEokxbLkHI1dhy" class="v2-actions">
+          <select data-page-node-id="kPaqduxMwOmwtbxh7XcLaq" aria-label="选择班级" class="v2-select" id="v2ManageClass"></select>
+          <span data-page-node-id="gWRxgA5AHPyZPDMYgQvl0D" class="v2-sub"><!--pnid:V1sDBApWZxbq34WahUSwxd-->点击任一岗位可换人</span>
+          <button data-page-node-id="CJkNqiidyYGlp6ANxx8Mva" class="v2-btn" data-v2-act="import-cadres" type="button"><!--pnid:oyqP4M6Axp0gNyTbS6Iqwf-->+ 导入班委</button>
         </div>
       </div>
-      <div data-page-node-id="pm36m5VC3pQx9WISD1QaMz" class="v2-cadre-grid" id="v2CadreGrid"></div>
+      <div data-page-node-id="hnUfC2nJgpnOaJYwZVOqUH" class="v2-cadre-grid" id="v2CadreGrid"></div>
     </div>
-    <div data-page-node-id="H6Q9jB2QameRK6UIZwJ0cQ" class="v2-two">
-      <div data-page-node-id="yCFtszT2Jam98M3Ikpa4sQ" class="v2-card">
-        <div data-page-node-id="K0Lyg2lXBroRox34ar4yTJ" class="v2-head">
-          <div data-page-node-id="Yqomy0bHnn7clThALxKY10" class="v2-title"><span data-page-node-id="MZwV3ZxJakcYzbSptR1dDs" class="v2-ico"><svg data-page-node-id="JKycqMfgZxjVwqezT7x4HC" viewBox="0 0 24 24"><path data-page-node-id="rUzkh5FDUjSscWqaqrgN6P" d="M9 11l3 3L22 4M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg></span><!--pnid:Z2M6T5sFYogNRamiG9DkKu-->值日表 <span data-page-node-id="Ekhs1C2ZbQeLNFTffObkEj" class="v2-sub"><!--pnid:hwqmdz0ZWp5ZgXmEb9FhBV-->本周 · 点击行可改</span></div>
-          <button data-page-node-id="rxJk7cownAxXJkf15GpRWq" class="v2-btn" data-v2-act="import-duty" type="button"><!--pnid:17PeAdvoU5t7GlO8qNeUyK-->+ 导入值日表</button>
+    <div data-page-node-id="FT85H0eLMDN4vXqQAFGlCt" class="v2-two">
+      <div data-page-node-id="6p0g0McvkHgOgNGGmQzg41" class="v2-card">
+        <div data-page-node-id="eC7vXPlausIdiltn3aD4Zs" class="v2-head">
+          <div data-page-node-id="D0JKWeCBDxlgYQ1QUn9ydk" class="v2-title"><span data-page-node-id="U6qCJGYQpss4LUnlWV4zlh" class="v2-ico"><svg data-page-node-id="8EktrvhjMbinjVnrEvB71H" viewBox="0 0 24 24"><path data-page-node-id="W5xaRXh9jG0KhskYX1oYi8" d="M9 11l3 3L22 4M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg></span><!--pnid:lIYDspsOCdqiN082rOl9JS-->值日表 <span data-page-node-id="HAlnMrscsbh6WNYT4dBnDk" class="v2-sub"><!--pnid:KmkIAxdpTeFzWvAIttSYfj-->本周 · 点击行可改</span></div>
+          <button data-page-node-id="YSJSRzMzh8bcsi5WVfV8Yq" class="v2-btn" data-v2-act="import-duty" type="button"><!--pnid:HntJgyqdUELMnbGlOrSVJb-->+ 导入值日表</button>
         </div>
-        <div data-page-node-id="QY2KaqxQZk8Sn9vQhCKEW2" class="v2-table-wrap"><table data-page-node-id="tyqvg9DS8Yz7VtvtDetBVv" class="v2-table">
-          <thead data-page-node-id="dj2yBsTemEGgMC2uYEjASM"><tr data-page-node-id="otA5Oro0LIIKG8UAiUmVyN"><th data-page-node-id="AFAr0XEzNBM3LQIIyrSHaX"><!--pnid:c9ieYMm3beNLOzHgxVcXI8-->星期</th><th data-page-node-id="tCN9EWiDGfcUHRcodSsaRj"><!--pnid:HSPSAxMt2oxAf8WjibrURr-->组别</th><th data-page-node-id="nfa0HjqvXxs7vy3jOzOCRS"><!--pnid:tXHFKMDtiXtQznp1CifkuP-->负责区域</th><th data-page-node-id="5xgoa3kYpZYoZ7HiTLtKjK"><!--pnid:ZkApyNUlPhO5fuSqVEMV78-->成员</th></tr></thead>
-          <tbody data-page-node-id="5569qP5xLaEpURU3BPGxjL" id="v2DutyBody"></tbody>
+        <div data-page-node-id="T1OzRJNKHSHdHGBKFSVmMr" class="v2-table-wrap"><table data-page-node-id="394dMCStYn0dgse2N1dCjp" class="v2-table">
+          <thead data-page-node-id="ZKiTVZIVVKEdr4ZpJhjRnO"><tr data-page-node-id="rNoBvuYKQgXDzXLiwI5Vw5"><th data-page-node-id="hxn9gXlPcyKiku9eslMJuy"><!--pnid:evp0VthNX9e5Xavsi1oBf6-->星期</th><th data-page-node-id="gFKYdUfArogSo6be93vx6u"><!--pnid:0ZhXvjgFoYUaFhCbPNtCv9-->组别</th><th data-page-node-id="sBubSRrQcgHMbcDW0pU0gl"><!--pnid:faFpquypy80qvP0n6x0nsF-->负责区域</th><th data-page-node-id="0HhLQYHOMmp0tovSIcuJER"><!--pnid:cdVP6MMrrj8wLXLMcWAjjR-->成员</th></tr></thead>
+          <tbody data-page-node-id="3TbyOgoZrhQfoxEdN8GNcf" id="v2DutyBody"></tbody>
         </table></div>
       </div>
-      <div data-page-node-id="0EDdD2Cyv0cJIIemnn3a3T" class="v2-card">
-        <div data-page-node-id="Kug9mvEiQgr7eBk68reaZa" class="v2-head"><div data-page-node-id="pbiS25Ixr48J0mITtAgXy6" class="v2-title"><span data-page-node-id="0gSS5dsKlqnqj58oqdA4lI" class="v2-ico"><svg data-page-node-id="vNtWU3EbOacsW8vwDZBgit" viewBox="0 0 24 24"><path data-page-node-id="S7JF6EaclbNU1vS9jb5AHL" d="M3 3v18h18M7 15l4-4 3 3 5-6"/></svg></span><!--pnid:nNcviQjz4YgHCU6BPoKkNP-->本周概览</div></div>
-        <div data-page-node-id="uFBwOeufSx2JB0AbTMVNIS" class="v2-stat-grid" id="v2StatGrid"></div>
-        <div data-page-node-id="6dhSvKtAN61L0q3cD6nJVF" class="v2-note"><!--pnid:ShPUVDpvv7oNz01p8k5Qe8-->课程表、值日表、班委都可以直接点击修改，也可以从 Excel / CSV 整表导入；学生数据来源与「学生名单」「座位表」「学生档案」一致，按班级自动区分。</div>
-        <div data-page-node-id="UkH9hOcCKWjhgvW3qhtihk" style="margin-top:12px"><button data-page-node-id="Z65DNBQrHyCCJ85ZvIBw4E" class="v2-btn" data-v2-act="reset-class" type="button"><!--pnid:UWHm93pAvGOkmvEZa0iR2x-->恢复示例数据</button></div>
+      <div data-page-node-id="sWOfHNj8rDVSBauCKU17qQ" class="v2-card">
+        <div data-page-node-id="dzFCfC8VdxfKFovcD7ipMG" class="v2-head"><div data-page-node-id="ThFM3IHOwqBY6qyhDyotBj" class="v2-title"><span data-page-node-id="305K3BVWfANQXW7veZv4ge" class="v2-ico"><svg data-page-node-id="gWQVW3soqXbVz4r93ryULq" viewBox="0 0 24 24"><path data-page-node-id="zYumrmAfrZjMi2XNrnSM0A" d="M3 3v18h18M7 15l4-4 3 3 5-6"/></svg></span><!--pnid:lsLyyVfzeufY2j45e1LXff-->本周概览</div></div>
+        <div data-page-node-id="gFlXDlvUVk7s3712VRSUMw" class="v2-stat-grid" id="v2StatGrid"></div>
+        <div data-page-node-id="Uke8gW4qtbo18FPhuUlDqj" class="v2-note"><!--pnid:8sv0Lyc3rGD1HffSDu221m-->课程表、值日表、班委都可以直接点击修改，也可以从 Excel / CSV 整表导入；学生数据来源与「学生名单」「座位表」「学生档案」一致，按班级自动区分。</div>
+        <div data-page-node-id="ZqqInM5AO8TYzJamnzu6e0" style="margin-top:12px"><button data-page-node-id="a2Kndki4x2TduPob4pQudt" class="v2-btn" data-v2-act="reset-class" type="button"><!--pnid:K1QrCPk5xx7Z1Q1jD3eowN-->恢复示例数据</button></div>
       </div>
     </div>
-    <div data-page-node-id="yta8Gk310Jt9R6SRjqGgJj" class="v2-card">
-      <div data-page-node-id="6mJCCN8LpnJlQzT4XANoXq" class="v2-head">
-        <div data-page-node-id="1BJKmyVhoIc0CPtemn7odG" class="v2-title"><span data-page-node-id="DzHkL1VGZU5knQolifMaLF" class="v2-ico"><svg data-page-node-id="JgQrKO8xU9Ji1A45bYFrNq" viewBox="0 0 24 24"><rect data-page-node-id="vWNONz3F0ARyxS3vId5jYk" height="17" rx="2" width="18" x="3" y="4"/><path data-page-node-id="gC2ucsdPN9es3WAyvDNr7R" d="M16 2v4M8 2v4M3 10h18"/></svg></span><!--pnid:QYbRNTUuJIwr0XmIn8ybwx-->课程表 <span data-page-node-id="jP5BJchOCVLKzsaabF2uzK" class="v2-sub"><!--pnid:p392828d3phc9CWlJuqzJj-->2026—2027 学年第一学期 · 第 8 周 · 点击格子改课</span></div>
-        <div data-page-node-id="tguvQKl2b1CW1DkCPrkvy4" class="v2-actions">
-          <button data-page-node-id="wu87DsKaYgbHc0ZXRS6U0Z" class="v2-btn" data-v2-act="import-timetable" type="button"><!--pnid:sx33nFm7gC9RcrI5XPVfhY-->+ 导入课程表</button>
-          <button data-page-node-id="Ptv5SzhLbT7dDIs8V1Dgj1" class="v2-btn" data-v2-act="tpl-timetable" type="button"><!--pnid:170l6TI8hcViFEIwAAzAsY-->下载模板</button>
+    <div data-page-node-id="Gabj9BZCm7HNlmldqDy1jM" class="v2-card">
+      <div data-page-node-id="Dq9MwkeLQtqWeebhhuqUYI" class="v2-head">
+        <div data-page-node-id="mSfgUGn1Ufyqimhvwkn9oM" class="v2-title"><span data-page-node-id="qSKElEtNLRnzt6YpSyGfh1" class="v2-ico"><svg data-page-node-id="eBpfAm1RMKe2HxdQfouuMB" viewBox="0 0 24 24"><rect data-page-node-id="9BpAh4wxvOG8w6nHke63AY" height="17" rx="2" width="18" x="3" y="4"/><path data-page-node-id="2J5SSWkm1YePtL0rZFWURC" d="M16 2v4M8 2v4M3 10h18"/></svg></span><!--pnid:sm9DaWQw7BN8NrO1qDuBNK-->课程表 <span data-page-node-id="9Cnfphkm4OjAGwREK4WMTd" class="v2-sub"><!--pnid:IsNu2s20tGt8KsQ38vgAba-->2026—2027 学年第一学期 · 第 8 周 · 点击格子改课</span></div>
+        <div data-page-node-id="Z6jOfSTEm1VGrY6FuG3OUI" class="v2-actions">
+          <button data-page-node-id="Mjr1UmnUXn5T9AHUommjsU" class="v2-btn" data-v2-act="import-timetable" type="button"><!--pnid:wX1Zcz0Yevu0CGkC0DvHlY-->+ 导入课程表</button>
+          <button data-page-node-id="U5ENW51Y5yjBszDpALZvDD" class="v2-btn" data-v2-act="tpl-timetable" type="button"><!--pnid:XJceE7llesXz12OPRD80FA-->下载模板</button>
         </div>
       </div>
-      <div data-page-node-id="0zEPDjEbZ7Dxv1C4QpXYEf" class="v2-table-wrap"><table data-page-node-id="wW85gI4UuTW6Oe02m1JaBu" class="v2-table">
-        <thead data-page-node-id="7p8Tp5xloS2VKmadp5iLU6"><tr data-page-node-id="4mAL9L18F4PibuUorjGG3R"><th data-page-node-id="6az0zHX5mVwRWy3M0jWslq" style="width:80px"><!--pnid:5G3bdX6cRY8pb4Y6K7iiyD-->节次</th><th data-page-node-id="t92zHNTdIsWSrsKn04z0pt"><!--pnid:9nTn9YL8sRF8gtE1SSiheJ-->周一</th><th data-page-node-id="B5fClmyDxH43fBv8lyrNmO"><!--pnid:GAsAF3zhOVxbVjimmeZY0X-->周二</th><th data-page-node-id="VP1xQcYwYkfQ9ByjqQRb9I"><!--pnid:VlSr5AhoKdXBoWwBZv017I-->周三</th><th data-page-node-id="Q2TwvKycyFukkgoTwjopTh"><!--pnid:DV5UCc5Zf5O3Y4eZ7Bzhxn-->周四</th><th data-page-node-id="J5UaCYwCVTcX9m1Mu36dau"><!--pnid:7wTEhBntoSyz4gXbdUTlJz-->周五</th></tr></thead>
-        <tbody data-page-node-id="g31hoDhyZrBqC7vNvsBAvx" id="v2TimetableBody"></tbody>
+      <div data-page-node-id="rRqnYe8Td6tyHHovKgq0bb" class="v2-table-wrap"><table data-page-node-id="xHl9Ux7XFp8sRJlkM55yc8" class="v2-table">
+        <thead data-page-node-id="hGpdrchRhoD6xlUjEgipPu"><tr data-page-node-id="jZ8hQ8XypPrx3cRYdVasJt"><th data-page-node-id="XzDutfJvRdWivc63HN6Drh" style="width:80px"><!--pnid:iFBkmCgvLmFZgjhjebIUQX-->节次</th><th data-page-node-id="y91HpWgjUezFgxLwa2jx38"><!--pnid:GSb4ATwXIzBzsuf28uurse-->周一</th><th data-page-node-id="YEOb0WJ8gjL700NjhMoYX9"><!--pnid:y50xwZ9HzncXsoSBXzlrWJ-->周二</th><th data-page-node-id="056TlpNGLkrb2UjwRaHjoY"><!--pnid:hzwDuWZSF3InJ3Lq2YZ702-->周三</th><th data-page-node-id="Pyq1bf7N1SKP54f8wV6cKQ"><!--pnid:9birhj2wulZKTJITf0skEV-->周四</th><th data-page-node-id="tKMEnR6xry1USzt7GBz2yh"><!--pnid:QSuuKCg0ymuh0d8lSe2BkO-->周五</th></tr></thead>
+        <tbody data-page-node-id="wq9P7grSYefofFI2ZXgX3D" id="v2TimetableBody"></tbody>
       </table></div>
-      <div data-page-node-id="JFqYl42mxQexUYVK4xuGQn" class="v2-note"><!--pnid:gtr8krbGAnOs8o0u6rXGQB-->点任意格子改单节；整周课表可用「导入课程表」：表头为「节次, 周一…周五」，下面 7 行对应第 1—7 节。支持 .xlsx / .csv / 直接粘贴。</div>
+      <div data-page-node-id="Vs7KuOrAbtgqQ4GsWuspEz" class="v2-note"><!--pnid:3VWqY5lWDoG0y3h1RJqW9M-->点任意格子改单节；整周课表可用「导入课程表」：表头为「节次, 周一…周五」，下面 7 行对应第 1—7 节。支持 .xlsx / .csv / 直接粘贴。</div>
     </div>
   </div></section>
 
-  <div data-page-node-id="S2dfzbdYPVsBcdNoxDMEaC" class="v2-modal-mask" id="v2Modal">
-    <div data-page-node-id="ZLdeBPJqBeqofSUo27vZYx" class="v2-modal">
-      <div data-page-node-id="NmjsZY03MRY9iCMo0604ZK" class="v2-modal-hd"><span data-page-node-id="y0ueoT4tLIGVxvLnIG5518" id="v2ModalTitle"></span><span data-page-node-id="4DlKRmcTGBBClDcMtwCwKl" id="v2ModalX"><!--pnid:9UvgXjc1YHlM28A2OPHPnA-->×</span></div>
-      <div data-page-node-id="Vjr2nFYtpW5JEhbGBK61ru" class="v2-modal-bd" id="v2ModalBody"></div>
-      <div data-page-node-id="uBZtR7nWc1j9mBhD3qOfFq" class="v2-modal-ft" id="v2ModalFoot"></div>
+  <div data-page-node-id="4mm5YhoJ66xNdoeMPZwk6c" class="v2-modal-mask" id="v2Modal">
+    <div data-page-node-id="ev8SKzQkB2Fx7pTL2NsKrx" class="v2-modal">
+      <div data-page-node-id="ostDjPvtwvZZOnpkIITWpt" class="v2-modal-hd"><span data-page-node-id="zmUvTajjD9sJ9CcxEbAtUc" id="v2ModalTitle"></span><span data-page-node-id="ZwDSnMvjzun6aployDUlJ9" id="v2ModalX"><!--pnid:EPwKv6JymW6lqcCfwTzjaQ-->×</span></div>
+      <div data-page-node-id="8dVOeDzDqnHrgOwwRkuZ1I" class="v2-modal-bd" id="v2ModalBody"></div>
+      <div data-page-node-id="KsYemZK5fWM1GJB82PLHZd" class="v2-modal-ft" id="v2ModalFoot"></div>
     </div>
   </div>
-  <div data-page-node-id="BdXJbzumbDpzbfLCS8jzvw" class="v2-toast" id="v2Toast"></div>
+  <div data-page-node-id="erXwGeeNDBvRHsg9eGPeQs" class="v2-toast" id="v2Toast"></div>
 </div>
 
 </main>
@@ -1587,7 +1624,7 @@ body[data-view="filedoc"] #fileUpload{margin-top:auto;flex:none}
       <div data-page-node-id="f6XVVqGis3F01s3aozBdmC" class="msheet-item" data-mv="student"><span data-page-node-id="KAYqZqTXwbMSTTCJJrKNOx" class="ms-ico"><!--pnid:HBPRGTFFJjIaflnAgAfVnP-->📋</span><span data-page-node-id="BY2A3ShweG0kvyxO1fLzNd"><!--pnid:6bKNSHorl9Kl6DUvta7e6H-->学生名册</span></div>
       <div data-page-node-id="Si1b8z8UYVZJsuHc7QDihX" class="msheet-item" data-mv="grade"><span data-page-node-id="BfbtdRJyTmVdI5m0oYZvVQ" class="ms-ico"><!--pnid:7VSUNaJ9T1CCovz4YVpMDK-->🖊️</span><span data-page-node-id="ezXKjoDnewy4H9OBuH9H8S"><!--pnid:FuKjdJjLDwAUsb3SMkip3U-->作业批改</span></div>
       <div data-page-node-id="3711Wh9dCTuURVAv9SCByE" class="msheet-item" data-mv="note"><span data-page-node-id="WwWEVhBugRD6C1oN99Xtka" class="ms-ico"><!--pnid:N2Gfy36CjvgDhkVEVerpxV-->📝</span><span data-page-node-id="IOX4ccCB4qyYTkFexIo6CZ"><!--pnid:b0B8NBVrKeur6GhLJiECIR-->便签</span></div>
-    <div data-page-node-id="Zmvh6A7rpRaApEkGA4ewqV" class="msheet-item" data-mv="roster"><span data-page-node-id="gKBG4Bd73nQHvwd6ryFWWF" class="ms-ico"><svg data-page-node-id="T1UIvLfVyGtUam7Dstpj2L" style="width:18px; height:18px; stroke:currentColor; fill:none; stroke-width:1.8"><use data-page-node-id="agRwBeIbdnXl5QF9JHOZ5C" href="#i-users"/></svg></span><span data-page-node-id="9XfAuE3SBgMZ6aCMYq2sgC"><!--pnid:W4KGBExDlqjf0CTF6HeNHg-->学生名单</span></div><div data-page-node-id="ZoG7BTMqKN6GqUr6pQjA57" class="msheet-item" data-mv="seats"><span data-page-node-id="ZaPgq8LABBRPRPI6aD6SeC" class="ms-ico"><svg data-page-node-id="Sl7IMuxUGukf3LFRLBKGIi" style="width:18px; height:18px; stroke:currentColor; fill:none; stroke-width:1.8"><use data-page-node-id="IyUClhNIX4Aj4BCYGvr1oh" href="#i-grid"/></svg></span><span data-page-node-id="nR0pPa6zeOfNyNk1GxYN0c"><!--pnid:oEC6lUU2r8L2ujwGcz5qKU-->座位表</span></div><div data-page-node-id="zs17OBieOPMSxYJ1y7bo8X" class="msheet-item" data-mv="classmanage"><span data-page-node-id="speguAQT1YfgniuJDKuqzq" class="ms-ico"><svg data-page-node-id="zj9Ko7GeKAYnajsVRtLDC9" style="width:18px; height:18px; stroke:currentColor; fill:none; stroke-width:1.8"><use data-page-node-id="mozHIJ1KcmyXeI6MChPhmK" href="#i-checksq"/></svg></span><span data-page-node-id="BWTuNlqKyKFztvcRCJacdo"><!--pnid:sRrIwGQO15Mun7T39yW86O-->班级管理</span></div><div data-page-node-id="IdMyIGAI8bUiLeoNJihrrS" class="msheet-item" data-mv="schedule"><span data-page-node-id="uHvyrIEzJLKZcLOWgkeSav" class="ms-ico"><svg data-page-node-id="Dfx8cd7TAPmUN8W7WivrTn" style="width:18px; height:18px; stroke:currentColor; fill:none; stroke-width:1.8"><use data-page-node-id="bPB99gWeXq3oBT5oPetIWx" href="#i-calendar"/></svg></span><span data-page-node-id="EGRIffvwtRjuRddWzqYTzS"><!--pnid:xbcbSSZmFBipdHhIzQUPpF-->课程安排</span></div><div data-page-node-id="Dw8XrAIukC9Lqm2ya3RMHh" class="msheet-item" data-mv="progress"><span data-page-node-id="gn25BmdorPgcRiyBwFPD8f" class="ms-ico"><svg data-page-node-id="F6Dl8PuVEdbrCBKUUYvFCX" style="width:18px; height:18px; stroke:currentColor; fill:none; stroke-width:1.8"><use data-page-node-id="GcLWZTiLrUvjvEvMs9UPhL" href="#i-chart"/></svg></span><span data-page-node-id="syJeLiLahfopLRkl4KER8f"><!--pnid:ULsryyfxfG4k2nKJR7y4Fq-->教学进度</span></div><div data-page-node-id="x2NG9qcz8X6AVJS5VcbQTM" class="msheet-item" data-mv="filedoc"><span data-page-node-id="3wppdtnEMdluWB2pxl9e0N" class="ms-ico"><svg data-page-node-id="lDj66uWQzwgxWsXfLp7pGQ" style="width:18px; height:18px; stroke:currentColor; fill:none; stroke-width:1.8"><use data-page-node-id="uMLaqAeXpPHOYrJFxHs4db" href="#i-folder"/></svg></span><span data-page-node-id="cu1VbvKcdVhoKYePmh1TQS"><!--pnid:WT5uNpfHKaUCy2jIPFO4j5-->文件资料</span></div><div data-page-node-id="B62EtMw0C4JstGtzMlc4Ij" class="msheet-item" data-mv="warning"><span data-page-node-id="lHp2Fr2cRwLzM76Dsi9qzU" class="ms-ico"><svg data-page-node-id="gJXMFT2ZIDGdOwTt4taWeQ" style="width:18px; height:18px; stroke:currentColor; fill:none; stroke-width:1.8"><use data-page-node-id="Wkp91jEol6xlrlNsEFG96W" href="#i-alert"/></svg></span><span data-page-node-id="ECJHnEMFGVsH7JaFOgROsr"><!--pnid:CvvKK33J27MmUCo2YF47vx-->学生预警</span></div></div>
+    <div data-page-node-id="BWAgUjD3e64uDVNjMtYtt7" class="msheet-item" data-mv="roster"><span data-page-node-id="DQRWDuFa1njqggkHpHpqF0" class="ms-ico"><svg data-page-node-id="Ec4Zh8XyiaJYZb307VedhG" style="width:18px; height:18px; stroke:currentColor; fill:none; stroke-width:1.8"><use data-page-node-id="N8uwrXKNF8D8jIBqwyyM6o" href="#i-users"/></svg></span><span data-page-node-id="vuVTWAmTeoNPJ6spxaLgNm"><!--pnid:MsxN0s4p7cP4ntOgsxBIfK-->学生名单</span></div><div data-page-node-id="OKmG9OQ9jSekdQBFYPgwZx" class="msheet-item" data-mv="seats"><span data-page-node-id="gTrtmsNPBGda6Nat5adhMh" class="ms-ico"><svg data-page-node-id="mYZnKjrP1KxqefVIu8lyuV" style="width:18px; height:18px; stroke:currentColor; fill:none; stroke-width:1.8"><use data-page-node-id="GbqwQQJc5jbGlpypr0FXkn" href="#i-grid"/></svg></span><span data-page-node-id="6itZt0W4IZmndaUrEzQfUC"><!--pnid:pEGkBiChqiOEIIYt4DuWaR-->座位表</span></div><div data-page-node-id="6GvzSQmm767y6T9euTOIwq" class="msheet-item" data-mv="classmanage"><span data-page-node-id="sC5QFF31Uhs4Jz46GCpvNP" class="ms-ico"><svg data-page-node-id="5mnNHJnsCwvTAtlv5yg55e" style="width:18px; height:18px; stroke:currentColor; fill:none; stroke-width:1.8"><use data-page-node-id="vsyMTQyRT1RqT5d25SCWV7" href="#i-checksq"/></svg></span><span data-page-node-id="GGBXqIDxZMxzoMJhw64ZiV"><!--pnid:i2koLuI3vlJ0sn7WFiynid-->班级管理</span></div><div data-page-node-id="BsJP5dz5ijWBmksg7YDLz7" class="msheet-item" data-mv="schedule"><span data-page-node-id="OaczgKoLTMHepEimpEUg3e" class="ms-ico"><svg data-page-node-id="AWUCoKcGpuAold9ejPYxDO" style="width:18px; height:18px; stroke:currentColor; fill:none; stroke-width:1.8"><use data-page-node-id="zpIS9u7mtwr1yYsm0V13Op" href="#i-calendar"/></svg></span><span data-page-node-id="LLMxlENvbqAAX9Sft6jAJD"><!--pnid:9juG69ZnIxGtrQMTKq228B-->课程安排</span></div><div data-page-node-id="35KJFXuEPiOhHbOcubJ26y" class="msheet-item" data-mv="progress"><span data-page-node-id="z39IKlCHYgwxfV9HMIs9nV" class="ms-ico"><svg data-page-node-id="WU22VJZS99oxNCKA8opqNZ" style="width:18px; height:18px; stroke:currentColor; fill:none; stroke-width:1.8"><use data-page-node-id="RtODVjAKPJJjzUJCr4ihLO" href="#i-chart"/></svg></span><span data-page-node-id="9UaQPMhLpVrA6Dzrk53Xk6"><!--pnid:PIugGhSAwFN366IsyvP7o1-->教学进度</span></div><div data-page-node-id="IWSbRxO994jiL0EBYlWx1d" class="msheet-item" data-mv="filedoc"><span data-page-node-id="go203h9WuIQck9Gzoys5Wt" class="ms-ico"><svg data-page-node-id="R4L7VjrZGlRgMveWNTkMYN" style="width:18px; height:18px; stroke:currentColor; fill:none; stroke-width:1.8"><use data-page-node-id="zWkudGDEbB6DdQtAGnd24B" href="#i-folder"/></svg></span><span data-page-node-id="sTpSup92iNtNLoGgmq9baq"><!--pnid:tqzPEPPZPIWUjBiSVQ721b-->文件资料</span></div><div data-page-node-id="IDyy4YqwRUnE7fRP0S0SEF" class="msheet-item" data-mv="warning"><span data-page-node-id="2tg8ec4k31BdHM7FAHcXVm" class="ms-ico"><svg data-page-node-id="juSmnItiZhlLKi98Sz33Bc" style="width:18px; height:18px; stroke:currentColor; fill:none; stroke-width:1.8"><use data-page-node-id="fuGMpOttnojoAbvdaFyzVz" href="#i-alert"/></svg></span><span data-page-node-id="roCbTWdk7qCbRJ2dDO0vxG"><!--pnid:tGdtYQMxMChnOm3uSndhym-->学生预警</span></div></div>
   </div>
 </div>
 </div>
@@ -6494,7 +6531,7 @@ restoreDrafts(["taskInput","taskTime","warnCat","warnNum","warnDesc","className"
 /* ===== v16：生成任务支持删除、立即处理与文件归档；工作台网址可点击 ===== */
 (function(){
   'use strict';
-  var APP_URL=((document.referrer||'').match(/https?:\/\/workbuddy\.link\/p\/[A-Za-z0-9]+/)||[location.href.split('#')[0]])[0];
+  var APP_URL='https://workbuddy.link/p/KUo2TWMU20bTruAsaQPXEe';
   var G=window.__TW_GEN__||{};
 
   function toolOf(t){
@@ -6592,7 +6629,7 @@ restoreDrafts(["taskInput","taskTime","warnCat","warnNum","warnDesc","className"
     var title=document.getElementById('modalTitle');
     if(title)title.textContent='教研生成任务（'+rows.length+'）';
 
-    var tip=E('p','hint','待处理＝已存入任务库，点该项「立即处理」马上产出可编辑文件；已生成＝已产出文件，存档在「文件资料 → AI生成」分类，可随时点「打开文件」再次下载（同时也会下载到本机「下载」文件夹）。不需要的任务可点「删除」移除。');
+    var tip=E('p','hint','待处理＝已存入任务库，点该项「立即运行」自动调用对应专家与技能产出成品文件；已生成＝已产出文件，存档在「文件资料 → AI生成」分类，手机端与电脑端同步可见，可点「打开文件」再次下载。不需要的任务可点「删除」移除。');
     b.appendChild(tip);
     var tip2=E('p','hint','');
     tip2.appendChild(document.createTextNode('工作台网址（点击直接打开）：'));
@@ -6612,9 +6649,9 @@ restoreDrafts(["taskInput","taskTime","warnCat","warnNum","warnDesc","className"
 
       var bar=E('div','');bar.style.cssText='display:flex;gap:8px;margin-top:6px;flex-wrap:wrap';
 
-      var gen=E('button','btn-sm',st==='已生成'?'重新生成':'立即处理');
+      var gen=E('button','btn-sm',st==='已生成'?'重新生成':'立即运行');
       gen.style.cssText='background:#e8833a;color:#fff';
-      gen.title='立即生成可编辑文件，并存入「文件资料 → AI生成」';
+      gen.title='立即调用专家与技能生成成品，并写入「文件资料 → AI生成」、双端同步';
       gen.onclick=function(){generateForTask(r,gen,b,mask)};
       bar.appendChild(gen);
 
@@ -6675,7 +6712,7 @@ restoreDrafts(["taskInput","taskTime","warnCat","warnNum","warnDesc","className"
     var tip=document.getElementById('genTaskTip');if(!tip)return;
     var rows=CACHE.gentask||[];
     var wait=rows.filter(function(r){return (r['状态']||'待处理')==='待处理'}).length;
-    tip.textContent='生成任务 '+rows.length+' 个，待处理 '+wait+' 个 · 点「查看生成任务」→「立即处理」即生成文件，存档在「文件资料 → AI生成」 · 状态可跟踪';
+    tip.textContent='生成任务 '+rows.length+' 个，待处理 '+wait+' 个 · 点「查看生成任务」→「立即运行」自动调用专家与技能生成成品，存档在「文件资料 → AI生成」并双端同步 · 状态可跟踪';
   }
   RENDER.gentask=function(){renderTip()};
   try{renderTip()}catch(e){}
@@ -6821,7 +6858,7 @@ restoreDrafts(["taskInput","taskTime","warnCat","warnNum","warnDesc","className"
 /* ===== v18：教研 AI 生成真调用 WorkBuddy（成品落 D:\教师工作台\成品 + 备份文件资料 AI生成） ===== */
 (function(){
   'use strict';
-  var APP_URL=((document.referrer||'').match(/https?:\/\/workbuddy\.link\/p\/[A-Za-z0-9]+/)||[location.href.split('#')[0]])[0];
+  var APP_URL='https://workbuddy.link/p/KUo2TWMU20bTruAsaQPXEe';
   var TASK_BASE='workbuddy://task?action=start&prompt=';
   var G=window.__TW_GEN__||{};
 
@@ -6856,15 +6893,32 @@ restoreDrafts(["taskInput","taskTime","warnCat","warnNum","warnDesc","className"
     uiDialog({title:'请手动复制',message:'请全选下方文本复制后发送到 WorkBuddy 对话。',input:true,multiline:true,value:text,okText:'关闭',cancelText:'关闭'},function(){});
   }
 
-  /* ---------- 组装交给 WorkBuddy 的任务指令 ---------- */
+  /* ---------- 组装交给 WorkBuddy 的任务指令（自动调用专家 + 技能） ---------- */
+  var AI_ROUTE={
+    '出题组卷':{expert:'教研专家',skill:'workbuddy-docx',ext:'docx'},
+    'PPT课件':{expert:'课件专家',skill:'pptx-generator / workbuddy-pptx',ext:'pptx'},
+    '写教案':{expert:'教案专家',skill:'workbuddy-docx',ext:'docx'},
+    '教学设计':{expert:'教案专家',skill:'workbuddy-docx',ext:'docx'},
+    '教学配图':{expert:'视觉设计专家',skill:'ImageGen',ext:'png/svg'},
+    '教学视频':{expert:'视频制作专家',skill:'VideoGen',ext:'mp4/分镜脚本'},
+    '互动课件':{expert:'交互课件专家',skill:'HTML 交互页 / workspace-builder',ext:'html'},
+    '教学进度计划':{expert:'教研专家',skill:'workbuddy-docx',ext:'xlsx/docx'}
+  };
+  function routeOf(t){
+    var ks=Object.keys(AI_ROUTE);
+    for(var i=0;i<ks.length;i++){if(t&&String(t).indexOf(ks[i])>=0)return AI_ROUTE[ks[i]]}
+    return {expert:'教研专家',skill:'workbuddy-docx',ext:'docx'};
+  }
   function buildPrompt(r){
     var id=r._id||'';
     var f=r;
+    var rt=routeOf(f['类型']);
     var L=[];
     L.push('请完成教师工作台的一项 AI 教研生成任务，产出真正可用的成品（必须真正理解材料、出题、写解析，不要只给模板壳或大纲）。');
     L.push('');
     L.push('任务记录ID：'+id+'（在线表：教研生成任务库）');
     L.push('任务类型：'+(f['类型']||''));
+    L.push('调用专家：'+rt.expert+'；调用技能：'+rt.skill+'（请按该专家与技能的工作流执行）。');
     L.push('标题：'+(f['标题']||''));
     L.push('学科/年级：'+(f['学科']||'')+' '+(f['年级']||''));
     if(f['知识点'])L.push('知识点/补充：'+String(f['知识点']).slice(0,500));
@@ -6872,12 +6926,13 @@ restoreDrafts(["taskInput","taskTime","warnCat","warnNum","warnDesc","className"
     L.push('执行步骤：');
     L.push('1) 先运行下面的命令读取该任务的全部材料与要求（材料可能较长，务必完整读取）：');
     L.push('   python "D:\\教师工作台\\tools\\tw_task.py" show --id '+id);
-    L.push('2) 依据材料内容真正分析学情与考点，完成出题/写解析/教学设计/课件内容等；内容要可直接使用。');
-    L.push('3) 生成可编辑成品文件：教案、试卷、微课脚本、教学设计→ docx；PPT课件→ pptx；教学进度→ xlsx；教学配图→ svg 或 png。保存到 D:\\教师工作台\\成品\\ 目录，文件名含课题，便于识别。');
-    L.push('4) 成品保存后运行下面的命令，把成品上传并登记到在线「文件资料」分类「AI生成」，同时把任务状态改为「已生成」：');
+    L.push('2) 若材料引用了本地教学设计或《模板.pptx》，到 D:\\教师工作台\\文件资料\\教学设计\\ 读取原件；依据材料内容真正分析学情与考点，完成出题/写解析/教学设计/课件内容等；内容要可直接使用。');
+    L.push('3) 生成可编辑成品文件（'+rt.ext+'）：教案、试卷、微课脚本、教学设计→ docx；PPT课件→ pptx（参照模板结构）；教学进度→ xlsx；教学配图→ svg 或 png；互动课件→ 单文件 html。保存到 D:\\教师工作台\\成品\\ 目录，文件名含课题，便于识别。');
+    L.push('4) 成品保存后运行下面的命令，把成品上传并登记到在线「文件资料」分类「AI生成」，同时把任务状态改为「已生成」、生成结果写为成品说明（含文件名、保存路径、所用专家与技能）：');
     L.push('   python "D:\\教师工作台\\tools\\tw_task.py" done --id '+id+' --file "D:\\教师工作台\\成品\\<成品文件名>"');
+    L.push('5) 双端同步：结果写回云端表后，手机端和电脑端打开工作台会自动看到最新结果与「打开文件」入口。');
     L.push('');
-    L.push('完成后简要回复：生成了哪些文件、保存在哪里、登记结果。');
+    L.push('完成后简要回复：调用了哪个专家与技能、生成了哪些文件、保存在哪里、登记结果。');
     return L.join('\n');
   }
 
@@ -7086,7 +7141,7 @@ restoreDrafts(["taskInput","taskTime","warnCat","warnNum","warnDesc","className"
 /* ===== v20：生成任务进度具象化（分步进度条 + 自动刷新）；文件资料卡片铺满、上传按钮贴底 ===== */
 (function(){
   'use strict';
-  var APP_URL=((document.referrer||'').match(/https?:\/\/workbuddy\.link\/p\/[A-Za-z0-9]+/)||[location.href.split('#')[0]])[0];
+  var APP_URL='https://workbuddy.link/p/KUo2TWMU20bTruAsaQPXEe';
   var V18=window.__TW_V18__||{};
   var G=window.__TW_GEN__||{};
 
@@ -7994,10 +8049,406 @@ restoreDrafts(["taskInput","taskTime","warnCat","warnNum","warnDesc","className"
   window.__TW_V27__={openExportPicker:openExportPicker,allCols:allCols,kpiGoto:window.__TW_KPI_GOTO__};
 })();
 
+
+/* ===== v29：首页「AI 成果生成」——教研任务自动生成 / 作业图片自动批改：点击直接出成果，再自动转存到相关位置 ===== */
+(function(){
+  'use strict';
+  var BASE='workbuddy://task?action=start&prompt=';
+  var GEN_TYPES=['出题组卷','PPT课件','写教案','教学配图','教学视频','互动课件','教学进度计划'];
+
+  function pv(v){
+    if(v==null)return '';
+    if(typeof v==='object'){
+      if(v.text!=null)return String(v.text);
+      if(v.value!=null)return String(v.value);
+      return '';
+    }
+    return String(v);
+  }
+  function esc(s){return String(s==null?'':s).replace(/[&<>"']/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]})}
+  function p2(n){return n<10?'0'+n:''+n}
+  function todayStr(){var d=new Date();return d.getFullYear()+'-'+p2(d.getMonth()+1)+'-'+p2(d.getDate())}
+  function hmNow(){var d=new Date();return p2(d.getHours())+':'+p2(d.getMinutes())}
+
+  function findRec(key,id){var rows=CACHE[key]||[];for(var i=0;i<rows.length;i++){if(rows[i]._id===id)return rows[i]}return null}
+  function openScheme(prompt){
+    var url=BASE+encodeURIComponent(prompt);
+    try{
+      var a=document.createElement('a');a.href=url;a.target='_blank';a.rel='noopener';
+      a.style.cssText='position:fixed;left:-9999px;top:0;width:1px;height:1px;overflow:hidden';
+      document.body.appendChild(a);a.click();
+      setTimeout(function(){try{a.parentNode&&a.parentNode.removeChild(a)}catch(e){}},1000);
+    }catch(e){}
+    return url;
+  }
+  /* 轮询记录状态：每 3 秒刷新一次，直到完成或超过 6 分钟 */
+  var _watch={};
+  function stopWatch(kind){if(_watch[kind]){clearInterval(_watch[kind]);_watch[kind]=null}}
+  function startWatch(kind,id,painter){
+    stopWatch(kind);
+    var key=kind==='gen'?'gentask':'grade', t0=Date.now();
+    function done(r){var st=r?pv(r['状态']):'';return kind==='gen'?st==='已生成':st==='已批改'}
+    function tick(){
+      var sec=Math.round((Date.now()-t0)/1000);
+      painter(findRec(key,id),sec);
+      if(sec>360){stopWatch(kind);return}
+      refresh(key).then(function(){
+        var r2=findRec(key,id);
+        painter(r2,Math.round((Date.now()-t0)/1000));
+        if(done(r2))stopWatch(kind);
+      }).catch(function(){});
+    }
+    tick();
+    _watch[kind]=setInterval(tick,3000);
+  }
+
+  function classList(){
+    var out=[];
+    (CACHE.classroom||[]).forEach(function(r){var c=pv(r['班级名称']).trim();if(c&&out.indexOf(c)<0)out.push(c)});
+    (CACHE.archive||[]).forEach(function(r){var c=pv(r['班级']).trim();if(c&&out.indexOf(c)<0)out.push(c)});
+    out.sort();
+    return out;
+  }
+  function studentsOf(cls){
+    return (CACHE.archive||[]).filter(function(r){return !cls||pv(r['班级']).trim()===cls})
+      .map(function(r){return pv(r['姓名']).trim()}).filter(Boolean);
+  }
+  function subjectList(){
+    var out=[];
+    (CACHE.subcfg||[]).forEach(function(r){var s=pv(r['科目']).trim();if(s&&out.indexOf(s)<0)out.push(s)});
+    if(!out.length)out=['语文','数学','英语','物理','化学','生物','政治','历史','地理'];
+    return out;
+  }
+  function genStats(){
+    var rows=CACHE.gentask||[],s={total:rows.length,wait:0,doing:0,done:0};
+    rows.forEach(function(r){var st=pv(r['状态'])||'待处理';if(st==='已生成')s.done++;else if(st==='生成中')s.doing++;else s.wait++});
+    return s;
+  }
+  function gradeStats(){
+    var rows=CACHE.grade||[],s={total:rows.length,done:0,wait:0,items:0,ok:0,bad:0};
+    rows.forEach(function(r){
+      if(pv(r['状态'])==='已批改')s.done++;else s.wait++;
+      var arr=[];try{arr=JSON.parse(pv(r['批改项'])||'[]')}catch(e){}
+      if(Array.isArray(arr)){s.items+=arr.length;arr.forEach(function(x){if(x&&x.ok===true)s.ok++;else if(x&&x.ok===false)s.bad++})}
+    });
+    return s;
+  }
+
+  function renderStats(){
+    var gs=genStats(),gr=gradeStats();
+    var a=document.getElementById('twAiGenStats'),b=document.getElementById('twAiGrdStats'),n=document.getElementById('twAiHeadNote');
+    if(a)a.innerHTML='<span class="tw-chip">任务 '+gs.total+'</span>'+
+      '<span class="tw-chip '+(gs.wait?'warn':'')+'">待处理 '+gs.wait+'</span>'+
+      (gs.doing?'<span class="tw-chip info">生成中 '+gs.doing+'</span>':'')+
+      '<span class="tw-chip ok">已生成 '+gs.done+'</span>'+
+      '<span class="tw-ai-go" data-ai-link="gen">查看任务 ›</span>'+
+      '<span class="tw-ai-go" data-ai-link="refresh-gen">刷新</span>';
+    if(b)b.innerHTML='<span class="tw-chip">批改记录 '+gr.total+'</span>'+
+      '<span class="tw-chip '+(gr.wait?'warn':'')+'">待批改 '+gr.wait+'</span>'+
+      '<span class="tw-chip ok">已批改 '+gr.done+'</span>'+
+      '<span class="tw-chip">对 '+gr.ok+' / 错 '+gr.bad+'</span>'+
+      '<span class="tw-ai-go" data-ai-link="grade">查看记录 ›</span>'+
+      '<span class="tw-ai-go" data-ai-link="refresh-grade">刷新</span>';
+    if(n){
+      if(gs.wait)n.innerHTML='有 '+gs.wait+' 项待生成 · <span class="tw-ai-go" data-ai-link="resume-gen">立即运行 ›</span>';
+      else if(gr.wait)n.innerHTML='有 '+gr.wait+' 份待批改 · <span class="tw-ai-go" data-ai-link="resume-grade">点此立即批改 ›</span>';
+      else n.textContent='全部已处理完';
+    }
+  }
+
+  /* ---------- 教研任务：唤起 WorkBuddy + 实时进度面板 ---------- */
+  function paintGen(r,sec){
+    var box=document.getElementById('twGenWatch');if(!box)return;
+    var st=r?(pv(r['状态'])||'待处理'):'待处理';
+    var cls=st==='已生成'?'ok':(st==='生成中'?'info':'warn');
+    var html='<div class="tw-pw-hd"><span class="tw-chip '+cls+'">'+esc(st)+'</span>'+
+      '<span class="tw-chip">已等待 '+(sec||0)+' 秒</span>'+
+      (r?'<span class="tw-chip">'+esc(pv(r['类型']))+' · '+esc(pv(r['标题'])).slice(0,22)+'</span>':'')+'</div>';
+    if(st==='已生成'){
+      html+='<div class="tw-pw-msg ok">✅ 成品已生成并保存到电脑 <b>D://教师工作台//成品//</b>，同时备份到在线「文件资料 → AI生成」，任务状态已自动改为「已生成」。<br>'+esc(pv(r['生成结果'])).slice(0,180)+'</div>';
+    }else if(st==='生成中'){
+      html+='<div class="tw-pw-msg">WorkBuddy 正在生成成品（一般 1～3 分钟，会自动回写状态）。<br>若长时间停在此状态：请确认本机 WorkBuddy 已打开并登录，再点下方「重新唤起 WorkBuddy」。</div>';
+    }else{
+      html+='<div class="tw-pw-msg warn">还没有收到 WorkBuddy 的响应。请在浏览器弹出的“是否打开 WorkBuddy”里点<b>打开</b>；或点下面「重新唤起 WorkBuddy」；也可以「复制完整指令」粘贴到 WorkBuddy 对话发送。</div>';
+    }
+    box.innerHTML=html;
+  }
+  async function handoffGen(r){
+    var prompt=(window.__TW_V18__&&window.__TW_V18__.buildPrompt)?window.__TW_V18__.buildPrompt(r):
+      ('【教研AI生成任务】任务记录ID：'+r._id+'。请运行 python "D://教师工作台//tools//tw_task.py" show --id '+r._id+' 读取材料，生成成品保存到 D://教师工作台//成品// 后运行 done 回写。');
+    try{
+      await updateRow('gentask',r._id,{'状态':T('生成中'),'生成结果':T('已交给 WorkBuddy AI 生成（'+hmNow()+' 开始），完成后自动回写成品与状态（成品保存到 D://教师工作台//成品// 并备份到「文件资料 → AI生成」）。')});
+      await refresh('gentask');
+    }catch(e){}
+    var url=openScheme(prompt);
+    var rec=findRec('gentask',r._id)||r;
+    showModal('AI 生成中 · 教研任务',function(b,mask){
+      b.appendChild(E('p','hint','任务已入库，并尝试唤起本机 WorkBuddy（浏览器若弹出“是否打开 WorkBuddy”请点「打开」）。下面的进度会自动刷新，不需要手动刷新页面：'));
+      var st=E('div','tw-pwatch');st.id='twGenWatch';b.appendChild(st);
+      paintGen(rec,0);
+      startWatch('gen',r._id,paintGen);
+      var bar=E('div','');bar.style.cssText='display:flex;gap:8px;margin-top:10px;flex-wrap:wrap';
+      var re=E('button','btn-sm','重新唤起 WorkBuddy');re.style.cssText='background:var(--green2);color:#fff';
+      re.onclick=function(){openScheme(prompt);toast('已重新唤起 WorkBuddy，请留意浏览器提示');};
+      bar.appendChild(re);
+      var cp=E('button','btn-sm ghost','复制完整指令');cp.onclick=function(){copyText(prompt)};bar.appendChild(cp);
+      var vr=E('button','btn-sm ghost','去任务列表查看');vr.onclick=function(){mask.classList.remove('show');stopWatch('gen');if(typeof setView==='function')setView('research');setTimeout(function(){var el=document.getElementById('genTaskList');if(el)el.click()},120)};bar.appendChild(vr);
+      var cl=E('button','btn-sm ghost','关闭');cl.onclick=function(){mask.classList.remove('show');stopWatch('gen')};bar.appendChild(cl);
+      b.appendChild(bar);
+      var ta=document.createElement('textarea');
+      ta.style.cssText='width:100%;height:110px;margin-top:10px;padding:8px;border:1px solid var(--line2);border-radius:8px;font-size:12px';
+      ta.value=prompt;b.appendChild(ta);
+    });
+  }
+
+  /* ---------- 教研任务：创建记录 → 交给 WorkBuddy AI 生成 → 成品落盘 + 转存文件资料 AI生成 ---------- */
+  async function runGen(btn){
+    if(btn&&btn.disabled)return;
+    var typeEl=document.getElementById('twGenType'),subEl=document.getElementById('twGenSubject'),
+        gradeEl=document.getElementById('twGenGrade'),titleEl=document.getElementById('twGenTitle'),matEl=document.getElementById('twGenMat');
+    var type=typeEl?typeEl.value:'出题组卷';
+    var subj=subEl?String(subEl.value||'').trim():'', grade=gradeEl?String(gradeEl.value||'').trim():'';
+    var title=titleEl?String(titleEl.value||'').trim():'', mat=matEl?String(matEl.value||'').trim():'';
+    var head=type+' · '+(title||subj||'通用');
+    if(btn){btn.disabled=true;btn.textContent='正在创建生成任务…'}
+    try{
+      var before={};(CACHE.gentask||[]).forEach(function(r){before[r._id]=1});
+      await addRow('gentask',{
+        '任务编号':T('G'+Date.now()),'类型':T(type),'标题':T(head),
+        '学科':T(subj),'年级':T(grade),'知识点':T(''),'选用材料':T('首页 AI 成果生成'),
+        '材料内容':T(mat.slice(0,4000)),'附加要求':T(''),
+        '状态':T('待处理'),'生成结果':T(''),'创建时间':T(new Date().toLocaleString('zh-CN'))
+      });
+      await refresh('gentask');
+      var nr=null;(CACHE.gentask||[]).forEach(function(r){if(!before[r._id])nr=r});
+      renderStats();
+      if(!nr){toast('任务创建失败，请确认已登录后再试');return}
+      if(titleEl)titleEl.value='';
+      if(matEl)matEl.value='';
+      handoffGen(nr);
+      setTimeout(renderStats,1500);
+    }catch(e){toast('创建失败：'+e.message)}
+    finally{if(btn){btn.disabled=false;btn.textContent='生成成果并转存'}}
+  }
+
+  /* ---------- 作业批改：上传图片建记录 → 交给 WorkBuddy AI 逐题判定 → 回写作业批改 ---------- */
+  function buildGradePrompt(r){
+    var id=r._id;
+    var cls=pv(r['班级']),stu=pv(r['学生']),name=pv(r['作业名称']),sub=pv(r['科目']),date=pv(r['日期']);
+    var L=[];
+    L.push('【教师工作台 · 作业图片自动批改任务】');
+    L.push('请依据作业图片/PDF 逐题批改，并把结果回写到在线「作业批改」，产出可用的批改成果。');
+    L.push('');
+    L.push('批改记录ID：'+id+'（在线表：作业批改，databaseId：'+(typeof DB_GRADE!=='undefined'?DB_GRADE:'')+'）');
+    L.push('学生：'+stu+'｜班级：'+cls+'｜作业：'+name+'｜科目：'+sub+'｜日期：'+date);
+    L.push('');
+    L.push('执行步骤：');
+    L.push('1) 运行命令读取记录并把作业图片下载到本机（输出里会给每张图片的本地路径，必须逐张查看）：');
+    L.push('   python "D:\\教师工作台\\tools\\tw_task.py" grade-show --id '+id);
+    L.push('2) 用图像识别逐题批改：识别题号、题目、标准答案、学生作答，判定对错并给每题得分（无明确分值时每题 10 分），写一句总体评语。');
+    L.push('3) 把结果写成 JSON（数组），保存到 D:\\教师工作台\\成品\\作业批改\\result_'+id+'.json：');
+    L.push('   [{"no":"1","q":"题目","ans":"标准答案","stu":"学生作答","ok":true,"score":10,"note":"判定说明"}]');
+    L.push('   也可以 {"items":[...],"comment":"评语"} 的格式补充评语。');
+    L.push('4) 运行命令回写在线表（批改项/得分/评语/状态=已批改）并自动保存批改报告：');
+    L.push('   python "D:\\教师工作台\\tools\\tw_task.py" grade-done --id '+id+' --file "D:\\教师工作台\\成品\\作业批改\\result_'+id+'.json"');
+    L.push('5) 完成后简要回复：批改了几题、对/错、总得分、结果保存位置。');
+    return L.join('\n');
+  }
+  function copyText(text){
+    try{
+      if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(text).then(function(){toast('指令已复制，粘贴到 WorkBuddy 对话发送即可')});return}
+    }catch(e){}
+    try{
+      var ta=document.createElement('textarea');ta.value=text;
+      ta.style.cssText='position:fixed;left:-99999px;top:0;opacity:0';
+      document.body.appendChild(ta);ta.select();document.execCommand('copy');document.body.removeChild(ta);
+      toast('已复制，粘贴到 WorkBuddy 对话发送即可');
+    }catch(e){toast('请手动复制下方文本框里的指令')}
+  }
+  function paintGrd(r,sec){
+    var box=document.getElementById('twGrdWatch');if(!box)return;
+    var st=r?(pv(r['状态'])||'待批改'):'待批改';
+    var cls=st==='已批改'?'ok':'warn';
+    var html='<div class="tw-pw-hd"><span class="tw-chip '+cls+'">'+esc(st)+'</span>'+
+      '<span class="tw-chip">已等待 '+(sec||0)+' 秒</span>'+
+      (r?'<span class="tw-chip">'+esc(pv(r['学生']))+' · '+esc(pv(r['作业名称'])).slice(0,18)+'</span>':'')+'</div>';
+    if(st==='已批改'&&r){
+      var arr=[];try{arr=JSON.parse(pv(r['批改项'])||'[]')}catch(e){}
+      var ok=0,bad=0;(arr||[]).forEach(function(x){if(x&&x.ok===true)ok++;else if(x&&x.ok===false)bad++});
+      var score=pv(r['得分']);
+      html+='<div class="tw-pw-msg ok">✅ 批改已完成：共 '+(arr?arr.length:0)+' 题，对 '+ok+' 题 / 错 '+bad+' 题'+(score!==''?'，得分 <b>'+esc(score)+'</b> 分':'')+'。<br>评语：'+esc(pv(r['评语'])).slice(0,120)+'<br>批改项/得分/评语已回写「作业批改」，批改报告保存到 <b>D://教师工作台//成品//作业批改//</b>。</div>';
+    }else{
+      html+='<div class="tw-pw-msg">WorkBuddy 正在查看作业图片、逐题判定对错（一般 1～3 分钟）。<br>若长时间停在此状态：请确认本机 WorkBuddy 已打开并登录，再点下方「重新唤起 WorkBuddy」。</div>';
+    }
+    box.innerHTML=html;
+  }
+  function handoffGrade(r){
+    var prompt=buildGradePrompt(r),url=openScheme(prompt);
+    showModal('AI 批改中 · 作业图片',function(b,mask){
+      b.appendChild(E('p','hint','已新建「作业批改」记录并尝试唤起本机 WorkBuddy（浏览器若弹出“是否打开 WorkBuddy”请点「打开」）。下面的进度会自动刷新：'));
+      var st=E('div','tw-pwatch');st.id='twGrdWatch';b.appendChild(st);
+      paintGrd(r,0);
+      startWatch('grd',r._id,paintGrd);
+      var bar=E('div','');bar.style.cssText='display:flex;gap:8px;margin-top:10px;flex-wrap:wrap';
+      var re=E('button','btn-sm','重新唤起 WorkBuddy');re.style.cssText='background:var(--green2);color:#fff';
+      re.onclick=function(){openScheme(prompt);toast('已重新唤起 WorkBuddy，请留意浏览器提示');};
+      bar.appendChild(re);
+      var cp=E('button','btn-sm ghost','复制完整指令');cp.onclick=function(){copyText(prompt)};bar.appendChild(cp);
+      var vr=E('button','btn-sm ghost','去批改记录查看');vr.onclick=function(){mask.classList.remove('show');stopWatch('grd');if(typeof setView==='function')setView('grade');if(typeof RENDER!=='undefined'&&RENDER&&RENDER.grade)RENDER.grade()};bar.appendChild(vr);
+      var cl=E('button','btn-sm ghost','关闭');cl.onclick=function(){mask.classList.remove('show');stopWatch('grd')};bar.appendChild(cl);
+      b.appendChild(bar);
+      var ta=document.createElement('textarea');
+      ta.style.cssText='width:100%;height:110px;margin-top:10px;padding:8px;border:1px solid var(--line2);border-radius:8px;font-size:12px';
+      ta.value=prompt;b.appendChild(ta);
+    });
+  }
+  async function runGrade(btn){
+    if(btn&&btn.disabled)return;
+    var clsEl=document.getElementById('twGrdClass'),stuEl=document.getElementById('twGrdStu'),
+        nameEl=document.getElementById('twGrdName'),subEl=document.getElementById('twGrdSub'),fi=document.getElementById('twGrdFiles');
+    var cls=clsEl?clsEl.value:'', stu=stuEl?String(stuEl.value||'').trim():'';
+    var name=nameEl?String(nameEl.value||'').trim():'', sub=subEl?subEl.value:'';
+    var files=fi?[].slice.call(fi.files||[]):[];
+    if(!name){toast('请填写作业名称');return}
+    if(!files.length){toast('请先选择作业图片或 PDF');return}
+    if(btn){btn.disabled=true;btn.textContent='上传中…'}
+    try{
+      var items=[];
+      for(var i=0;i<files.length;i++){
+        var f=files[i];
+        if(typeof db!=='undefined'&&db&&db.uploadFile){var it=await db.uploadFile({nodeId:DB_GRADE,file:f});items.push(it)}
+        else items.push({name:f.name});
+        if(btn)btn.textContent='上传中 '+(i+1)+'/'+files.length+'…';
+      }
+      var before={};(CACHE.grade||[]).forEach(function(r){before[r._id]=1});
+      if(btn)btn.textContent='正在创建批改记录…';
+      await addRow('grade',{
+        '班级':T(cls),'学生':T(stu||'未指定'),'作业名称':T(name),'科目':T(sub),'日期':T(todayStr()),
+        '附件':{attachment:items},'状态':T('待批改'),'评语':T('已上传，等待 AI 批改（'+hmNow()+'）')
+      });
+      await refresh('grade');
+      var nr=null;(CACHE.grade||[]).forEach(function(r){if(!before[r._id])nr=r});
+      renderStats();
+      if(!nr){toast('批改记录创建失败，请重试');return}
+      if(nameEl)nameEl.value='';if(stuEl)stuEl.value='';if(fi)fi.value='';
+      var info=document.getElementById('twGrdFileInfo');if(info)info.textContent='未选择文件';
+      if(typeof RENDER!=='undefined'&&RENDER&&RENDER.grade)RENDER.grade();
+      handoffGrade(nr);
+    }catch(e){toast('上传失败：'+e.message)}
+    finally{if(btn){btn.disabled=false;btn.textContent='上传并自动批改'}}
+  }
+
+  function bindCard(card){
+    var clsEl=document.getElementById('twGrdClass');
+    function fillStu(){
+      var dl=document.getElementById('twGrdStuList');if(!dl)return;
+      dl.innerHTML=studentsOf(clsEl?clsEl.value:'').map(function(n){return '<option value="'+esc(n)+'">'}).join('');
+    }
+    if(clsEl){clsEl.onchange=fillStu;fillStu()}
+    var fi=document.getElementById('twGrdFiles');
+    if(fi)fi.onchange=function(){
+      var fs=[].slice.call(fi.files||[]),info=document.getElementById('twGrdFileInfo');
+      if(!info)return;
+      info.textContent=fs.length?('已选 '+fs.length+' 个：'+fs.map(function(f){return f.name}).join('、')):'未选择文件';
+    };
+    var gg=document.getElementById('twGenGo');if(gg)gg.onclick=function(){runGen(gg)};
+    var gr=document.getElementById('twGrdGo');if(gr)gr.onclick=function(){runGrade(gr)};
+    card.addEventListener('click',function(ev){
+      var t=ev.target&&ev.target.closest?ev.target.closest('[data-ai-link]'):null;
+      if(!t)return;
+      var k=t.getAttribute('data-ai-link');
+      if(k==='gen'){
+        if(typeof setView==='function')setView('research');
+        setTimeout(function(){var el=document.getElementById('genTaskList');if(el)el.click()},120);
+      }else if(k==='grade'){
+        if(typeof setView==='function')setView('grade');
+      }else if(k==='refresh-gen'){
+        refresh('gentask').then(function(){renderStats();toast('已刷新生成任务')});
+      }else if(k==='refresh-grade'){
+        refresh('grade').then(function(){renderStats();if(typeof renderGrade==='function')renderGrade();toast('已刷新批改状态')});
+      }else if(k==='resume-gen'){
+        var rows=(CACHE.gentask||[]).slice().sort(function(a,b){return String(b['创建时间']||'').localeCompare(String(a['创建时间']||''))});
+        var t=null;for(var i=0;i<rows.length;i++){var stt=pv(rows[i]['状态']);if(stt!=='已生成'&&stt!=='生成中'){t=rows[i];break}}
+        if(!t){toast('没有待生成的教研任务');return}
+        handoffGen(t);
+      }else if(k==='resume-grade'){
+        var grows=(CACHE.grade||[]).slice().sort(function(a,b){return String(b['日期']||'').localeCompare(String(a['日期']||''))});
+        var g=null;for(var j=0;j<grows.length;j++){if(pv(grows[j]['状态'])!=='已批改'){g=grows[j];break}}
+        if(!g){toast('没有待批改的作业');return}
+        handoffGrade(g);
+      }
+    });
+  }
+
+  function mount(){
+    var host=document.getElementById('hbKpis');
+    if(!host||document.getElementById('twAiCenter'))return;
+    var card=document.createElement('div');
+    card.className='hb-card tw-ai';card.id='twAiCenter';
+    var optGen=GEN_TYPES.map(function(t){return '<option value="'+t+'">'+t+'</option>'}).join('');
+    var cls=classList();
+    var optCls=cls.map(function(c){return '<option value="'+esc(c)+'">'+esc(c)+'</option>'}).join('')||'<option value="">（请先在学生档案导入学生）</option>';
+    var subs=subjectList();
+    var optSub=subs.map(function(s){return '<option value="'+esc(s)+'">'+esc(s)+'</option>'}).join('');
+    var subDatalist=subs.map(function(s){return '<option value="'+esc(s)+'"></option>'}).join('');
+    card.innerHTML=
+      '<div class="hb-card-hd"><h2><span class="hb-hd-ico"><svg viewBox="0 0 24 24"><path d="M12 3l1.9 5.1L19 10l-5.1 1.9L12 17l-1.9-5.1L5 10l5.1-1.9z"/></svg></span>AI 成果生成 <span class="hb-hd-note">点「立即运行」自动调用专家与技能，生成成品并双端同步</span></h2><span class="hb-hd-note" id="twAiHeadNote"></span></div>'+
+      '<div class="tw-ai-grid">'+
+        '<div class="tw-ai-panel">'+
+          '<div class="tw-ai-head"><span class="tw-ai-ico g"><svg viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M8 13h8M8 17h6"/></svg></span><div><b>教研任务自动生成</b><span>试卷 / 课件 / 教案 / 配图 / 视频 / 互动课件</span></div></div>'+
+          '<div class="tw-ai-form">'+
+            '<label>任务类型<select id="twGenType">'+optGen+'</select></label>'+
+            '<label>学科<input id="twGenSubject" placeholder="如：数学" list="twGenSubList"><datalist id="twGenSubList">'+subDatalist+'</datalist></label>'+
+            '<label>年级<input id="twGenGrade" placeholder="如：八年级"></label>'+
+            '<label>课题 / 标题<input id="twGenTitle" placeholder="如：一次函数图像与性质（选填）"></label>'+
+            '<label class="full">材料 / 要求<textarea id="twGenMat" rows="2" placeholder="选填：粘贴教材要点、易错点或补充要求；不填则按所选类型生成通用成品"></textarea></label>'+
+          '</div>'+
+          '<div class="tw-ai-actions"><button type="button" class="hb-btn primary" id="twGenGo">立即运行 · 生成并同步</button></div>'+
+          '<div class="tw-ai-stats" id="twAiGenStats"></div>'+
+          '<div class="tw-ai-flow"><b>点击后立即运行：</b>① 任务入库 → ② 自动调用对应专家与技能生成成品 → ③ 成品落盘 <code>D:\\教师工作台\\成品</code> → ④ 转存「文件资料 → AI生成」并回写任务状态，手机/电脑自动同步</div>'+
+        '</div>'+
+        '<div class="tw-ai-panel">'+
+          '<div class="tw-ai-head"><span class="tw-ai-ico b"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m8 12 2 2 4-4"/></svg></span><div><b>作业图片自动批改</b><span>上传作业图片 / PDF，逐题判定对错并写入「作业批改」</span></div></div>'+
+          '<div class="tw-ai-form">'+
+            '<label>班级<select id="twGrdClass">'+optCls+'</select></label>'+
+            '<label>学生（选填）<input id="twGrdStu" placeholder="不填记为本班/未指定" list="twGrdStuList"><datalist id="twGrdStuList"></datalist></label>'+
+            '<label>作业名称<input id="twGrdName" placeholder="如：第三单元练习"></label>'+
+            '<label>科目<select id="twGrdSub">'+optSub+'</select></label>'+
+            '<label class="full">作业图片 / PDF（可多选）<input type="file" id="twGrdFiles" multiple accept="image/*,.pdf,application/pdf"><span class="tw-ai-fileinfo" id="twGrdFileInfo">未选择文件</span></label>'+
+          '</div>'+
+          '<div class="tw-ai-actions"><button type="button" class="hb-btn primary" id="twGrdGo">上传并自动批改</button></div>'+
+          '<div class="tw-ai-stats" id="twAiGrdStats"></div>'+
+          '<div class="tw-ai-flow"><b>点击后自动：</b>① 上传图片并新建批改记录 → ② WorkBuddy AI 识别图片逐题判定 → ③ 批改项/得分/评语回写「作业批改」→ ④ 批改报告存 <code>D:\\教师工作台\\成品\\作业批改</code></div>'+
+        '</div>'+
+      '</div>';
+    host.parentNode.insertBefore(card,host.nextSibling);
+    bindCard(card);
+    renderStats();
+  }
+
+  window.addEventListener('tw-data-updated',function(e){
+    var k=e&&e.detail&&e.detail.key;
+    if(k==='gentask'||k==='grade')renderStats();
+  });
+
+  /* 双端自动同步：每 20 秒静默拉取云端任务/批改表，任一端写回结果后本端自动更新，无需手动刷新 */
+  function autoSyncCloud(){
+    if(document.hidden||typeof refresh!=='function')return;
+    refresh('gentask')['catch'](function(){});
+    refresh('grade')['catch'](function(){});
+  }
+  setInterval(autoSyncCloud,20000);
+
+  if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',function(){setTimeout(mount,1100)});
+  else setTimeout(mount,1100);
+
+  window.__TW_V29__={renderStats:renderStats,buildGradePrompt:buildGradePrompt,gradeStats:gradeStats,genStats:genStats,autoSyncCloud:autoSyncCloud};
+})();
+
 });
 </script>
 
-<script data-page-node-id="VhRGiIJT5dn6wCqeDBlaLx" data-pnid-children="iCFcv5zAEM5H5PVssyxSNV">
+<script data-page-node-id="oBJnHaGC5IQksDE8SZ3Kcj" data-pnid-children="4np55BouNatmL4ajq10DdQ">
 /* ===== 学生与班级 / 日常事务：与学生档案同源、分班级 ===== */
 (function(){
   'use strict';
@@ -8902,7 +9353,7 @@ restoreDrafts(["taskInput","taskTime","warnCat","warnNum","warnDesc","className"
 })();
 
 </script>
-<script data-page-node-id="ubzqtnOn4C0dSF0bY35ygs" data-pnid-children="b9keS7sacJWADCOnSb6kIH">
+<script data-page-node-id="jC9AQha2qRLyLMqH4tARjt" data-pnid-children="qgQWbobn1kD5xGPgT2Ygcx">
 /* ===== v4 首页总览：优先调用已有数据表，缺失内容按示例生成 ===== */
 (function(){
   'use strict';
@@ -9590,7 +10041,7 @@ restoreDrafts(["taskInput","taskTime","warnCat","warnNum","warnDesc","className"
 })();
 
 </script>
-<script data-page-node-id="GcvGdsDXURl3efoEjthiRq" data-pnid-children="dsAu1wanIKV0uY1dpFGJVQ">
+<script data-page-node-id="bhZyYcPYe09QwHTvsubLhp" data-pnid-children="UHGd6hm4XI1HTI8CrgOYMO">
 /* ===== v5 学情分析报告：按周生成 / 打印存为 PDF ===== */
 (function(){
   'use strict';
